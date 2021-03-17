@@ -1,4 +1,3 @@
-# Contributing
 <!--
 ### tl;dr
 
@@ -12,10 +11,7 @@
 * Edit Wikidata in compliance with their policies - [show me](#memo--edit-wikidata)
 
 👉 Tip: You can browse the index at https://nsi.guide/ to see which brands are missing Wikidata links, or have incomplete Wikipedia pages.
-
  -->
-
-&nbsp;
 
 ## Background
 
