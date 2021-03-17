@@ -1,5 +1,6 @@
 Canonical features for OpenStreetMap
 
+&nbsp;
 
 ## About the name-suggestion-index
 
@@ -21,6 +22,8 @@ labels for features in different parts of the world.
 from our talk at State of the Map US 2019 to learn more about this project!
 
 
+&nbsp;
+
 ## About OpenStreetMap
 
 [OpenStreetMap](https://openstreetmap.org) is a free, editable map of the whole world that is being built by volunteers.
@@ -37,10 +40,14 @@ For example, a McDonald's restaurant might have these tags:
 The `amenity=fast_food` tag identifies it as a fast food restaurant.
 
 
+&nbsp;
+
 ## Browse the index
 
 👉 You can browse the index at <https://nsi.guide/>.
 
+
+&nbsp;
 
 ## More Info
 
