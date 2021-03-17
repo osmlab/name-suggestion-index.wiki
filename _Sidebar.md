@@ -1,14 +1,14 @@
 ## Home
-- [Home](/Home.md)
+- [Home](Home)
 
 ## For Contributors
-- [Overview](/Contrib.md)
+- [Overview](Contrib)
 
 ## For Developers
-- [Distributed files](/Dev.md#distributed-files)
-- [Downloading the data](/Dev.md#downloading-the-data)
-- [API Reference](/Dev_API.md)
+- [Distributed files](Dev#distributed-files)
+- [Downloading the data](Dev#downloading-the-data)
+- [API Reference](Dev_API)
 
 ## For Maintainers
-- [Maintain](/Maintain.md)
+- [Maintain](Maintain)
 
