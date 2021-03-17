@@ -14,8 +14,10 @@ labels for features in different parts of the world.
 - Users of OpenStreetMap data can use and understand the data better when it is tagged consistently.
 - By linking the features to Wikidata identifiers, we can show rich data alongside the map features (e.g. brand logos)
 
-[Watch the video](https://2019.stateofthemap.us/program/sat/mapping-brands-with-the-name-suggestion-index.html)
-from our talk at State of the Map US 2019 to learn more about this project!
+> <br></br>
+> 👉 &nbsp; [Watch the video](https://2019.stateofthemap.us/program/sat/mapping-brands-with-the-name-suggestion-index.html)
+from our talk at State of the Map US 2019 to learn more about this project!<br></br>
+> <br></br>
 
 
 &nbsp;
@@ -40,7 +42,7 @@ The `amenity=fast_food` tag identifies it as a fast food restaurant.
 
 ## Browse the index
 
-👉 You can browse the index at <https://nsi.guide/>.
+You can browse the index at <https://nsi.guide/>.
 
 
 &nbsp;
