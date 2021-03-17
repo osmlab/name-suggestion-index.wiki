@@ -2,7 +2,7 @@
 - [Home](Home)
 
 ## For Contributors
-- [Overview](Contrib)
+- [Overview](Contributing)
 
 ## For Developers
 - [Distributed files](Dev#distributed-files)
