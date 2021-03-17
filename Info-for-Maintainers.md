@@ -1,7 +1,5 @@
-# Info for Maintainers
-
 This file contains useful information for maintainers.
-You don't need to know any of this if you just want to contribute to the index!
+You don't need to know all of this if you just want to contribute to the index!
 
 - [Prerequisites](#prerequisites)
 - [Project Setup](#project-setup)
