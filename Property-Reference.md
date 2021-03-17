@@ -10,10 +10,10 @@
 
 ### `path`
 <table>
-<tr><td>(required)</td></tr>
-<tr><td>The path for this category in the form tree/key/value</td></tr>
-<tr><td>Type: `String`</td></tr>
-<tr><td>Example: `'brands/amenity/cafe'`</td></tr>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Description</td><td>The path for this category in the form tree/key/value</td></tr>
+<tr><td>Type</td><td>`String`</td></tr>
+<tr><td>Example</td><td>`'brands/amenity/cafe'`</td></tr>
 <table>
 
 ### `peserveTags`
