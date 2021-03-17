@@ -11,4 +11,5 @@
 
 ## For Maintainers
 - [Info for Maintainers](Info-for-Maintainers)
+- [Release Checklist](Release-Checklist)
 
