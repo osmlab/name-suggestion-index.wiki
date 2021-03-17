@@ -7,7 +7,7 @@ Contributing to the index
 
 ## For Developers
 Information for developers using the name-suggestion-index in another project.
-- [Data Files](Data-Files)
+- [Distributed Files](Distributed-Files)
 - [Downloading the Data](Downloading-the-Data)
 - [API Reference](API-Reference)
 
