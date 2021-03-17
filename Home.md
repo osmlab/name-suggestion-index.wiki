@@ -1,7 +1,3 @@
-Canonical features for OpenStreetMap
-
-&nbsp;
-
 ## About the name-suggestion-index
 
 The goal of **name-suggestion-index** is to maintain a [canonical](https://en.wikipedia.org/wiki/Canonicalization)
@@ -51,15 +47,4 @@ The `amenity=fast_food` tag identifies it as a fast food restaurant.
 
 ## More Info
 
-Check out the resources in the sidebar for documentation about the **name-suggestion-index** project:
-
-#### For Contributors
-- [Overview](Contributing)
-
-#### For Developers
-- [Distributed files](Dev#distributed-files)
-- [Downloading the data](Dev#downloading-the-data)
-- [API Reference](API-Reference)
-
-#### For Maintainers
-- [Info for Maintainers](Info-for-Maintainers)
+Check out the resources in the sidebar for documentation.
