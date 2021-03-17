@@ -1,13 +1,10 @@
-# Info for Developers
+This page contains useful information for developers who want to use the name-suggestion-index in another project.
 
-This file contains useful information for developers who want to use the name-suggestion-index in another project.
-
-- [Distributed files](#distributed-files)
-- [Downloading the data](#downloading-the-data)
-- [API Reference](Dev_API)
+- [Generated Files](#generated-files)
+- [Downloading the Data](#downloading-the-data)
 
 
-## Distributed Files
+## Generated Files
 
 The files under `dist/*` are generated:
 - `nsi.json` - The complete index
@@ -48,7 +45,7 @@ Each JSON file contains a block of metadata like:
 - `hash` - MD5 hash of the file
 
 
-## Downloading the data
+## Downloading the Data
 
 You can download the files from the index directly from GitHub or use a CDN.
 
