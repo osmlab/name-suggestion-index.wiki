@@ -1,10 +1,4 @@
-This page contains useful information for developers who want to use the name-suggestion-index in another project.
-
-- [Generated Files](#generated-files)
-- [Downloading the Data](#downloading-the-data)
-
-
-## Generated Files
+## File List
 
 The files under `dist/*` are generated:
 - `nsi.json` - The complete index
@@ -26,7 +20,7 @@ These files from the `config/` folder are also copied over to the `dist/` folder
 Each file is available in both regular `.json` or minified `.min.json` format.
 
 
-### Metadata
+## Metadata
 
 Each JSON file contains a block of metadata like:
 ```js
@@ -43,38 +37,3 @@ Each JSON file contains a block of metadata like:
 - `generated` - the date that the file was generated
 - `url` - source url where the file is available
 - `hash` - MD5 hash of the file
-
-
-## Downloading the Data
-
-You can download the files from the index directly from GitHub or use a CDN.
-
-
-### Latest published release (stable forever):
-
-Direct from GitHub <sub><sup>([docs](https://stackoverflow.com/questions/39065921/what-do-raw-githubusercontent-com-urls-represent))</sup></sub>:
-```js
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/{branch or tag}/{path to file}
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/v5.0.20210315/dist/name-suggestions.presets.min.xml
-```
-
-Via JSDelivr CDN <sub><sup>([docs](https://www.jsdelivr.com/))</sup></sub>:
-```js
-https://cdn.jsdelivr.net/npm/name-suggestion-index@{semver}/{path to file}
-https://cdn.jsdelivr.net/npm/name-suggestion-index@5.0/dist/name-suggestions.presets.min.xml
-```
-
-
-### Current development version (breaks sometimes!):
-
-Direct from GitHub <sub><sup>([docs](https://stackoverflow.com/questions/39065921/what-do-raw-githubusercontent-com-urls-represent))</sup></sub>:
-```js
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/{branch or tag}/{path to file}
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/dist/presets/nsi-josm-presets.min.xml
-```
-
-Via JSDelivr CDN <sub><sup>([docs](https://www.jsdelivr.com/?docs=gh))</sup></sub>:
-```js
-https://cdn.jsdelivr.net/gh/name-suggestion-index@{branch or tag}/{path to file}
-https://cdn.jsdelivr.net/gh/osmlab/name-suggestion-index@main/dist/presets/nsi-josm-presets.min.xml
-```
