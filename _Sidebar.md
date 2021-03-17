@@ -10,5 +10,5 @@
 - [API Reference](API-Reference)
 
 ## For Maintainers
-- [Maintain](Maintain)
+- [Info for Maintainers](Info-for-Maintainers)
 
