@@ -9,16 +9,18 @@
 
 
 ### `path`
-(required)
-The path for this category in the form tree/key/value
-Type: `String`
-Example: `'brands/amenity/cafe'`
+<table>
+<tr><td>(required)</td></tr>
+<tr><td>The path for this category in the form tree/key/value</td></tr>
+<tr><td>Type: `String`</td></tr>
+<tr><td>Example: `'brands/amenity/cafe'`</td></tr>
+<table>
 
 ### `peserveTags`
-(optional)
-Type: `Array\[Strings\]`
-For tags matching these patterns, NSI should not replace an existing value in OSM",
-Example: `["^name"]`
+(optional)|
+Type: `Array\[Strings\]`|
+For tags matching these patterns, NSI should not replace an existing value in OSM|
+Example: `["^name"]`|
 
 ### `skipCollection`
 (optional)
