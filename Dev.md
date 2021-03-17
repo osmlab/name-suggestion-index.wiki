@@ -4,7 +4,7 @@ This file contains useful information for developers who want to use the name-su
 
 - [Distributed files](#distributed-files)
 - [Downloading the data](#downloading-the-data)
-- [API Reference](Dev_API.md)
+- [API Reference](wiki/Dev_API.md)
 
 
 ## Distributed Files
