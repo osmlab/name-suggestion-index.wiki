@@ -1,8 +1,46 @@
 ## Category Properties
 
-Each category file contains:
-- `properties` - Object containing category-wide properties
-- `items` - Array containing the items in the category
+- path
+- preserveTags
+- skipCollection
+- exclude
+  - generic
+  - named
+
+
+### `path`
+(required)
+The path for this category in the form tree/key/value
+Type: `String`
+Example: `'brands/amenity/cafe'`
+
+### `peserveTags`
+(optional)
+Type: `Array\[Strings\]`
+For tags matching these patterns, NSI should not replace an existing value in OSM",
+Example: `["^name"]`
+
+### `skipCollection`
+(optional)
+Type: `Boolean`
+If 'true', skip the step to collect new items from the OSM planet
+Default: `false`
+
+### `exclude`
+(optional)
+Type: `Object`
+Patterns to match names that should be excluded from this category
+
+#### `exclude.named`
+(optional)
+Type: `Array`
+Patterns to match proper names to exclude from this category (e.g. 'china wok', 'pizza king')
+
+#### `exclude.generic`
+(optional)
+Type: `Array`
+Patterns to match generic names that should be excluded (e.g. 'restaurant', 'burger')
+
 
 &nbsp;
 
