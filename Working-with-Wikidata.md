@@ -5,7 +5,9 @@ Editing pages on Wikidata is something that anybody can do.  It helps not just o
 - Translate the labels and descriptions to more languages.
 - Add social media accounts under the "Identifiers" section.  If a brand or organization has a Facebook or Twitter account, we can fetch its logo automatically.
 
-Tip: The browsable index at https://nsi.guide/ can show you where the Wikidata information is missing or incomplete.
+> <br></br>
+> 👉 &nbsp; The browsable index at [https://nsi.guide](https://nsi.guide) can show you where the Wikidata information is missing or incomplete.<br></br>
+> <br></br>
 
 
 ### Adding properties to Wikidata
