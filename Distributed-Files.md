@@ -10,7 +10,7 @@ The files under `dist/*` are generated:
 - `filtered/*` - Subset of name tags that we are keeping or discarding
 - `presets/*` - Preset files generated for iD and JOSM editors
 
-These files from the `config/` folder are also copied over to the `dist/` folder:
+These files [from the `config/` folder](Config-Files) are also copied over to the `dist/` folder:
 - `genericWords.json` - Regular expressions to match generic names (e.g. "store", "noname")
 - `matchGroups.json` - Groups of OpenStreetMap tags that are considered equivalent for purposes of matching
 - `replacements.json` - Mapping of old Wikidata QIDs to replacement new Wikidata/Wikipedia values
