@@ -1,7 +1,7 @@
-**name-suggestion-index** - Canonical features for OpenStreetMap
+Canonical features for OpenStreetMap
 
 
-### :bulb: &nbsp; About the name-suggestion-index
+## About the name-suggestion-index
 
 The goal of **name-suggestion-index** is to maintain a [canonical](https://en.wikipedia.org/wiki/Canonicalization)
 list of common map features to promote consistent spelling and tagging in [OpenStreetMap](https://www.openstreetmap.org).
@@ -21,7 +21,7 @@ labels for features in different parts of the world.
 from our talk at State of the Map US 2019 to learn more about this project!
 
 
-### :world_map: &nbsp; About OpenStreetMap
+## About OpenStreetMap
 
 [OpenStreetMap](https://openstreetmap.org) is a free, editable map of the whole world that is being built by volunteers.
 Features on the map are defined using _tags_.  Each tag is a `key=value` pair of text strings.
@@ -37,12 +37,12 @@ For example, a McDonald's restaurant might have these tags:
 The `amenity=fast_food` tag identifies it as a fast food restaurant.
 
 
-### Browse the index
+## Browse the index
 
 👉 You can browse the index at <https://nsi.guide/>.
 
 
-### More Info
+## More Info
 
 Check out the resources in the sidebar for documentation about the **name-suggestion-index** project:
 
