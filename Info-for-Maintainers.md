@@ -1,4 +1,5 @@
-This file contains useful information for maintainers.
+This page contains useful information for maintainers, including how to clone and build the project.
+
 You don't need to know all of this if you just want to contribute to the index!
 
 - [Prerequisites](#prerequisites)
@@ -11,11 +12,15 @@ You don't need to know all of this if you just want to contribute to the index!
 - [Collecting names from the OSM planet](#collecting-names-from-the-osm-planet)
 
 
+&nbsp;
+
 ## Prerequisites
 
 - [Node.js](https://nodejs.org/) version 10 or newer
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
+
+&nbsp;
 
 ## Project Setup
 
@@ -32,6 +37,8 @@ You don't need to know all of this if you just want to contribute to the index!
 - rerun `npm install` whenever dependencies are updated in `package.json`
 
 
+&nbsp;
+
 ## Building the index
 
 - `npm run build`
@@ -44,6 +51,8 @@ You don't need to know all of this if you just want to contribute to the index!
   - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run build'`
 
 
+&nbsp;
+
 ## Syncing with Wikidata
 
 - `npm run wikidata`
@@ -54,6 +63,8 @@ You don't need to know all of this if you just want to contribute to the index!
   - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run wikidata'`
   - (We may try to automate more of this eventually)
 
+
+&nbsp;
 
 ## Releasing
 
@@ -73,6 +84,8 @@ To publish an official release, follow the steps in [RELEASE.md](RELEASE.md).
   - Publishing the code to NPM requires rights to run `npm publish`
 
 
+&nbsp;
+
 ## Building nsi.guide
 
 <https://nsi.guide/> is a web application written in ReactJS that lets anyone browse the index.
@@ -83,12 +96,16 @@ To publish an official release, follow the steps in [RELEASE.md](RELEASE.md).
   - Only need to rebuild this when the app code changes, not when the index changes
 
 
+&nbsp;
+
 ## Other commands
 
 - `npm run lint` - Checks the Javascript code for correctness
 - `npm run test` - Runs tests agains the Javascript code
 - `npm run` - Lists other available commands
 
+
+&nbsp;
 
 ## Collecting names from the OSM planet
 
