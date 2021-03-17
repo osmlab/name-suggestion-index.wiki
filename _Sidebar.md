@@ -5,8 +5,7 @@
 Contributing to the index
 - [Overview](Contributing)
 - [Category Files](Category-Files)
-  - [Category Properties](Category-Properties)
-  - [Item Properties](Item-Properties)
+  - [Property Reference](Property-Reference)
 - [Feature Files](Feature-Files)
 - [Config Files](Config-Files)
 
