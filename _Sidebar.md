@@ -5,8 +5,11 @@
 Contributing to the index
 - [Overview](Contributing)
 - [Category Files](Category-Files)
-  - [Property Reference](Property-Reference)
-- [Feature Files](Feature-Files)
+- [Working with Wikidata](Working-with-Wikidata)
+
+## Advanced Topics
+- [Property Reference](Property-Reference)
+- [Custom Geofences](Feature-Files)
 - [Config Files](Config-Files)
 
 ## For Developers
