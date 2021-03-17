@@ -5,8 +5,7 @@
 - [Overview](Contributing)
 
 ## For Developers
-- [Distributed files](Dev#distributed-files)
-- [Downloading the data](Dev#downloading-the-data)
+- [Using name-suggestion-index](Using-name-suggestion-index)
 - [API Reference](API-Reference)
 
 ## For Maintainers
