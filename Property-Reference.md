@@ -76,7 +76,9 @@ By default, all of the tags as they appear in NSI are how they should appear on 
 
 In some situations, we want to leave an existing OSM tag value alone.  `preserveTags` contains an array of regular expressions to match OSM keys where we want to preserve any existing tag value and never suggest a replacement.
 
->  The `preserveTags` property can be set per-category (applying to all items in a category) or per-item.
+> <br></br>
+> The `preserveTags` property can be set per-category (applying to all items in a category) or per-item. <br></br>
+> <br></br>
 
 `preserveTags` is useful for tags such as `"^name"` (key starts with "name"), in categories where the `name` tag is expected to be unique:
 - Cinemas ("AMC Mountainside 10")
@@ -157,10 +159,11 @@ Items can either be **normal** items or **template** items.
 - [displayName](#displayName)
 - [id](#id)
 - [locationSet](#locationSet)
-- [tags](#tags)
 - [matchNames](#matchNames-matchTags)
 - [matchTags](#matchNames-matchTags)
+- [preserveTags](#preserveTags)
 - [note](#note)
+- [tags](#tags)
 
 ---
 
@@ -265,18 +268,6 @@ _Example: `"new_jersey.geojson"`_
 
 ---
 
-#### tags
-<sub>
-<table>
-<tr><td>Required</td><td>yes</td></tr>
-<tr><td>Type    </td><td><code>Object {}</code></td></tr>
-</table>
-</sub>
-
-Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature.
-
----
-
 #### matchNames, matchTags
 <sub>
 <table>
@@ -337,6 +328,32 @@ _Tags in a match group will automatically match any other tags in the same match
 
 ---
 
+#### preserveTags
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[String]</code></td></tr>
+<tr><td>Example </td><td><code>["^name"]</code></td></tr>
+</table>
+</sub>
+
+For tags matching these regular expressions, values in NSI should not replace an existing value in OSM.
+
+By default, all of the tags as they appear in NSI are how they should appear on an OSM feature.  Validator software (such as built into iD) can suggest updates to OSM by comparing an OSM feature's tags against NSI's tags.
+
+In some situations, we want to leave an existing OSM tag value alone.  `preserveTags` contains an array of regular expressions to match OSM keys where we want to preserve any existing tag value and never suggest a replacement.
+
+> <br></br>
+> The `preserveTags` property can be set per-category (applying to all items in a category) or per-item. <br></br>
+> <br></br>
+
+`preserveTags` is useful for tags such as `"^name"` (key starts with "name"), on items where the `name` tag is expected to be unique:
+- Apple Store ("Apple Bridgewater")
+
+See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
+
+---
+
 #### note
 <sub>
 <table>
@@ -358,4 +375,16 @@ The notes just stay with the name-suggestion-index; they aren't OpenStreetMap ta
   "tags": { … }
 }
 ```
+
+---
+
+#### tags
+<sub>
+<table>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>Object {}</code></td></tr>
+</table>
+</sub>
+
+Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature.
 
