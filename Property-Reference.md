@@ -28,12 +28,13 @@ The path for this category in the form tree/key/value.
 
 Paths must be unique across the name-suggestion-index.
 
+<sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
 <tr><td>Type    </td><td><code>String</code></td></tr>
 <tr><td>Example </td><td><code>"brands/amenity/cafe"</code></td></tr>
-<table>
-
+</table>
+</sub>
 ---
 
 #### `skipCollection`
@@ -52,7 +53,7 @@ If `skipCollection` is `true`, common names from OSM are **not** merged into the
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Boolean</code></td></tr>
 <tr><td>Default </td><td><code>false</code></td></tr>
-<table>
+</table>
 
 ---
 
@@ -79,7 +80,7 @@ See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/49
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 <tr><td>Example </td><td><code>["^name"]</code></td></tr>
-<table>
+</table>
 
 ---
 
@@ -101,7 +102,7 @@ Generic names are commonly used in the `name` tag, but they are not really names
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
-<table>
+</table>
 
 ##### `exclude.named`
 
@@ -113,7 +114,7 @@ Proper names are real names like "Kebabai" that is just common, but not operatin
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
-<table>
+</table>
 
 ---
 
@@ -194,12 +195,13 @@ In `brands/shop/department_store.json`:
   …
 ```
 
+<sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
 <tr><td>Type    </td><td><code>String</code></td></tr>
 <tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
-<table>
-
+</table>
+</sub>
 ---
 
 
