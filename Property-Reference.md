@@ -18,61 +18,101 @@ Category properties appear at the top of each category file.
 - [skipCollection](#skipCollection)
 - [preserveTags](#preserveTags)
 - [exclude](#exclude)
-  - [generic](#exclude.generic)
-  - [named](#exclude.named)
+  - [generic](#excludegeneric)
+  - [named](#excludenamed)
 
 ---
 
 #### `path`
 The path for this category in the form tree/key/value.
+
+Paths must be unique across the name-suggestion-index.
+
 <table>
-<tr><td>Required     </td><td>yes</td></tr>
-<tr><td>Type         </td><td><code>String</code></td></tr>
-<tr><td>Example      </td><td><code>"brands/amenity/cafe"</code></td></tr>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+<tr><td>Example </td><td><code>"brands/amenity/cafe"</code></td></tr>
 <table>
 
 ---
 
 #### `skipCollection`
-If 'true', skip the step to merge in new names collected from the OSM planet
+When true, do not merge in new items collected from the OSM planet.
+
+By default, commonly used names are collected from the OpenStreeMap planet and merged into the name-suggestion-index as new items.
+
+> (These common names are collected in `dist/collected/*` and filtered into `dist/filtered/*` keep and discard lists.)
+
+If `skipCollection` is `true`, common names from OSM are **not** merged into the name-suggestion-index as new items for this category.
+`"skipCollection": true` is useful for:
+- categories that are mostly generated via templates from other categories (e.g. `amenity/atm`, `amenity/post_box`),
+- categories that are mostly not branded and would generate a lot of noisy items (`amenity/college`, `amenity/university`, `leisure/playground`)
+
 <table>
-<tr><td>Required     </td><td>no</td></tr>
-<tr><td>Type         </td><td><code>Boolean</code></td></tr>
-<tr><td>Default      </td><td><code>false</code></td></tr>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Boolean</code></td></tr>
+<tr><td>Default </td><td><code>false</code></td></tr>
 <table>
 
 ---
 
 #### `preserveTags`
-For tags matching these regular expressions, values in NSI should not replace an existing value in OSM
+For tags matching these regular expressions, values in NSI should not replace an existing value in OSM.
+
+By default, all of the tags as they appear in NSI are how they should appear on an OSM feature.  Validator software (such as built into iD) can suggest updates to OSM by comparing an OSM feature's tags against NSI's tags.
+
+In some situations, we want to leave an existing OSM tag value alone.  `preserveTags` contains an array of regular expressions to match OSM keys where we want to preserve any existing tag value and never suggest a replacement.
+
+>  The `preserveTags` property can be set per-category (applying to all items in a category) or per-item.
+
+`preserveTags` is useful for tags such as `"^name"` (key starts with "name"), in categories where the `name` tag is expected to be unique:
+- Cinemas ("AMC Mountainside 10")
+- Hotels ("Embassy Suites Berkeley Heights")
+- Auto Dealerships ("Toyota Autoland Route 22")
+
+`preserveTags` is also used for the flagpole features - `"^flag:name"` (key starts with "flag:name"):
+- Because `flag:name` is expected to be written in the local language and shouldn't be replaced
+
+See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
+
 <table>
-<tr><td>Required     </td><td>no</td></tr>
-<tr><td>Type         </td><td><code>Array[String]</code></td></tr>
-<tr><td>Example      </td><td><code>["^name"]</code></td></tr>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[String]</code></td></tr>
+<tr><td>Example </td><td><code>["^name"]</code></td></tr>
 <table>
 
 ---
 
 #### `exclude`
-Regular expressions to match names that should be excluded from this category
-<table>
-<tr><td>Required     </td><td>no</td></tr>
-<tr><td>Type         </td><td><code>Object</code></td></tr>
-<table>
+An `Object` containing regular expressions to match names that should be excluded from this category.
 
+These lists are useful for 2 things:
+- names matching "generic" or "named" patterns will not be merged into the name-suggestion-index
+- names matching "generic" patterns will raise a warning in iD to encourage mappers to not use them in the `name` tag.
+
+See also [issue #4924](https://github.com/osmlab/name-suggestion-index/issues/4924).
 
 ##### `exclude.generic`
-Patterns to match generic names that should be excluded (e.g. 'restaurant', 'burger')
+Regular expressions to match **generic names** that should be excluded (e.g. 'restaurant', 'burger', 'food court')
+
+Generic names are commonly used in the `name` tag, but they are not really names.
+- For these, iD should warn the user "Hey don't put 'food court' in the name tag".
+
 <table>
-<tr><td>Required     </td><td>no</td></tr>
-<tr><td>Type         </td><td><code>Array[String]</code></td></tr>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 <table>
 
 ##### `exclude.named`
-Patterns to match proper names to exclude from this category (e.g. 'china wok', 'pizza king')
+
+Regular expressions to match **proper names** to exclude from this category (e.g. 'China Wok', 'Pizza King', 'Kebabai')
+
+Proper names are real names like "Kebabai" that is just common, but not operating as a brand.
+- For these, iD should just let it be. We don't want these in NSI, but we don't want to warn users about it either.
+
 <table>
-<tr><td>Required     </td><td>no</td></tr>
-<tr><td>Type         </td><td><code>Array[String]</code></td></tr>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 <table>
 
 ---
@@ -82,11 +122,43 @@ Patterns to match proper names to exclude from this category (e.g. 'china wok', 
 
 ## Item Properties
 
-##### `displayName` (required)
+Each category contains an `Array` of items that belong to that catetory.
+
+Items can either be **normal** items or **template** items.
+
+
+### Normal items
+
+```js
+"items": [
+  …
+  {
+    "displayName": "McDonald's",
+    "id": "mcdonalds-658eea",
+    "locationSet": {"include": ["001"]},
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "McDonald's",
+      "brand:wikidata": "Q38076",
+      "brand:wikipedia": "en:McDonald's",
+      "cuisine": "burger",
+      "name": "McDonald's"
+    }
+  },
+  …
+```
+
+- [displayName](#displayName)
+
+---
+
+#### `displayName`
 
 The `displayName` can contain anything, but it should be a short text appropriate for display in lists or as preset names in editor software.  This is different from the OpenStreetMap `name` tag.
 
 The `displayName` should be written in the local language of the item.
+
+`displayName` must be unique within a category.
 
 By convention, if you need to disambiguate between multiple brands with the same name, we add text in parenthesis.  Here there are 2 items named "Target", but they have been assigned different display names to tell them apart.
 
@@ -121,6 +193,16 @@ In `brands/shop/department_store.json`:
   },
   …
 ```
+
+<table>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+<tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
+<table>
+
+---
+
+
 
 ##### `id` (generated)
 
