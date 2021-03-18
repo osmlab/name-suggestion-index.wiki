@@ -28,13 +28,13 @@ The path for this category in the form tree/key/value.
 
 Paths must be unique across the name-suggestion-index.
 
-<sub>
+<p align="right">
 <table>
 <tr><td>Required</td><td>yes</td></tr>
 <tr><td>Type    </td><td><code>String</code></td></tr>
 <tr><td>Example </td><td><code>"brands/amenity/cafe"</code></td></tr>
 </table>
-</sub>
+</p>
 ---
 
 #### `skipCollection`
@@ -49,11 +49,13 @@ If `skipCollection` is `true`, common names from OSM are **not** merged into the
 - categories that are mostly generated via templates from other categories (e.g. `amenity/atm`, `amenity/post_box`),
 - categories that are mostly not branded and would generate a lot of noisy items (`amenity/college`, `amenity/university`, `leisure/playground`)
 
+<div align="right">
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Boolean</code></td></tr>
 <tr><td>Default </td><td><code>false</code></td></tr>
 </table>
+</div>
 
 ---
 
@@ -76,11 +78,13 @@ In some situations, we want to leave an existing OSM tag value alone.  `preserve
 
 See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
 
+<span align="right">
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 <tr><td>Example </td><td><code>["^name"]</code></td></tr>
 </table>
+</span>
 
 ---
 
