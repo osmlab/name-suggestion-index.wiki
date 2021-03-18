@@ -17,10 +17,10 @@
 <table>
 
 ### `peserveTags`
-(optional)|
-Type: `Array\[Strings\]`|
-For tags matching these patterns, NSI should not replace an existing value in OSM|
-Example: `["^name"]`|
+Required|no
+Type|`Array\[Strings\]`
+Description|For tags matching these patterns, NSI should not replace an existing value in OSM
+Example|Example: `["^name"]`
 
 ### `skipCollection`
 (optional)
