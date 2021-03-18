@@ -2,7 +2,6 @@
 
 Category properties appear at the top of each category file.
 
-<sub>
 ```js
   "properties": {
     "path": "brands/amenity/bar",
@@ -14,7 +13,6 @@ Category properties appear at the top of each category file.
     }
   },
 ```
-</sub>
 
 Category properties:
 - [path](#path)
@@ -136,7 +134,6 @@ Items can either be **normal** items or **template** items.
 
 ### Normal items
 
-<sub>
 ```js
 "items": [
   …
@@ -155,7 +152,6 @@ Items can either be **normal** items or **template** items.
   },
   …
 ```
-</sub>
 
 "Normal" item properties:
 - [displayName](#displayName)
@@ -187,7 +183,6 @@ By convention, if you need to disambiguate between multiple brands with the same
 
 In `brands/shop/department_store.json`:
 
-<sub>
 ```js
 "items": [
   …
@@ -217,7 +212,6 @@ In `brands/shop/department_store.json`:
   },
   …
 ```
-</sub>
 
 ---
 
@@ -247,14 +241,12 @@ The identifiers are stable unless the name, key, value, or locationSet change.
 
 Each item requires a `locationSet` to define where the item is available.  You can define the `locationSet` as an Object with `include` and `exclude` properties:
 
-<sub>
 ```js
 "locationSet": {
   "include": [ Array of locations ],
   "exclude": [ Array of locations ]
 }
 ```
-</sub>
 
 The "locations" can be any of the following:
 
@@ -299,7 +291,6 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
 
 `matchNames` and `matchTags` properties can be used to list the less-preferred alternatives.
 
-<sub>
 ```js
 "properties": {
   "path": "brands/amenity/fast_food"      // all items in this file will match the tag `amenity=fast_food`
@@ -326,7 +317,6 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
   },
   …
 ```
-</sub>
 
 👉 The matcher code also has some useful automatic behaviors…
 
@@ -359,7 +349,6 @@ You can optionally add a `note` property to any item.  The note can contain any 
 
 The notes just stay with the name-suggestion-index; they aren't OpenStreetMap tags or used by other software.
 
-<sub>
 ```js
 {
   "displayName": "United Bank (Connecticut)",
@@ -369,5 +358,4 @@ The notes just stay with the name-suggestion-index; they aren't OpenStreetMap ta
   "tags": { … }
 }
 ```
-</sub>
 
