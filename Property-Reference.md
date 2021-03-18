@@ -21,6 +21,7 @@ Category properties appear at the top of each category file.
   - [generic](#exclude.generic)
   - [named](#exclude.named)
 
+---
 
 #### `path`
 The path for this category in the form tree/key/value.
@@ -30,6 +31,8 @@ The path for this category in the form tree/key/value.
 <tr><td>Example      </td><td><code>"brands/amenity/cafe"</code></td></tr>
 <table>
 
+---
+
 #### `skipCollection`
 If 'true', skip the step to merge in new names collected from the OSM planet
 <table>
@@ -37,6 +40,8 @@ If 'true', skip the step to merge in new names collected from the OSM planet
 <tr><td>Type         </td><td><code>Boolean</code></td></tr>
 <tr><td>Default      </td><td><code>false</code></td></tr>
 <table>
+
+---
 
 #### `preserveTags`
 For tags matching these regular expressions, values in NSI should not replace an existing value in OSM
@@ -46,12 +51,15 @@ For tags matching these regular expressions, values in NSI should not replace an
 <tr><td>Example      </td><td><code>["^name"]</code></td></tr>
 <table>
 
+---
+
 #### `exclude`
 Regular expressions to match names that should be excluded from this category
 <table>
 <tr><td>Required     </td><td>no</td></tr>
 <tr><td>Type         </td><td><code>Object</code></td></tr>
 <table>
+
 
 ##### `exclude.generic`
 Patterns to match generic names that should be excluded (e.g. 'restaurant', 'burger')
@@ -66,6 +74,8 @@ Patterns to match proper names to exclude from this category (e.g. 'china wok', 
 <tr><td>Required     </td><td>no</td></tr>
 <tr><td>Type         </td><td><code>Array[String]</code></td></tr>
 <table>
+
+---
 
 
 &nbsp;
