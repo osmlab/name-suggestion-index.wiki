@@ -28,13 +28,13 @@ The path for this category in the form tree/key/value.
 
 Paths must be unique across the name-suggestion-index.
 
-<small>
+<sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
 <tr><td>Type    </td><td><code>String</code></td></tr>
 <tr><td>Example </td><td><code>"brands/amenity/cafe"</code></td></tr>
 </table>
-</small>
+</sub>
 
 ---
 
@@ -50,13 +50,13 @@ If `skipCollection` is `true`, common names from OSM are **not** merged into the
 - categories that are mostly generated via templates from other categories (e.g. `amenity/atm`, `amenity/post_box`),
 - categories that are mostly not branded and would generate a lot of noisy items (`amenity/college`, `amenity/university`, `leisure/playground`)
 
-<small>
+<sub>
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Boolean</code></td></tr>
 <tr><td>Default </td><td><code>false</code></td></tr>
 </table>
-</small>
+</sub>
 
 ---
 
@@ -79,13 +79,13 @@ In some situations, we want to leave an existing OSM tag value alone.  `preserve
 
 See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
 
-<small>
+<sub>
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 <tr><td>Example </td><td><code>["^name"]</code></td></tr>
 </table>
-</small>
+</sub>
 
 ---
 
@@ -104,12 +104,12 @@ Regular expressions to match **generic names** that should be excluded (e.g. 're
 Generic names are commonly used in the `name` tag, but they are not really names.
 - For these, iD should warn the user "Hey don't put 'food court' in the name tag".
 
-<small>
+<sub>
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 </table>
-</small>
+</sub>
 
 ##### `exclude.named`
 
@@ -118,12 +118,12 @@ Regular expressions to match **proper names** to exclude from this category (e.g
 Proper names are real names like "Kebabai" that is just common, but not operating as a brand.
 - For these, iD should just let it be. We don't want these in NSI, but we don't want to warn users about it either.
 
-<small>
+<sub>
 <table>
 <tr><td>Required</td><td>no</td></tr>
 <tr><td>Type    </td><td><code>Array[String]</code></td></tr>
 </table>
-</small>
+</sub>
 
 ---
 
@@ -204,13 +204,13 @@ In `brands/shop/department_store.json`:
   …
 ```
 
-<small>
+<sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
 <tr><td>Type    </td><td><code>String</code></td></tr>
 <tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
 </table>
-</small>
+</sub>
 
 ---
 
