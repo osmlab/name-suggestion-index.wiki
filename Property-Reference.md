@@ -2,6 +2,7 @@
 
 Category properties appear at the top of each category file.
 
+<sub>
 ```js
   "properties": {
     "path": "brands/amenity/bar",
@@ -13,6 +14,7 @@ Category properties appear at the top of each category file.
     }
   },
 ```
+</sub>
 
 Category properties:
 - [path](#path)
@@ -24,7 +26,7 @@ Category properties:
 
 ---
 
-#### `path`
+#### path
 <sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
@@ -39,7 +41,7 @@ Paths must be unique across the name-suggestion-index.
 
 ---
 
-#### `skipCollection`
+#### skipCollection
 <sub>
 <table>
 <tr><td>Required</td><td>no</td></tr>
@@ -61,7 +63,7 @@ If `skipCollection` is `true`, common names from OSM are **not** merged into the
 
 ---
 
-#### `preserveTags`
+#### preserveTags
 <sub>
 <table>
 <tr><td>Required</td><td>no</td></tr>
@@ -90,7 +92,14 @@ See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/49
 
 ---
 
-#### `exclude`
+#### exclude
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Object {}</code></td></tr>
+</table>
+</sub>
+
 An `Object` containing regular expressions to match names that should be excluded from this category.
 
 These lists are useful for 2 things:
@@ -99,28 +108,14 @@ These lists are useful for 2 things:
 
 See also [issue #4924](https://github.com/osmlab/name-suggestion-index/issues/4924).
 
-##### `exclude.generic`
-<sub>
-<table>
-<tr><td>Required</td><td>no</td></tr>
-<tr><td>Type    </td><td><code>Array[String]</code></td></tr>
-</table>
-</sub>
-
+##### exclude.generic
 Regular expressions to match **generic names** that should be excluded (e.g. 'restaurant', 'burger', 'food court')
 
 Generic names are commonly used in the `name` tag, but they are not really names.
 - For these, iD should warn the user "Hey don't put 'food court' in the name tag".
 
 
-##### `exclude.named`
-<sub>
-<table>
-<tr><td>Required</td><td>no</td></tr>
-<tr><td>Type    </td><td><code>Array[String]</code></td></tr>
-</table>
-</sub>
-
+##### exclude.named
 Regular expressions to match **proper names** to exclude from this category (e.g. 'China Wok', 'Pizza King', 'Kebabai')
 
 Proper names are real names like "Kebabai" that is just common, but not operating as a brand.
@@ -141,6 +136,7 @@ Items can either be **normal** items or **template** items.
 
 ### Normal items
 
+<sub>
 ```js
 "items": [
   …
@@ -159,13 +155,20 @@ Items can either be **normal** items or **template** items.
   },
   …
 ```
+</sub>
 
 "Normal" item properties:
 - [displayName](#displayName)
+- [id](#id)
+- [locationSet](#locationSet)
+- [tags](#tags)
+- [matchNames](#matchNames-matchTags)
+- [matchTags](#matchNames-matchTags)
+- [note](#note)
 
 ---
 
-#### `displayName`
+#### displayName
 <sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
@@ -184,6 +187,7 @@ By convention, if you need to disambiguate between multiple brands with the same
 
 In `brands/shop/department_store.json`:
 
+<sub>
 ```js
 "items": [
   …
@@ -213,46 +217,81 @@ In `brands/shop/department_store.json`:
   },
   …
 ```
+</sub>
 
 ---
 
+#### id
+<sub>
+<table>
+<tr><td>Required</td><td>no (generated automatically)</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+<tr><td>Example </td><td><code>"mcdonalds-658eea"</code></td></tr>
+</table>
+</sub>
 
-
-##### `id` (generated)
-
-Each item has a unique `id` generated for it.
-When adding new data, don't add the `id` line (key and value).
-Then run `npm run build` which will add the key and generate the value automatically.
+Each item has a unique `id` generated for it.  When adding a new item, you don't need to add an `id`.
+The next time `npm run build` is run, the `id` will be generated automatically.
 
 The identifiers are stable unless the name, key, value, or locationSet change.
 
+---
 
-##### `locationSet` (required)
+#### locationSet
+<sub>
+<table>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>Object {}</code></td></tr>
+</table>
+</sub>
 
 Each item requires a `locationSet` to define where the item is available.  You can define the `locationSet` as an Object with `include` and `exclude` properties:
 
+<sub>
 ```js
 "locationSet": {
   "include": [ Array of locations ],
   "exclude": [ Array of locations ]
 }
 ```
+</sub>
 
 The "locations" can be any of the following:
-* Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme). These should be [ISO 3166-1 2 or 3 letter country codes](https://en.wikipedia.org/wiki/List_of_countries_by_United_Nations_geoscheme) or [UN M.49 numeric codes](https://en.wikipedia.org/wiki/UN_M49).<br/>_Example: `"de"`_<br/>Tip: The M49 code for the whole world is `"001"`.
-* Filenames for custom `.geojson` features. If you want to use a custom feature, you'll need to add these under the `features/` folder (see [Feature Files](Feature-Files) for more details).
 
-You can view examples and learn more about working with `locationSets` in the [@ideditor/location-conflation](https://github.com/ideditor/location-conflation/blob/main/README.md) project.
+- Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme).
+These include [ISO 3166-1 2 or 3 letter country codes](https://en.wikipedia.org/wiki/List_of_countries_by_United_Nations_geoscheme), [UN M.49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.
+_Example: `"de"`_
 
-⚡️ You can test locationSets on this interactive map:  https://ideditor.github.io/location-conflation/
+- Filenames for custom `.geojson` features (aka [geofence](https://en.wikipedia.org/wiki/Geo-fence)). To reference a custom feature, you'll need to add these under the `features/` folder (see [Feature Files](Feature-Files) for more details).
+_Example: `"new_jersey.geojson"`_
 
+##### 👉 `locationSet` Tips:
+- The M49 code for the whole world is `"001"`
+- A current list of supported codes can be found at <https://ideditor.codes>
+- You can view examples and learn more about working with `locationSets` in the [@ideditor/location-conflation](https://github.com/ideditor/location-conflation/blob/main/README.md) project.
+- You can test locationSets on this interactive map:  https://ideditor.github.io/location-conflation/
 
-##### `tags` (required)
+---
+
+#### tags
+<sub>
+<table>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>Object {}</code></td></tr>
+</table>
+</sub>
 
 Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature.
 
+---
 
-##### `matchNames`/`matchTags` (optional)
+#### matchNames, matchTags
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array [String]</code></td></tr>
+</table>
+</sub>
 
 Brands are often tagged inconsistently in OpenStreetMap.  For example, some mappers write "International House of Pancakes" and others write "IHOP".
 
@@ -260,6 +299,7 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
 
 `matchNames` and `matchTags` properties can be used to list the less-preferred alternatives.
 
+<sub>
 ```js
 "properties": {
   "path": "brands/amenity/fast_food"      // all items in this file will match the tag `amenity=fast_food`
@@ -286,6 +326,7 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
   },
   …
 ```
+</sub>
 
 👉 The matcher code also has some useful automatic behaviors…
 
@@ -304,22 +345,29 @@ _Tags in a match group will automatically match any other tags in the same match
 
 👉 Bonus: The build script will automatically remove extra `matchNames` and `matchTags` that are unnecessary.
 
+---
 
-##### `note` (optional)
+#### note
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+</table>
+</sub>
 
 You can optionally add a `note` property to any item.  The note can contain any text useful for maintaining the index - for example, information about the brand's status, or a link to a GitHub issue.
 
 The notes just stay with the name-suggestion-index; they aren't OpenStreetMap tags or used by other software.
 
+<sub>
 ```js
-  {
-    "displayName": "United Bank (Connecticut)",
-    "id": "unitedbank-28419b",
-    "locationSet": { "include": ["peoples_united_bank_ct.geojson"] },
-    "note": "Merged into People's United Bank (Q7165802) in 2019, see https://en.wikipedia.org/wiki/United_Financial_Bancorp",
-    "tags": {
-      …
-    }
-  },
+{
+  "displayName": "United Bank (Connecticut)",
+  "id": "unitedbank-28419b",
+  "locationSet": { "include": ["peoples_united_bank_ct.geojson"] },
+  "note": "Merged into People's United Bank (Q7165802) in 2019, see https://en.wikipedia.org/wiki/United_Financial_Bancorp",
+  "tags": { … }
+}
 ```
+</sub>
 
