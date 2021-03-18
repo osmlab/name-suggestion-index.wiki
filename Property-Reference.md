@@ -1,55 +1,69 @@
 ## Category Properties
 
+Category properties appear at the top of each category file.
+
+```js
+  "properties": {
+    "path": "brands/amenity/bar",
+    "skipCollection": true,
+    "preserveTags": ["^name"],
+    "exclude": {
+      "generic": ["^(pool|snack)?\\s?bar$"],
+      "named": ["^уют$"]
+    }
+  },
+```
+
 - [path](#path)
-- [preserveTags](#preserveTags)
 - [skipCollection](#skipCollection)
+- [preserveTags](#preserveTags)
 - [exclude](#exclude)
   - [generic](#exclude.generic)
   - [named](#exclude.named)
 
 
 #### `path`
+The path for this category in the form tree/key/value.
 <table>
 <tr><td>Required     </td><td>yes</td></tr>
-<tr><td>Description  </td><td>The path for this category in the form tree/key/value</td></tr>
 <tr><td>Type         </td><td><code>String</code></td></tr>
 <tr><td>Example      </td><td><code>"brands/amenity/cafe"</code></td></tr>
 <table>
 
-#### `peserveTags`
-<table>
-<tr><td>Required     </td><td>no</td></tr>
-<tr><td>Description  </td><td>For tags matching these regular expressions, values in NSI should not replace an existing value in OSM</td></tr>
-<tr><td>Type         </td><td><code>Array[String]</code></td></tr>
-<tr><td>Example      </td><td><code>["^name"]</code></td></tr>
-<table>
-
 #### `skipCollection`
+If 'true', skip the step to merge in new names collected from the OSM planet
 <table>
 <tr><td>Required     </td><td>no</td></tr>
-<tr><td>Description  </td><td>If 'true', skip the step to merge in new names collected from the OSM planet</td></tr>
 <tr><td>Type         </td><td><code>Boolean</code></td></tr>
 <tr><td>Default      </td><td><code>false</code></td></tr>
 <table>
 
-#### `exclude`
+#### `preserveTags`
+For tags matching these regular expressions, values in NSI should not replace an existing value in OSM
 <table>
 <tr><td>Required     </td><td>no</td></tr>
-<tr><td>Description  </td><td>Regular expressions to match names that should be excluded from this category</td></tr>
+<tr><td>Type         </td><td><code>Array[String]</code></td></tr>
+<tr><td>Example      </td><td><code>["^name"]</code></td></tr>
+<table>
+
+#### `exclude`
+Regular expressions to match names that should be excluded from this category
+<table>
+<tr><td>Required     </td><td>no</td></tr>
 <tr><td>Type         </td><td><code>Object</code></td></tr>
 <table>
 
 ##### `exclude.generic`
+Patterns to match generic names that should be excluded (e.g. 'restaurant', 'burger')
 <table>
 <tr><td>Required     </td><td>no</td></tr>
-<tr><td>Description  </td><td>Patterns to match generic names that should be excluded (e.g. 'restaurant', 'burger')</td></tr>
 <tr><td>Type         </td><td><code>Array[String]</code></td></tr>
 <table>
 
 ##### `exclude.named`
+Patterns to match proper names to exclude from this category (e.g. 'china wok', 'pizza king')
 <table>
 <tr><td>Required     </td><td>no</td></tr>
-<tr><td>Description  </td><td>Patterns to match proper names to exclude from this category (e.g. 'china wok', 'pizza king')</td></tr>
 <tr><td>Type         </td><td><code>Array[String]</code></td></tr>
 <table>
 
