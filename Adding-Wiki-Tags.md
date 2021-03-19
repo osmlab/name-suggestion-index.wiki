@@ -10,22 +10,22 @@ You can use the online file editor on GitHub to edit the category files.
 
 1. Find an entry in a brand file that is missing these tags:
 
-    In `data/brands/amenity/fast_food.json`:
+  In `data/brands/amenity/fast_food.json`:
 
-    ```js
-    {
-      "displayName": "Chipotle",
-      "id": "chipotle-658eea",
-      "locationSet": { "include": ["us"] }
-      "matchNames": ["chipotle mexican grill"],
-      "tags": {
-        "amenity": "fast_food",
-        "brand": "Chipotle",
-        "cuisine": "mexican",
-        "name": "Chipotle"
-      }
-    },
-    ```
+  ```js
+  {
+    "displayName": "Chipotle",
+    "id": "chipotle-658eea",
+    "locationSet": { "include": ["us"] }
+    "matchNames": ["chipotle mexican grill"],
+    "tags": {
+      "amenity": "fast_food",
+      "brand": "Chipotle",
+      "cuisine": "mexican",
+      "name": "Chipotle"
+    }
+  },
+  ```
 
 2. Google for that brand - if you are lucky, you might find the Wikipedia page right away.
 
@@ -109,7 +109,7 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 2. Google for that brand - if you are lucky, you might find the Wikipedia page right away.
 
     > <br></br>
-    > 👉 Tip: You might want to narrow you search by Googling with a `site:` filter:  `"かっぱ寿司 site:ja.wikipedia.org"`
+    > 👉 Tip: You might want to narrow you search by Googling with a `site:` filter:  `"かっぱ寿司 site:ja.wikipedia.org"`<br></br>
     > <br></br>
 
     From these results, we can know that the brand is "Kappazushi", owned by a Japanese company
@@ -211,7 +211,7 @@ Because we don't specify a bounding box, this will perform a global query.
     ```
 
     > <br></br>
-    > 👉 Tip: The browsable index at <https://nsi.guide/> can open Overpass Turbo with the query already set up for you.
+    > 👉 Tip: The browsable index at <https://nsi.guide/> can open Overpass Turbo with the query already set up for you.<br></br>
     > <br></br>
 
 
