@@ -1,8 +1,8 @@
 Each category file contains an `Array` of `items` that belong to that catetory.
 
 The items can include:
-- ["Normal" items](#normal-items) - items representing brands, flags, routes, or other map features
-- ["Templates"](#template-items) - placeholders that will **expand all the normal items** from another "source" category, but modify the source tags to fit the destination category.
+- ["Normal" items](#normal-items) - items representing brands, flags, routes, or other map features.
+- [Templates](#templates) - placeholders that will **expand all the normal items** from another source category, but modify the source tags to fit the destination category.
 
 You can include both normal and template items in the same `items` Array.
 
@@ -28,7 +28,7 @@ You can include both normal and template items in the same `items` Array.
   …
 ```
 
-"Normal" item properties:
+Normal item properties:
 - [displayName](#displayName)
 - [id](#id)
 - [locationSet](#locationSet)
@@ -272,7 +272,7 @@ Each item requires a `tags` value.  This is just an Object containing all the Op
 
 Templates can appear in the `items` Array alongside the "normal" items.
 
-A template is placeholder that will **expand all the normal items** from another "source" category, but modify the source tags to fit the destination category.
+A template is placeholder that will **expand all the normal items** from another source category, but modify the source tags to fit the destination category.
 
 Templates are used in the name-suggestion-index to implement several convenient rules:
 - For each Bank in `brands/amenity/bank`, create an ATM in `brands/amenity/atm` but with the `operator` set to the bank
@@ -303,7 +303,7 @@ See also [issue #2883](https://github.com/osmlab/name-suggestion-index/issues/28
   …
 ```
 
-"Template" item properties:
+Template item properties:
 - [templateSource](#templateSource)
 - [templateTags](#templateTags)
 - [templateInclude](#templateInclude)
@@ -350,7 +350,7 @@ For example, to copy the bank `brand` tags to ATM `operator` tags:
 },
 ```
 
-You can also create "empty" tags to indicate that a source tag should not be copied.
+You can also use empty tags to indicate that a source tag should not be copied.
 For example, to expand bus stops for every bus route, you can remove the source `route` tag like this:
 ```js
 {
