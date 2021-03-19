@@ -8,7 +8,7 @@ Contributing to the index
 - [Working with Wikidata](Working-with-Wikidata)
 
 ## Advanced Topics
-- [Custom Geofences](Feature-Files)
+- [Feature Files (geofences)](Feature-Files)
 - [Config Files](Config-Files)
 - Property Reference
   - [Category Properties](Category-Property-Reference)
