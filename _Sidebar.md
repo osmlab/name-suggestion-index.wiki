@@ -12,7 +12,7 @@ Contributing to the index
 - [Config Files](Config-Files)
 - Property Reference
   - [Category Properties](Category-Property-Reference)
-  - [Item Properties](Category-Property-Reference)
+  - [Item Properties](Item-Property-Reference)
 
 ## For Developers
 Information for developers using the name-suggestion-index in another project.
