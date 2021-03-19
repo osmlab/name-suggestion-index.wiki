@@ -10,26 +10,26 @@ You can use the online file editor on GitHub to edit the category files.
 
 1. Find an entry in a brand file that is missing these tags:
 
-  In `data/brands/amenity/fast_food.json`:
+    In `data/brands/amenity/fast_food.json`:
 
-  ```js
-  {
-    "displayName": "Chipotle",
-    "id": "chipotle-658eea",
-    "locationSet": { "include": ["us"] }
-    "matchNames": ["chipotle mexican grill"],
-    "tags": {
-      "amenity": "fast_food",
-      "brand": "Chipotle",
-      "cuisine": "mexican",
-      "name": "Chipotle"
-    }
-  },
-  ```
+    ```js
+    {
+      "displayName": "Chipotle",
+      "id": "chipotle-658eea",
+      "locationSet": { "include": ["us"] }
+      "matchNames": ["chipotle mexican grill"],
+      "tags": {
+        "amenity": "fast_food",
+        "brand": "Chipotle",
+        "cuisine": "mexican",
+        "name": "Chipotle"
+      }
+    },
+    ```
 
 2. Google for that brand - if you are lucky, you might find the Wikipedia page right away.
 
-<img width="600px" alt="Google for Chipotle" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/chipotle_1.png"/>
+    <img width="600px" alt="Google for Chipotle" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/chipotle_1.png"/>
 
 3. From the Wikipedia page URL, you can identify the `brand:wikipedia` value.
 
@@ -78,9 +78,11 @@ You can use the online file editor on GitHub to edit the category files.
     _(comments added for clarity)_
 
 6. (optional) Rebuild and submit a pull request.
+    - Run `npm run build`
+    - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
-    * Run `npm run build`
-    * If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
+    If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
+    GitHub will test your changes, and a maintainer will run `npm run build` later.
 
 
 &nbsp;
@@ -172,6 +174,8 @@ Because this is a Japanese brand, we will link to the Japanese Wikipedia page.
     * Run `npm run build`
     * If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
+    If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
+    GitHub will test your changes, and a maintainer will run `npm run build` later.
 
 &nbsp;
 
@@ -191,33 +195,5 @@ If it is a notable brand, you can add it manually to establish a preferred taggi
 4. If instances of this brand are commonly mistagged add the `"matchNames": []` key to list these. Again, refer to [Category Files](Category-Files) for syntax.
 
 5. (optional) Run `npm run build`
-
-
-&nbsp;
-
-## Using Overpass Turbo
-
-Sometimes you might want to know the locations where a feature exists in OpenStreetMap.
-Overpass Turbo can show them on a map:
-
-1. Go to https://overpass-turbo.eu/
-
-2. Enter your query like this, replacing the `name` and other OpenStreetMap tags.
-Because we don't specify a bounding box, this will perform a global query.
-
-    ```
-    nwr["name"="かっぱ寿司"]["amenity"="fast_food"];
-    out center;
-    ```
-
-    > <br></br>
-    > 👉 Tip: The browsable index at <https://nsi.guide/> can open Overpass Turbo with the query already set up for you.<br></br>
-    > <br></br>
-
-
-3. Click run to view the results.
-
-    As expected, the "かっぱ寿司" (Kappazushi) locations are all concentrated in Japan.
-
-    <img width="600px" alt="Overpass search for かっぱ寿司" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/overpass.png"/>
-
+    If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
+    GitHub will test your changes, and a maintainer will run `npm run build` later.
