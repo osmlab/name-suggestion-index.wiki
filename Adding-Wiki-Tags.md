@@ -1,5 +1,5 @@
 
-Contributing `*:wikipedia` and `*:wikidata` tags is a very useful task that anybody can help with.
+Contributing `*:wikipedia` and `*:wikidata` tags is a very useful task that anybody can help with. It involves a little bit of Internet research.
 
 You can use the online file editor on GitHub to edit the category files under `/data/*` and send a Pull Request with your changes.
 
@@ -27,7 +27,7 @@ You can use the online file editor on GitHub to edit the category files under `/
 
     &nbsp;
 
-2. Google for that brand - if you are lucky, you might find the Wikipedia page right away.
+2. Google for that brand - if you are lucky, you might find a Wikipedia page right away.
 
     <img width="600px" alt="Google for Chipotle" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/chipotle_1.png"/>
 
@@ -162,6 +162,14 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
     * `"cuisine": "sushi"` OpenStreetMap tag
     * Also check the `"locationSet"` property to make sure it is accurate.
 
+    It may seem redundant to add both `"name": "かっぱ寿司"` and also `"name:ja": "かっぱ寿司"` tags. We follow this convention because some validator software will complain if there is a `name` tag and no matching language tag, such as `name:ja`.
+
+    > <br></br>
+    > 👉 Important: When an item has any `name:xx` language tags, make sure there exists a `name:xx` tag that matches the `name` tag.<br></br>
+    > <br></br>
+
+    See also [issue #2245](https://github.com/osmlab/name-suggestion-index/issues/2245#issuecomment-471040751)
+
     ```js
     {
       "displayName": "かっぱ寿司",
@@ -212,5 +220,6 @@ If it is a notable brand, you can add it manually to establish a preferred taggi
 4. If instances of this brand are commonly mistagged add the `"matchNames": []` key to list these. Again, refer to [Category Files](Category-Files) for syntax.
 
 5. (optional) Run `npm run build`
+
     If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
     GitHub will test your changes, and a maintainer will run `npm run build` later.
