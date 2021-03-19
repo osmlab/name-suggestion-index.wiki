@@ -124,7 +124,7 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
     > 👉 Tip: You might want to narrow you search by Googling with a `site:` filter:  `"かっぱ寿司 site:ja.wikipedia.org"`<br></br>
     > <br></br>
 
-    From these results, we can know that the brand is "Kappazushi", owned by a Japanese company
+    From these results, we can know that the brand is "Kappa Sushi", owned by a Japanese company
     called "Kappa Create".  We can also find the Wikipedia page.
 
     <img width="600px" alt="Google for かっぱ寿司" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/kappa_1.png"/>
@@ -156,7 +156,7 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 5. Update the brand file, in this case `brands/amenity/fast_food.json`:
 
     We can add:
-    * `"brand:en"` and `"name:en"` tags to contain the English name "Kappazushi"
+    * `"brand:en"` and `"name:en"` tags to contain the English name "Kappa Sushi"
     * `"name:ja"` and `"brand:ja"` tags to contain the local name "かっぱ寿司"
     * `"brand:wikipedia"` and `"brand:wikidata"` tags
     * `"cuisine": "sushi"` OpenStreetMap tag
@@ -172,18 +172,18 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
     ```js
     {
       "displayName": "かっぱ寿司",
-      "id": "kappazushi-3e7699",
+      "id": "kappasushi-3e7699",
       "locationSet": {"include": ["jp"]},
       "tags": {
         "amenity": "fast_food",
         "brand": "かっぱ寿司",
-        "brand:en": "Kappazushi",            // added
+        "brand:en": "Kappa Sushi",           // added
         "brand:ja": "かっぱ寿司",            // added
         "brand:wikipedia": "ja:かっぱ寿司",     // added
         "brand:wikidata": "Q11263916",        // added
         "cuisine": "sushi",                   // added
         "name": "かっぱ寿司",
-        "name:en": "Kappazushi",              // added
+        "name:en": "Kappa Sushi",             // added
         "name:ja": "かっぱ寿司"               // added
       }
     },
