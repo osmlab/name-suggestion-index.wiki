@@ -1,6 +1,10 @@
-Each category file contains an `Array` of items that belong to that catetory.
+Each category file contains an `Array` of `items` that belong to that catetory.
 
-Items can either be [normal items](#normal-items) or [template items](#template-items).
+The items can include:
+- ["Normal" items](#normal-items) - items representing brands, flags, routes, or other map features
+- ["Templates"](#template-items) - placeholders that will **expand all the normal items** from another "source" category, but modify the source tags to fit the destination category.
+
+You can include both normal and template items in the same `items` Array.
 
 
 ## Normal Items
@@ -264,13 +268,13 @@ Each item requires a `tags` value.  This is just an Object containing all the Op
 
 &nbsp;
 
-## Template Items
+## Templates
 
-Template items can appear in the `items` Array alongside the normal items.
+Templates can appear in the `items` Array alongside the "normal" items.
 
-A template item will **expand all the items** from another "source" category, but modify the source tags to fit the destination category.
+A template is placeholder that will **expand all the normal items** from another "source" category, but modify the source tags to fit the destination category.
 
-Template items are used in the name-suggestion-index to implement several convenient rules:
+Templates are used in the name-suggestion-index to implement several convenient rules:
 - For each Bank in `brands/amenity/bank`, create an ATM in `brands/amenity/atm` but with the `operator` set to the bank
 - For each Post Office in `operators/amenity/post_office`, create a Post Box item in `operators/amenity/post_box`
 - For each Bus Route in `transit/route/bus`, create a Bus Stop item in `transit/highway/bus_stop`
@@ -357,7 +361,6 @@ For example, to expand bus stops for every bus route, you can remove the source 
   }
 }
 ```
-
 
 ---
 
