@@ -75,16 +75,17 @@ By default, all of the tags as they appear in NSI are how they should appear on 
 In some situations, we want to leave an existing OSM tag value alone.  `preserveTags` contains an Array of regular expressions to match OSM keys where we want to preserve any existing tag value and never suggest a replacement.
 
 > <br></br>
-> The `preserveTags` property can be set per-category (applying to all items in a category) or per-item. <br></br>
+> 👉 The `preserveTags` property can be set per-category (applying to all items in a category) or per-item. <br></br>
 > <br></br>
 
-`preserveTags` is useful for tags such as `"^name"` (key starts with "name"), in categories where the `name` tag is expected to be unique:
+`preserveTags` is useful for tags such as `"^name"` in categories where the `name` tag is expected to be unique:
 - Cinemas ("AMC Mountainside 10")
 - Hotels ("Embassy Suites Berkeley Heights")
 - Auto Dealerships ("Toyota Autoland Route 22")
-- Pubs ()
+- Pubs ("Pitcher & Piano Birmingham")
+- and others…
 
-`preserveTags` is also used for the flagpole features - `"^flag:name"` (key starts with "flag:name"):
+`preserveTags` is also used for the flagpole features - `"^flag:name"`:
 - Because `flag:name` is expected to be written in the local language and shouldn't be replaced
 
 See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
@@ -123,18 +124,15 @@ These lists are useful for 2 things:
 
 See also [issue #4924](https://github.com/osmlab/name-suggestion-index/issues/4924).
 
-#### exclude.generic
-Regular expressions to match **generic names** that should be excluded (e.g. 'restaurant', 'burger', 'food court')
+##### exclude.generic
+Regular expressions to match **generic names** to exclude (e.g. 'restaurant', 'burger', 'food court')
+- Generic names are values found commonly used in the `name` tag, but they are not really names.
+- For these, iD should warn the user "Don't put 'food court' in the name tag".
 
-Generic names are commonly used in the `name` tag, but they are not really names.
-- For these, iD should warn the user "Hey don't put 'food court' in the name tag".
-
-
-#### exclude.named
-Regular expressions to match **proper names** to exclude from this category (e.g. 'China Wok', 'Pizza King', 'Kebabai')
-
-Proper names are real names like "Kebabai" that is just common, but not operating as a brand.
-- For these, iD should just let it be. We don't want these in NSI, but we don't want to warn users about it either.
+##### exclude.named
+Regular expressions to match **proper names** to exclude (e.g. 'China Wok', 'Pizza King', 'Kebabai')
+- Proper names are real names like "Kebabai" that are just common, but not operating as a brand.
+- For these, iD should just let it be.  We don't want these in NSI, but we don't want to warn users about it either.
 
 
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet

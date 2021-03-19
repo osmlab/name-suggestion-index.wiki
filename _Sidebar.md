@@ -10,7 +10,7 @@ Contributing to the index
 ## Advanced Topics
 - [Custom Geofences](Feature-Files)
 - [Config Files](Config-Files)
-- **Property Reference**
+- Property Reference
   - [Category Properties](Category-Property-Reference)
   - [Item Properties](Category-Property-Reference)
 

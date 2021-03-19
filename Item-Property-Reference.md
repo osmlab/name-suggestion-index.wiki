@@ -1,9 +1,9 @@
 Each category file contains an `Array` of items that belong to that catetory.
 
-Items can either be **normal** items or **template** items.
+Items can either be [normal items](#NormalItems) or [template items](#TemplateItems).
 
 
-### Normal items
+## Normal Items
 
 ```js
 "items": [
@@ -129,7 +129,7 @@ _Example: `"de"`_
 - Filenames for custom `.geojson` features (aka [geofence](https://en.wikipedia.org/wiki/Geo-fence)). To reference a custom feature, you'll need to add these under the `features/` folder (see [Feature Files](Feature-Files) for more details).
 _Example: `"new_jersey.geojson"`_
 
-#### 👉 `locationSet` Tips:
+#### `locationSet` Tips:
 - The M49 code for the whole world is `"001"`
 - A current list of supported codes can be found at <https://ideditor.codes>
 - You can view examples and learn more about working with `locationSets` in the [@ideditor/location-conflation](https://github.com/ideditor/location-conflation/blob/main/README.md) project.
@@ -193,7 +193,10 @@ You don't need to add `matchTags` for:
 For example, you don't need add `matchTags: ["shop/doityourself"]` to every "shop/hardware" and vice versa.
 _Tags in a match group will automatically match any other tags in the same match group._
 
-👉 Bonus: The build script will automatically remove extra `matchNames` and `matchTags` that are unnecessary.
+> <br></br>
+> 👉 Bonus: The build script will automatically remove extra `matchNames` and `matchTags` that are unnecessary.<br></br>
+> <br></br>
+
 
 ---
 
@@ -213,7 +216,7 @@ By default, all of the tags as they appear in NSI are how they should appear on 
 In some situations, we want to leave an existing OSM tag value alone.  `preserveTags` contains an Array of regular expressions to match OSM keys where we want to preserve any existing tag value and never suggest a replacement.
 
 > <br></br>
-> The `preserveTags` property can be set per-category (applying to all items in a category) or per-item. <br></br>
+> 👉 The `preserveTags` property can be set per-category (applying to all items in a category) or per-item.<br></br>
 > <br></br>
 
 `preserveTags` is useful for tags such as `"^name"` (key starts with "name"), on items where the `name` tag is expected to be unique:
@@ -256,6 +259,75 @@ The notes just stay with the name-suggestion-index; they aren't OpenStreetMap ta
 </sub>
 
 Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature.
+
+---
+
+&nbsp;
+
+## Template Items
+
+Template items can appear in the `items` Array alongside the normal items.
+
+A template item will **expand all the items** from another "source" category, but modify the source tags to fit the destination category.
+
+Template items are used in the name-suggestion-index to implement several convenient rules:
+- For each Bank in `brands/amenity/bank`, create an ATM in `brands/amenity/atm` but with the `operator` set to the bank
+- For each Post Office in `operators/amenity/post_office`, create a Post Box item in `operators/amenity/post_box`
+- For each Bus Route in `transit/route/bus`, create a Bus Stop item in `transit/highway/bus_stop`
+- and more…
+
+See also [issue #2883](https://github.com/osmlab/name-suggestion-index/issues/2883)
+
+
+```js
+"properties": {
+  "path": "brands/amenity/atm",
+  "skipCollection": true,
+  "exclude": {"generic": ["^atm$"]}
+},
+"items": [
+  …
+  {
+    "templateSource": "brands/amenity/bank",
+    "templateTags": {
+      "amenity": "atm",
+      "operator": "{source.tags.brand}",
+      "operator:wikidata": "{source.tags.brand:wikidata}",
+      "operator:wikipedia": "{source.tags.brand:wikipedia}"
+    }
+  },
+  …
+```
+
+"Template" item properties:
+- templateSource
+- templateTags
+
+---
+
+### templateSource
+<sub>
+<table>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+<tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
+</table>
+</sub>
+
+templateSource
+
+---
+
+### templateTags
+<sub>
+<table>
+<tr><td>Required</td><td>yes</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+<tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
+</table>
+</sub>
+
+templateTags
 
 
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet
