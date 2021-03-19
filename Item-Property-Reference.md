@@ -328,10 +328,9 @@ A tree/key/value path to use as the source of the expanded items.
 </table>
 </sub>
 
-Tags to change from the source item tags.
+By default, all source item tags are copied as-is into the destination item tags.
 
-By default, all source item tags are copied to the destination item tags.
-The `templateTags` Object contains the tags which should be different.
+The `templateTags` Object contains the tags which should be different (added, modified, or removed).
 
 You can use replacement tokens in the form `{source.tags.key}` to refer to source tag values.
 For example, to copy the bank `brand` tags to ATM `operator` tags:
@@ -370,8 +369,11 @@ For example, to expand bus stops for every bus route, you can remove the source 
 </table>
 </sub>
 
-[Regular expressions][regex] to match source item `id` to be included.
-If not specified, all source items are included.
+By default, a template will expand all source items into destination items.
+
+If `templateInclude` is specified, only the source items with `id` matching the [regular expressions][regex] in the `templateInclude` Array will be included.
+
+See also [issue #4866](https://github.com/osmlab/name-suggestion-index/issues/4866)
 
 ---
 
@@ -383,8 +385,11 @@ If not specified, all source items are included.
 </table>
 </sub>
 
-[Regular expressions][regex] to match source item `id` to be excluded.
-If not specified, all source items are included.
+By default, a template will expand all source items into destination items.
+
+If `templateExclude` is specified, source items with `id` matching the [regular expressions][regex] in the `templateExclude` Array will be excluded.
+
+See also [issue #4866](https://github.com/osmlab/name-suggestion-index/issues/4866)
 
 
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet
