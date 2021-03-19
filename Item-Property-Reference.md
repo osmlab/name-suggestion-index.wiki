@@ -1,6 +1,6 @@
 Each category file contains an `Array` of items that belong to that catetory.
 
-Items can either be [normal items](#NormalItems) or [template items](#TemplateItems).
+Items can either be [normal items](#normal-items) or [template items](#template-items).
 
 
 ## Normal Items
@@ -300,8 +300,10 @@ See also [issue #2883](https://github.com/osmlab/name-suggestion-index/issues/28
 ```
 
 "Template" item properties:
-- templateSource
-- templateTags
+- [templateSource](#templateSource)
+- [templateTags](#templateTags)
+- [templateInclude](#templateInclude)
+- [templateExclude](#templateExclude)
 
 ---
 
@@ -310,11 +312,11 @@ See also [issue #2883](https://github.com/osmlab/name-suggestion-index/issues/28
 <table>
 <tr><td>Required</td><td>yes</td></tr>
 <tr><td>Type    </td><td><code>String</code></td></tr>
-<tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
+<tr><td>Example </td><td><code>"brands/amenity/bank"</code></td></tr>
 </table>
 </sub>
 
-templateSource
+A tree/key/value path to use as the source of the expanded items.
 
 ---
 
@@ -322,12 +324,67 @@ templateSource
 <sub>
 <table>
 <tr><td>Required</td><td>yes</td></tr>
-<tr><td>Type    </td><td><code>String</code></td></tr>
-<tr><td>Example </td><td><code>"McDonald's"</code></td></tr>
+<tr><td>Type    </td><td><code>Object {}</code></td></tr>
 </table>
 </sub>
 
-templateTags
+Tags to change from the source item tags.
+
+By default, all source item tags are copied to the destination item tags.
+The `templateTags` Object contains the tags which should be different.
+
+You can use replacement tokens in the form `{source.tags.key}` to refer to source tag values.
+For example, to copy the bank `brand` tags to ATM `operator` tags:
+```js
+{
+  "templateSource": "brands/amenity/bank",
+  "templateTags": {
+    "amenity": "atm",
+    "operator": "{source.tags.brand}",
+    "operator:wikidata": "{source.tags.brand:wikidata}",
+    "operator:wikipedia": "{source.tags.brand:wikipedia}"
+  }
+},
+```
+
+You can also create "empty" tags to indicate that a source tag should not be copied.
+For example, to expand bus stops for every bus route, you can remove the source `route` tag like this:
+```js
+{
+  "templateSource": "transit/route/bus",
+  "templateTags": {
+    "highway": "bus_stop",
+    "route": ""
+  }
+}
+```
+
+
+---
+
+### templateInclude
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[Regex Strings]</code></td></tr>
+</table>
+</sub>
+
+[Regular expressions][regex] to match source item `id` to be included.
+If not specified, all source items are included.
+
+---
+
+### templateExclude
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[Regex Strings]</code></td></tr>
+</table>
+</sub>
+
+[Regular expressions][regex] to match source item `id` to be excluded.
+If not specified, all source items are included.
 
 
 [regex]: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions/Cheatsheet
