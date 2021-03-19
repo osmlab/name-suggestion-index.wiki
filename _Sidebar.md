@@ -8,9 +8,11 @@ Contributing to the index
 - [Working with Wikidata](Working-with-Wikidata)
 
 ## Advanced Topics
-- [Property Reference](Property-Reference)
 - [Custom Geofences](Feature-Files)
 - [Config Files](Config-Files)
+- **Property Reference**
+  - [Category Properties](Category-Property-Reference)
+  - [Item Properties](Category-Property-Reference)
 
 ## For Developers
 Information for developers using the name-suggestion-index in another project.
