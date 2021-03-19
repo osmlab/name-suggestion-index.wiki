@@ -1,14 +1,18 @@
-Editing pages on Wikidata is something that anybody can do.  It helps not just our project, but anybody who uses this data for other purposes too!  You can read more about contributing to Wikidata [here](https://www.wikidata.org/wiki/Wikidata:Contribute).
+Editing pages on Wikidata is something that anybody can do.
+It helps not just our project, but anybody who uses this data for other purposes too!
+You can read more about contributing to Wikidata [here](https://www.wikidata.org/wiki/Wikidata:Contribute).
 
 - Add Wikidata pages for items that don't yet have them.
 - Improve the labels and descriptions on the Wikidata pages.
 - Translate the labels and descriptions to more languages.
-- Add social media accounts under the "Identifiers" section.  If a brand or organization has a Facebook or Twitter account, we can fetch its logo automatically.
+- Add social media accounts under the "Identifiers" section.  If a brand or organization has a Facebook or Twitter account, name-suggestion-index can fetch its logo automatically.
 
 > <br></br>
 > 👉 &nbsp; The browsable index at [https://nsi.guide](https://nsi.guide) can show you where the Wikidata information is missing or incomplete.<br></br>
 > <br></br>
 
+
+&nbsp;
 
 ### Adding properties to Wikidata
 
@@ -20,6 +24,8 @@ Social media links are often displayed on the official web site of a brand, maki
 <img width="730px" alt="Checking Twitter references in Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata-applebees-twitter.png"/>
 
 
+&nbsp;
+
 ### Adding references to Wikidata
 
 Wikidata pages without a matching Wikipedia article should have some additional references by independent sources. For our purposes, the easiest one to add is usually something in form of "this shop brand had N shops on some specific date".
@@ -29,6 +35,8 @@ Wikidata pages without a matching Wikipedia article should have some additional 
 
 If adding a general reference, you can use "described at URL" (P973) as a top-level claim.  The ideal would be links to articles in major newspapers that are primarily about the brand in question.  Press releases and articles guest-written by the CEO are not as good.
 
+
+&nbsp;
 
 ### Creating Wikidata pages
 

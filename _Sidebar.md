@@ -5,7 +5,8 @@
 Contributing to the index
 - [Overview](Contributing)
 - [Category Files](Category-Files)
-- [Working with Wikidata](Working-with-Wikidata)
+- [Adding Wiki Tags](Adding-Wiki-Tags)
+- [Editing Wikidata](Editing-Wikidata)
 
 ## Advanced Topics
 - [Feature Files (geofences)](Feature-Files)

@@ -1,7 +1,10 @@
-<!--
-### tl;dr
 
-##### :raised_hand: &nbsp; How to help:
+
+
+AAAAAAAAAAA
+
+
+#### :raised_hand: &nbsp; How to help:
 
 * [Prerequisites & installation instruction in the README](https://github.com/osmlab/name-suggestion-index#prerequisites)
 * `npm run build` will reprocess the files and output warnings
@@ -9,39 +12,6 @@
 * Add `brand:wikidata` and `brand:wikipedia` tags - [show me](#female_detective--add-wiki-tags)
 * Add missing brands - [show me](#convenience_store--add-missing-brands)
 * Edit Wikidata in compliance with their policies - [show me](#memo--edit-wikidata)
-
-👉 Tip: You can browse the index at https://nsi.guide/ to see which brands are missing Wikidata links, or have incomplete Wikipedia pages.
- -->
-
-## Background
-
-## :world_map: &nbsp; About OpenStreetMap
-
-[OpenStreetMap](https://openstreetmap.org) is a free, editable map of the whole world that is being built by volunteers.
-Features on the map are defined using _tags_.  Each tag is a `key=value` pair of text strings.
-
-For example, a McDonald's restaurant might have these tags:
-```js
-  "amenity": "fast_food",
-  "cuisine": "burger",
-  "name": "McDonald's",
-  and more tags to record its address, opening hours, and so on…
-```
-
-The `amenity=fast_food` tag identifies it as a fast food restaurant.
-
-
-&nbsp;
-
-## :bulb: &nbsp; About the name-suggestion-index
-
-The goal of this project is to define the _most correct tags_ for common features,
-and to link these features to a [Wikidata](https://www.wikidata.org/) QID identifer.
-
-- This helps people contribute to OpenStreetMap, because they can pick "McDonald's"
-from a list and not need to worry about the tags being added.
-- This helps the OpenStreetMap project because consumers can use and understand the
-data better when it is tagged consistently.
 
 
 &nbsp;
