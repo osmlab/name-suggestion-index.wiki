@@ -1,4 +1,3 @@
-
 Contributing `*:wikipedia` and `*:wikidata` tags is a very useful task that anybody can help with. It involves a little bit of Internet research.
 
 You can use the online file editor on GitHub to edit the category files under `/data/*` and send a Pull Request with your changes.
@@ -134,9 +133,9 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 3. As with English brands, you can identify the `brand:wikipedia` value from the URL. Because this is a Japanese brand, we will link to the Japanese Wikipedia page.
 
     OpenStreetMap expects this tag to be formatted like `"ja:かっぱ寿司"`.
-    * Copy the page name from the URL.
-    * Add the language prefix "ja:".
-    * Replace the underscores "\_" with spaces.
+    - Copy the page name from the URL.
+    - Add the language prefix "ja:".
+    - Replace the underscores "\_" with spaces.
 
     Although I can not read Japanese, I can identify the "Wikidata item" link because
     it always appears in the sidebar and mouseover will show the Wikidata 'Q' code in the URL.
@@ -156,11 +155,11 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 5. Update the brand file, in this case `brands/amenity/fast_food.json`:
 
     We can add:
-    * `"brand:en"` and `"name:en"` tags to contain the English name "Kappa Sushi"
-    * `"name:ja"` and `"brand:ja"` tags to contain the local name "かっぱ寿司"
-    * `"brand:wikipedia"` and `"brand:wikidata"` tags
-    * `"cuisine": "sushi"` OpenStreetMap tag
-    * Also check the `"locationSet"` property to make sure it is accurate.
+    - `"brand:en"` and `"name:en"` tags to contain the English name "Kappa Sushi"
+    - `"name:ja"` and `"brand:ja"` tags to contain the local name "かっぱ寿司"
+    - `"brand:wikipedia"` and `"brand:wikidata"` tags
+    - `"cuisine": "sushi"` OpenStreetMap tag
+    - Also check the `"locationSet"` property to make sure it is accurate.
 
     It may seem redundant to add both `"name": "かっぱ寿司"` and also `"name:ja": "かっぱ寿司"` tags. We follow this convention because some validator software will complain if there is a `name` tag and no matching language tag, such as `name:ja`.  See also [issue #2245](https://github.com/osmlab/name-suggestion-index/issues/2245#issuecomment-471040751)
 
@@ -177,14 +176,14 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
       "tags": {
         "amenity": "fast_food",
         "brand": "かっぱ寿司",
-        "brand:en": "Kappa Sushi",           // added
-        "brand:ja": "かっぱ寿司",            // added
+        "brand:en": "Kappa Sushi",             // added
+        "brand:ja": "かっぱ寿司",               // added
         "brand:wikipedia": "ja:かっぱ寿司",     // added
         "brand:wikidata": "Q11263916",        // added
         "cuisine": "sushi",                   // added
         "name": "かっぱ寿司",
         "name:en": "Kappa Sushi",             // added
-        "name:ja": "かっぱ寿司"               // added
+        "name:ja": "かっぱ寿司"                 // added
       }
     },
     ```
@@ -195,8 +194,8 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 
 6. (optional) Rebuild and submit a pull request.
 
-    * Run `npm run build`
-    * If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
+    - Run `npm run build`
+    - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
     If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
     GitHub will test your changes, and a maintainer will run `npm run build` later.
