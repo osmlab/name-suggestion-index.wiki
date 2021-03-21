@@ -82,6 +82,7 @@ In some situations, we want to leave an existing OSM tag value alone.  `preserve
 - Cinemas ("AMC Mountainside 10")
 - Hotels ("Embassy Suites Berkeley Heights")
 - Auto Dealerships ("Toyota Autoland Route 22")
+- Charging Stations ("Tesla Supercharger - EUREF Campus")
 - Pubs ("Pitcher & Piano Birmingham")
 - and others…
 
