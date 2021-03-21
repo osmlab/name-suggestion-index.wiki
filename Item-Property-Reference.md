@@ -224,6 +224,7 @@ In some situations, we want to leave an existing OSM tag value alone.  `preserve
 > <br></br>
 
 `preserveTags` is useful for tags such as `"^name"` (key starts with "name"), on items where the `name` tag is expected to be unique:
+- Amazon Locker ("Amazon Locker - Robot")
 - Apple Store ("Apple Bridgewater")
 
 See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
