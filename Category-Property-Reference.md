@@ -84,6 +84,7 @@ In some situations, we want to leave an existing OSM tag value alone.  `preserve
 - Auto Dealerships ("Toyota Autoland Route 22")
 - Charging Stations ("Tesla Supercharger - EUREF Campus")
 - Pubs ("Pitcher & Piano Birmingham")
+- Social Centers ("American Legion Post 304")
 - and others…
 
 `preserveTags` is also used for the flagpole features - `"^flag:name"`:
