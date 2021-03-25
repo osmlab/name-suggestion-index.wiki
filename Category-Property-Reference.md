@@ -132,7 +132,7 @@ Regular expressions to match **generic names** to exclude (e.g. 'restaurant', 'b
 - For these, iD should warn the user "Don't put 'food court' in the name tag".
 
 ##### exclude.named
-Regular expressions to match **proper names** to exclude (e.g. 'China Wok', 'Pizza King', 'Kebabai')
+Regular expressions to match **proper names** to exclude (e.g. 'Happy Dragon', 'Pizza King', 'Kebabai')
 - Proper names are real names like "Kebabai" that are just common, but not operating as a brand.
 - For these, iD should just let it be.  We don't want these in NSI, but we don't want to warn users about it either.
 
