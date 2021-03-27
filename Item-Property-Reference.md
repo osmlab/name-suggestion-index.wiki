@@ -126,12 +126,19 @@ Each item requires a `locationSet` to define where the item is available.  You c
 
 The "locations" can be any of the following:
 
-- Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme).
-These include [ISO 3166-1 2 or 3 letter country codes](https://en.wikipedia.org/wiki/List_of_countries_by_United_Nations_geoscheme), [UN M.49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.
-_Example: `"de"`_
+- Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme).<br/>
+  These include [ISO 3166-1 2 or 3 letter country codes](https://en.wikipedia.org/wiki/List_of_countries_by_United_Nations_geoscheme), [UN M.49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.<br><br/>
+  _Examples: `"de"`, `"001"`, `"conus"`, `"gb-sct"`, `"Q620634"`_<br><br/>
+  👉 A current list of supported codes can be found at <https://ideditor.codes>
 
-- Filenames for custom `.geojson` features (aka [geofence](https://en.wikipedia.org/wiki/Geo-fence)). To reference a custom feature, you'll need to add these under the `features/` folder (see [Feature Files](Feature-Files) for more details).
-_Example: `"new_jersey.geojson"`_
+- Filenames for custom `.geojson` features. If you want to use your own features, you need to add them under the `features/*` folder of this project (see [Feature Files](Feature-Files) for details)<br><br/>
+  Each `Feature` must have an `id` that ends in `.geojson`.<br><br/>
+  _Examples: `"de-hamburg.geojson"`, `"new_jersey.geojson"`_
+
+- Circular areas defined as `[longitude, latitude, radius?]` Array.<br><br/>
+  Radius is specified in kilometers and is optional. If not specified, it will default to a 25km radius.<br><br/>
+  _Examples: `[8.67039, 49.41882]`, `[-88.3726, 39.4818, 32]`_
+
 
 #### `locationSet` Tips:
 - The M49 code for the whole world is `"001"`
