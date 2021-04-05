@@ -5,7 +5,7 @@
 - [ ] npm run build
 - [ ] npm run wikidata
 - [ ] npm run dist  _(version number updates automatically and will print to console)_
-- [ ] git add . && git commit -m 'A.B.C'
-- [ ] git tag A.B.C
-- [ ] git push origin main A.B.C
+- [ ] git add . && git commit -m 'vA.B.C'
+- [ ] git tag vA.B.C
+- [ ] git push origin main vA.B.C
 - [ ] npm publish
