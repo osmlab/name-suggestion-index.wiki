@@ -80,7 +80,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
-  - Projects which pull name-suggestion-index from NPM or a CDN (sucn as iD) will appear updated soon after publishing
+  - Projects which pull name-suggestion-index from NPM or a CDN (such as iD) will appear updated soon after publishing
   - Publishing the code to NPM requires rights to run `npm publish`
 
 
