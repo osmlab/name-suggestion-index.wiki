@@ -42,7 +42,7 @@ The `amenity=fast_food` tag identifies it as a fast food restaurant.
 
 ## Browse the index
 
-You can browse the name-suggestion-index and check Wikidata links for accuracy at <https://nsi.guide/>.
+You can browse the name-suggestion-index and check Wikidata links for accuracy at <https://nsi.guide>.
 
 <img width="600px" alt="nsi.guide" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/nsi_guide.png"/>
 
