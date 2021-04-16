@@ -75,7 +75,7 @@ You don't need to know all of this if you just want to contribute to the index!
   - Rebuilds iD and JOSM presets, taginfo file, other output files
   - Should be run whenever the index is in a good state (build and wikidata sync has happened successfully)
   - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run dist'`
-  - Projects which pull NSI data from GitHub (such as <https://nsi.guide/>) will appear updated soon after `npm run dist`
+  - Projects which pull NSI data from GitHub (such as <https://nsi.guide>) will appear updated soon after `npm run dist`
   - Other downstream projects may pull from `dist/*` too
 
 To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
@@ -88,10 +88,10 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 
 ## Building nsi.guide
 
-<https://nsi.guide/> is a web application written in ReactJS that lets anyone browse the index.
+<https://nsi.guide> is a web application written in ReactJS that lets anyone browse the index.
 
 - `npm run appbuild`
-  - Rebuilds the ReactJS code for <https://nsi.guide/>
+  - Rebuilds the ReactJS code for <https://nsi.guide>
   - The source code for this app can be found under `app/*`
   - Only need to rebuild this when the app code changes, not when the index changes
 
