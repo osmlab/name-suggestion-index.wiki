@@ -69,7 +69,7 @@ You don't need to know all of this if you just want to contribute to the index!
 ## Releasing
 
 - `npm run dist`
-  - Takes a few seconds and builds all the files in `dist/*`
+  - Takes a few seconds and generates all the files in `dist/*`
   - The semantic version number of the project is updated automatically:
   `major.minor.patch` where patch is the date in `yyyymmdd` format
   - Rebuilds iD and JOSM presets, taginfo file, other output files
@@ -80,7 +80,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
-  - Projects which pull name-suggestion-index from NPM or a CDN (such as iD) will appear updated soon after publishing
+  - Projects which pull name-suggestion-index from NPM or a CDN (such as RapiD) will appear updated soon after publishing
   - Publishing the code to NPM requires rights to run `npm publish`
 
 
