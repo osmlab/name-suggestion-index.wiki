@@ -16,7 +16,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) version 10 or newer
+- [Node.js](https://nodejs.org/) version 12 or newer
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
 
