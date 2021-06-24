@@ -25,11 +25,11 @@ Each file is available in both regular `.json` or minified `.min.json` format.
 Each JSON file contains a block of metadata like:
 ```js
 "_meta": {
-  "version": "5.0.20210315",
-  "generated": "2021-03-15T18:21:03.025Z",
+  "version": "6.0.20210624",
+  "generated": "2021-06-24T19:01:08.972Z",
   "url": "https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/dist/featureCollection.json",
-  "hash": "c215297c0b7292e4c2c3033ec534d411"
-}
+  "hash": "13d723d1c594ef649a230954727b3f47"
+},
 ```
 
 - `version` - the semantic version of project when the file was generated:
