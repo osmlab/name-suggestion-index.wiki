@@ -119,7 +119,7 @@ See https://github.com/osmlab/name-suggestion-index/issues/5311 for ongoing disc
 - [Download the planet](http://planet.osm.org/pbf/)
   - `curl -L -o planet-latest.osm.pbf https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf`
 - Prefilter the planet file to only include named items with keys we are looking for:
-  - `osmium tags-filter planet-latest.osm.pbf -R name,brand,operator,network -o filtered.osm.pbf`
+  - `osmium tags-filter planet-latest.osm.pbf -R name,brand,operator,network --overwrite -o filtered.osm.pbf`
 
 #### Run the collection script 
 This should be done in the name-suggestion-index project. Results will go in `dist/collected/*.json`.
