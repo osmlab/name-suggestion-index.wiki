@@ -109,36 +109,9 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 
 ## Collecting names from the OSM planet
 
-This takes a long time and a lot of disk space. It can be done occasionally by project maintainers.
-
-See https://github.com/osmlab/name-suggestion-index/issues/5311 for ongoing discussion on how to make this better.
-
-#### Get a planet file and prefilter it
-- Install `osmium` command-line tool (may only be available on some environments)
-  - `apt-get install osmium-tool` or `brew install osmium-tool` or similar
-- [Download the planet](http://planet.osm.org/pbf/)
-  - `curl -L -o planet-latest.osm.pbf https://planet.openstreetmap.org/pbf/planet-latest.osm.pbf`
-- Prefilter the planet file to only include named items with keys we are looking for:
-  - `osmium tags-filter planet-latest.osm.pbf -R name,brand,operator,network --overwrite -o filtered.osm.pbf`
-
-#### Run the collection script 
-This should be done in the name-suggestion-index project. Results will go in `dist/collected/*.json`.
-This is complicated because node-osmium is available prebuilt only for older environments.
-- Try to use Node 10?  This requires something like [`nvm`](https://github.com/nvm-sh/nvm) to switch node versions.
-  - `npm run osmium:setup`
-  - `nvm use 10`
-  - `npm install`
-- Run the script
-  - `node scripts/collect_all.js /path/to/filtered.osm.pbf`
-- Try to restore your normal environment
-  - `npm run osmium:restore`
-  - `nvm use 16`
-  - `npm install`
+New: This lives over in https://github.com/ideditor/nsi-collector now.
 
 #### A new challenge
 - Attempt an `npm run build`.  Now that unique `id` properties are generated, it is possible that this command will fail.
 - This can happen if there are *multiple* new items that end up with the same `id` (e.g. "MetroBus" vs "Metrobus")
 - You'll need to just pick one to keep, then keep trying to run `npm run build` until the duplicate `id` issues are gone.
-
-#### Check in the collected names
-- `git add . && git commit -m 'Collected common names from latest planet'`
