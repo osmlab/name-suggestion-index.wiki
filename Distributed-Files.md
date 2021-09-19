@@ -6,7 +6,6 @@ The files under `dist/*` are generated:
 - `featureCollection.json` - A GeoJSON FeatureCollection containing all the custom features (geofences)
 - `taginfo.json` - List of all tags this project supports (see: https://taginfo.openstreetmap.org/)
 - `wikidata.json` - Cached data retrieved from Wikidata (names, social accounts, logos)
-- `collected/*` - Frequently occuring name tags collected from OpenStreetMap
 - `filtered/*` - Subset of name tags that we are keeping or discarding
 - `presets/*` - Preset files generated for iD and JOSM editors
 
