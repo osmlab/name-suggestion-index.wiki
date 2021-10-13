@@ -10,6 +10,7 @@ Contributing to the index
 
 ## Advanced Topics
 - [Feature Files (geofences)](Feature-Files)
+  - [Regional Features](Regional-Features)
 - [Using Overpass Turbo](Using-Overpass-Turbo)
 - [Config Files](Config-Files)
 - Property Reference
