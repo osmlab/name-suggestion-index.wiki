@@ -51,6 +51,7 @@ By default, your vector layers come in as opaque areas. To make your reference l
 
 ## Use Groups
 You can add layers to groups in the **Layers** pane. This makes it easier to keep different regions, reference layers, etc., separate, and keeps the layer list from getting too long.
+
 ![image](https://user-images.githubusercontent.com/39384515/137190653-f2661ce5-c162-480a-a80a-9c15eb1aecd6.png)
 
 ## Save a QGIS Project
