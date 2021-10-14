@@ -14,7 +14,9 @@ From there, you can simply drag the features into the map canvas. When adjusting
 This is what ensures your edits do not create overlaps or gaps, so it's *very important*. On the **Snapping Toolbar**, click the magnet icon to enable snapping. The toolbar may not be visible at first; go to **View** > **Toolbars** > **Snapping Toolbar** from the menu bar, or right-click the toolbar area and select the snapping toolbar from the context menu.
 
 On the toolbar, you will see an icon with three ways joined by a shared node:
+
 ![image](https://user-images.githubusercontent.com/39384515/137183291-785d84ed-77f4-4b97-b46c-56f8b2802981.png)
+
 Click this icon to enable topological editing.
 
 ## Enable Editing
@@ -45,8 +47,11 @@ Here are a few things that might make your life easier using QGIS.
 
 ## Reference Layers
 For several versions, QGIS has come with the OSM carto tiles as a pre-configured XYZ Tile service, which you can find in the **Browser** pane. Drag this into your map to help guide your edits. You can also bring in aerial imagery, vector layers, etc.. Vector layers have the benefit of being "snappable".
+
 ![image](https://user-images.githubusercontent.com/39384515/137189103-f521e087-56d3-44d9-8b4f-16be5a3c624f.png)
+
 By default, your vector layers come in as opaque areas. To make your reference layers actually useful, put them higher up on the layer list. For a raster layer like the OSM tiles, you can set the *Blending Mode* to something like *multiply* in order to view the layers below.
+
 ![image](https://user-images.githubusercontent.com/39384515/137189609-3f311e68-e4d1-4877-a6c5-b86ead809f79.png)
 
 ## Use Groups
