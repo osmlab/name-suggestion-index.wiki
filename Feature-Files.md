@@ -7,6 +7,8 @@ Each feature file defines a custom region (aka [geofence](https://en.wikipedia.o
   - `ca/quebec.geojson`
   - and so on…
 
+When naming a `.geojson` file, consider if the area you've drawn matches an existing [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) area. For example, if you're adding a `.geojson` for Alberta in Canada, then the [ISO 3166-2:CA](https://en.wikipedia.org/wiki/ISO_3166-2:CA) value of [ca-ab.geojson](https://github.com/osmlab/name-suggestion-index/blob/main/features/ca/CA-AB.geojson) would be ideal.
+
 ### File contents
 
 Each file should contain a single GeoJSON `Feature`.  (Note: A `FeatureCollection` containing a single `Feature` is ok too - the build script can handle this.)
