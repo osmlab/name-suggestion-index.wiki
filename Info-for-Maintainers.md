@@ -19,7 +19,7 @@ You don't need to know all of this if you just want to contribute to the index!
 - [Node.js](https://nodejs.org/) version 12 or newer
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
-# Optional programs
+### Optional programs
 - [GitHub Desktop](https://www.desktop.github.com/): a visual interface that can be used instead of using git commands
 - [Visual Studio Code](https://code.visualstudio.com/): a powerful IDE that has a built-in terminal to run npm commands
 
