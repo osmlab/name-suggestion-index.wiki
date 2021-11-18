@@ -19,6 +19,9 @@ You don't need to know all of this if you just want to contribute to the index!
 - [Node.js](https://nodejs.org/) version 12 or newer
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
+# Optional programs
+- [GitHub Desktop](https://www.desktop.github.com/): a visual interface that can be used instead of using git commands
+- [Visual Studio Code](https://code.visualstudio.com/): a powerful IDE that has a built-in terminal to run npm commands
 
 &nbsp;
 
@@ -56,6 +59,7 @@ You don't need to know all of this if you just want to contribute to the index!
 ## Syncing with Wikidata
 
 - `npm run wikidata`
+  - Requires a [secrets file](https://github.com/osmlab/name-suggestion-index/wiki/Secrets-File)
   - Takes about 15 minutes and should be run occasionally to keep NSI in sync with Wikidata
   - Fetches related Wikidata names, descriptions, logos, then updates `dist/wikidata.json`
   - Updates the Wikidata pages to contain the current NSI identifiers
