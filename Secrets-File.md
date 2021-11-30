@@ -23,5 +23,5 @@ If you don't know how to get Twitter app keys, there's a guide on how to do so b
 2. Add a standalone app
 3. Open the settings for the app and click on `Keys and tokens`
 4. Click on `Generate` under Access Token and Secret - make sure to save these to your secrets file as you won't be able to view these again without regenerating them
-5. Make as many apps as you want to avoid the rate limit. Twitter limits you to creating 10 apps with a free account (3 apps per day), which is fine for running `npm run wikidata`. 
+5. Make as many apps as you want to avoid the rate limit. Twitter limits you to creating 10 apps with a free account (3 apps per day), which is adequate for running `npm run wikidata`.
 
