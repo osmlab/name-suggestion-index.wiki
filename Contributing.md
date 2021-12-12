@@ -203,6 +203,48 @@ The "locations" can be any of the following:
 - You can view examples and learn more about working with `locationSets` in the [@ideditor/location-conflation](https://github.com/ideditor/location-conflation/blob/main/README.md) project.
 - You can test locationSets on this interactive map:  https://ideditor.github.io/location-conflation/
 
+**States within the United States**
+
+The NSI project already has `.geojson` files for [each state within the USA](https://github.com/osmlab/name-suggestion-index/tree/main/features/us). These state names follow the [ISO 3166-2:US](https://en.wikipedia.org/wiki/ISO_3166-2:US) standard, so if you wish to assign an area for [Florida](https://location-conflation.com/?locationSet=%7B%22include%22%3A%5B%22us-fl.geojson%22%5D%7D&referrer=nsi), you may use the `.geojson` file `us-fl.geojson`, for example:
+
+```js
+"locationSet": {"include": ["us-fl.geojson"]}
+```
+
+You can also use multiple states if need be, such as [Florida & Georgia](https://location-conflation.com/?locationSet=%7B%22include%22%3A%5B%22us-ga.geojson%22%2C%22us-fl.geojson%22%5D%7D&referrer=nsi), for example:
+
+```js
+"locationSet": {"include": ["us-ga.geojson","us-fl.geojson"]}
+```
+
+Or exclude states, such as everywhere in the [USA except for Florida & Georgia](https://location-conflation.com/?locationSet=%7B%22include%22%3A%20%5B%22us%22%5D%2C%20%22exclude%22%3A%5B%22us-ga.geojson%22%2C%22us-fl.geojson%22%5D%7D&referrer=nsi) for example:
+
+```js
+"locationSet": {
+  "include": ["us"],
+  "exclude": ["us-ga.geojson","us-fl.geojson"]
+}
+```
+
+The one exception is Hawaii, which is built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
+
+```js
+"locationSet": {"include": ["us-hi"]}
+```
+
+**Provinces in Canada**
+
+Similar to US States, [Canadian Provinces](https://github.com/osmlab/name-suggestion-index/tree/main/features/ca) are also available within the NSI, which follow the [ISO_3166-2:CA](https://en.wikipedia.org/wiki/ISO_3166-2:CA) naming convention, followed by the `.geojson` file extension.
+
+**States in Australia**
+
+[Australian States](https://github.com/osmlab/name-suggestion-index/tree/main/features/au) are also available within the NSI, which follow the [ISO_3166-2:AU](https://en.wikipedia.org/wiki/ISO_3166-2:AU) naming convention, followed by the `.geojson` file extension.
+
+The one exception is Tasmania, which is built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
+
+```js
+"locationSet": {"include": ["au-tas"]}
+```
 
 ##### `tags` (required)
 
