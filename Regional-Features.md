@@ -61,3 +61,5 @@ You can add layers to groups in the **Layers** pane. This makes it easier to kee
 
 ## Save a QGIS Project
 Load *all* the features from the NSI repo and save your QGIS project. This will help save you setup time if you need to adjust other boundaries in the future.
+
+_Orginally posted by [@jdcarls2](https://github.com/jdcarls2) in [#5449 (comment)](https://github.com/osmlab/name-suggestion-index/pull/5449#issuecomment-942625255)_
