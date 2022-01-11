@@ -250,6 +250,7 @@ The one exception is Tasmania, which is built-in to the [country-coder](https://
 
 Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature.
 
+Note for brands, that common tags with additional details such as "website" or "facebook" is not accepted directly. Instead a tag referencing the brand's [wikidata](https://www.wikidata.org/) entry ("[brand:wikidata](https://wiki.openstreetmap.org/wiki/Key:brand:wikidata)") containing those details can be included. If no such exists, consider [adding it](https://www.wikidata.org/wiki/Special:NewItem).
 
 ##### `matchNames`/`matchTags` (optional)
 
