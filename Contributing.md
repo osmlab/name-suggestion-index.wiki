@@ -164,8 +164,9 @@ In `brands/shop/department_store.json`:
 ##### `id` (generated)
 
 Each item has a unique `id` generated for it.
-When adding new data, don't add the `id` line (key and value).
-Then run `npm run build` which will add the key and generate the value automatically.
+When adding new data, you don't need to add an `id`.
+Running `npm run build` will generate the `id` automatically. 
+If you don't know how to run `npm run build` don't worry: a maintainer will be able to run it for you.
 
 The identifiers are stable unless the name, key, value, or locationSet change.
 
