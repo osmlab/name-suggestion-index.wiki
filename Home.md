@@ -4,7 +4,7 @@ The goal of **name-suggestion-index** is to maintain a [canonical](https://en.wi
 list of common map features to promote consistent spelling and tagging in [OpenStreetMap](https://www.openstreetmap.org).
 
 By _canonical_ we mean that this index contains the _most correct tags_ for each kind of feature.
-Each item in the index is also linked to a [Wikidata](https://www.wikidata.org/) QID identifer.
+Each item in the index is also linked to a [Wikidata](https://www.wikidata.org/) QID identifier.
 
 Why this is useful:
 - This helps people contribute to OpenStreetMap because they can pick common features from a list
