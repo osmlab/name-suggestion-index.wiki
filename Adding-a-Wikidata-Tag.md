@@ -1,4 +1,9 @@
-Contributing `*:wikipedia` and `*:wikidata` tags is a very useful task that anybody can help with. It involves a little bit of Internet research.
+April 2022 Update: This project previously invited the inclusion of the `*:wikipedia` tag, but this is no longer required.
+
+***
+
+
+Contributing the `*:wikidata` tag is a very useful task that anybody can help with. It involves a little bit of Internet research.
 
 You can use the online file editor on GitHub to edit the category files under `/data/*` and send a Pull Request with your changes.
 
@@ -32,14 +37,7 @@ You can use the online file editor on GitHub to edit the category files under `/
 
     &nbsp;
 
-3. From the Wikipedia page URL, you can identify the `brand:wikipedia` value.
-
-    OpenStreetMap expects this tag to be formatted like `"en:Chipotle Mexican Grill"`.
-    * Copy the page name from the URL.
-    * Add the language prefix - "en:" for the English Wikipedia.
-    * Replace the underscores '\_' with spaces.
-
-    On the brand's Wikipedia page, you can also find its "Wikidata item" link.  This appears
+3.  On the brand's Wikipedia page, you can also find its "Wikidata item" link.  This appears
     under the "tools" menu in the sidebar.
 
     > <br></br>
@@ -61,7 +59,7 @@ You can use the online file editor on GitHub to edit the category files under `/
 
 5. Update the brand file, in this case `brands/amenity/fast_food.json`:
 
-    We can add the `"brand:wikipedia"` and `"brand:wikidata"` tags.
+    We can add the `"brand:wikidata"` tags.
 
     ```js
     {
@@ -73,7 +71,6 @@ You can use the online file editor on GitHub to edit the category files under `/
         "amenity": "fast_food",
         "brand": "Chipotle",
         "brand:wikidata": "Q465751",                            // added
-        "brand:wikipedia": "en:Chipotle Mexican Grill",         // added
         "cuisine": "mexican",
         "name": "Chipotle"
       }
@@ -88,7 +85,7 @@ You can use the online file editor on GitHub to edit the category files under `/
     - Run `npm run build`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
-    If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
+    If you don't have a [local copy of the project](Info-for-Maintainers) for development, just send the pull request anyway.
     GitHub will test your changes, and a maintainer will run `npm run build` later.
 
 
@@ -130,12 +127,7 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 
     &nbsp;
 
-3. As with English brands, you can identify the `brand:wikipedia` value from the URL. Because this is a Japanese brand, we will link to the Japanese Wikipedia page.
-
-    OpenStreetMap expects this tag to be formatted like `"ja:かっぱ寿司"`.
-    - Copy the page name from the URL.
-    - Add the language prefix "ja:".
-    - Replace the underscores "\_" with spaces.
+3. As with English brands, you can identify the brand's wikipedia value from the URL. Because this is a Japanese brand, we will link to the Japanese Wikipedia page.
 
     Although I can not read Japanese, I can identify the "Wikidata item" link because
     it always appears in the sidebar and mouseover will show the Wikidata 'Q' code in the URL.
@@ -157,7 +149,7 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
     We can add:
     - `"brand:en"` and `"name:en"` tags to contain the English name "Kappa Sushi"
     - `"name:ja"` and `"brand:ja"` tags to contain the local name "かっぱ寿司"
-    - `"brand:wikipedia"` and `"brand:wikidata"` tags
+    - `"brand:wikidata"` tag
     - `"cuisine": "sushi"` OpenStreetMap tag
     - Also check the `"locationSet"` property to make sure it is accurate.
 
@@ -178,7 +170,6 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
         "brand": "かっぱ寿司",
         "brand:en": "Kappa Sushi",             // added
         "brand:ja": "かっぱ寿司",               // added
-        "brand:wikipedia": "ja:かっぱ寿司",     // added
         "brand:wikidata": "Q11263916",        // added
         "cuisine": "sushi",                   // added
         "name": "かっぱ寿司",
