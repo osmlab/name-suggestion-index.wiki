@@ -86,7 +86,6 @@ For example `brands/amenity/fast_food.json` _(comments added for clarity)_:
       "amenity": "fast_food",               //   The OpenStreetMap tag for a "fast food" restaurant
       "brand": "McDonald's",                //   `brand` - Brand name in the local language (English)
       "brand:wikidata": "Q38076",           //   `brand:wikidata` - Universal Wikidata identifier
-      "brand:wikipedia": "en:McDonald's",   //   `brand:wikipedia` - Reference to English Wikipedia
       "cuisine": "burger",                  //   `cuisine` - What kind of fast food is served here
       "name": "McDonald's"                  //   `name` - Display name, also in the local language (English)
     }
@@ -109,7 +108,6 @@ For example, this is how McDonald's should be mapped in Japan:
       "brand:en": "McDonald's",             // `brand:en` - For non-English brands, tag the English version too
       "brand:ja": "マクドナルド",             // `brand:ja` - Add at least one `brand:xx` tag that matches `brand`
       "brand:wikidata": "Q38076",           // `brand:wikidata` - Same Universal wikidata identifier
-      "brand:wikipedia": "ja:マクドナルド",   // `brand:wikipedia` - Reference to Japanese Wikipedia
       "cuisine": "burger",
       "name": "マクドナルド",                 // `name` - Display name, also in the local language (Japanese)
       "name:en": "McDonald's"               // `name:en` - For non-English names, tag the English version too
@@ -141,7 +139,6 @@ In `brands/shop/department_store.json`:
     "tags": {
       "brand": "Target",
       "brand:wikidata": "Q7685854",
-      "brand:wikipedia": "en:Target Australia",
       "name": "Target",
       "shop": "department_store"
     }
@@ -153,7 +150,6 @@ In `brands/shop/department_store.json`:
     "tags": {
       "brand": "Target",
       "brand:wikidata": "Q1046951",
-      "brand:wikipedia": "en:Target Corporation",
       "name": "Target",
       "shop": "department_store"
     }
@@ -279,7 +275,6 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
       "amenity": "fast_food",
       "brand": "Honey Baked Ham",                      // match `brand`
       "brand:wikidata": "Q5893363",
-      "brand:wikipedia": "en:The Honey Baked Ham Company",
       "cuisine": "american",
       "name": "Honey Baked Ham",                       // match `name`
       "official_name": "The Honey Baked Ham Company"   // match `official_name`
@@ -343,7 +338,6 @@ You should also give each entry a unique `displayName`, so everyone can tell the
     "tags": {
       "brand": "Price Chopper",
       "brand:wikidata": "Q7242572",
-      "brand:wikipedia": "en:Price Chopper (supermarket)",
       "name": "Price Chopper",
       "shop": "supermarket"
     }
@@ -355,7 +349,6 @@ You should also give each entry a unique `displayName`, so everyone can tell the
     "tags": {
       "brand": "Price Chopper",
       "brand:wikidata": "Q7242574",
-      "brand:wikipedia": "en:Price Chopper Supermarkets",
       "name": "Price Chopper",
       "shop": "supermarket"
     }
