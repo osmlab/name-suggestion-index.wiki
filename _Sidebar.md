@@ -5,7 +5,7 @@
 Contributing to the index
 - [Overview](Contributing)
 - [Category Files](Category-Files)
-- [Adding Wiki Tags](Adding-Wiki-Tags)
+- [Adding Wikidata Tags](Adding-Wikidata-Tags)
 - [Editing Wikidata](Editing-Wikidata)
 
 ## Advanced Topics
