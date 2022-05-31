@@ -20,7 +20,6 @@ You can include both normal and template items in the same `items` Array.
       "amenity": "fast_food",
       "brand": "McDonald's",
       "brand:wikidata": "Q38076",
-      "brand:wikipedia": "en:McDonald's",
       "cuisine": "burger",
       "name": "McDonald's"
     }
@@ -69,7 +68,6 @@ In `brands/shop/department_store.json`:
     "tags": {
       "brand": "Target",
       "brand:wikidata": "Q7685854",
-      "brand:wikipedia": "en:Target Australia",
       "name": "Target",
       "shop": "department_store"
     }
@@ -81,7 +79,6 @@ In `brands/shop/department_store.json`:
     "tags": {
       "brand": "Target",
       "brand:wikidata": "Q1046951",
-      "brand:wikipedia": "en:Target Corporation",
       "name": "Target",
       "shop": "department_store"
     }
@@ -180,7 +177,6 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
       "amenity": "fast_food",
       "brand": "Honey Baked Ham",                      // match `brand`
       "brand:wikidata": "Q5893363",
-      "brand:wikipedia": "en:The Honey Baked Ham Company",
       "cuisine": "american",
       "name": "Honey Baked Ham",                       // match `name`
       "official_name": "The Honey Baked Ham Company"   // match `official_name`
@@ -304,8 +300,7 @@ See also [issue #2883](https://github.com/osmlab/name-suggestion-index/issues/28
     "templateTags": {
       "amenity": "atm",
       "operator": "{source.tags.brand}",
-      "operator:wikidata": "{source.tags.brand:wikidata}",
-      "operator:wikipedia": "{source.tags.brand:wikipedia}"
+      "operator:wikidata": "{source.tags.brand:wikidata}"
     }
   },
   …
@@ -352,8 +347,7 @@ For example, to copy the bank `brand` tags to ATM `operator` tags:
   "templateTags": {
     "amenity": "atm",
     "operator": "{source.tags.brand}",
-    "operator:wikidata": "{source.tags.brand:wikidata}",
-    "operator:wikipedia": "{source.tags.brand:wikipedia}"
+    "operator:wikidata": "{source.tags.brand:wikidata}"
   }
 },
 ```
