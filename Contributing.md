@@ -223,9 +223,10 @@ Or exclude states, such as everywhere in the [USA except for Florida & Georgia](
 }
 ```
 
-The one exception is Hawaii, which is built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
+The two exceptions are Alaska and Hawaii, which is built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
 
 ```js
+"locationSet": {"include": ["us-ak"]}
 "locationSet": {"include": ["us-hi"]}
 ```
 
@@ -242,6 +243,13 @@ The one exception is Tasmania, which is built-in to the [country-coder](https://
 ```js
 "locationSet": {"include": ["au-tas"]}
 ```
+**States in Germany**
+
+[German States](https://github.com/osmlab/name-suggestion-index/tree/main/features/de) are also available within the NSI, which follow the [ISO_3166-2:DE](https://en.wikipedia.org/wiki/ISO_3166-2:DE) naming convention, followed by the `.geojson` file extension.
+
+**Regions in New Zealand**
+
+[New Zealand Regions](https://github.com/osmlab/name-suggestion-index/tree/main/features/nz) are also available within the NSI, which follow the [ISO_3166-2:NZ](https://en.wikipedia.org/wiki/ISO_3166-2:NZ) naming convention, followed by the `.geojson` file extension.
 
 ##### `tags` (required)
 
