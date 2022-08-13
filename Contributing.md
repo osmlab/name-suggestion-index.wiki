@@ -251,7 +251,7 @@ The one exception is Tasmania, which is built-in to the [country-coder](https://
 
 [New Zealand Regions](https://github.com/osmlab/name-suggestion-index/tree/main/features/nz) are also available within the NSI, which follow the [ISO_3166-2:NZ](https://en.wikipedia.org/wiki/ISO_3166-2:NZ) naming convention, followed by the `.geojson` file extension.
 
-**List of available Features**
+**List of available ISO_3166-2 compatible Features**
 
 Below is a simplified list of available [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) compatible features within the NSI, which all require a `.geojson` extension, with a couple of exceptions.
 
