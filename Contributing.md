@@ -236,9 +236,9 @@ Similar to US States, other areas of the world have their own internal (or admin
 
 **List of available ISO_3166-2 compatible Features**
 
-Below is a simplified list of available [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) compatible features within the NSI, which all require a `.geojson` extension, with a couple of exceptions.
+Below is a simplified list of available [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) compatible features within the NSI, which all require a `.geojson` extension, with a couple of exceptions where the `.geojson` extension is not needed.
 
-|Location|Features|ISO Standard|Examples|Exceptions (.geojson not needed)|
+|Location|Features|ISO Standard|Examples|Exceptions|
 |-|-|-|:---:|:---:|
 |[United States](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us%27%5D%20%7D&referrer=nsi)|[States within the United States](https://github.com/osmlab/name-suggestion-index/tree/main/features/us)|[ISO_3166-2:US](https://en.wikipedia.org/wiki/ISO_3166-2:US)|New Jersey ([us-nj.geojson](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us-nj.geojson%27%5D%20%7D&referrer=nsi))<br>California ([us-ca.geojson](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us-ca.geojson%27%5D%20%7D&referrer=nsi))|Alaska ([us-ak](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us-ak%27%5D%20%7D&referrer=nsi))<br>Hawaii ([us-hi](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us-hi%27%5D%20%7D&referrer=nsi))|
 |[Canada](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27ca%27%5D%20%7D&referrer=nsi)|[Canadian Provinces](https://github.com/osmlab/name-suggestion-index/tree/main/features/ca)|[ISO_3166-2:CA](https://en.wikipedia.org/wiki/ISO_3166-2:CA)|Alberta ([ca-ab.geojson](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27ca-ab.geojson%27%5D%20%7D&referrer=nsi))<br>Quebec ([ca-qc.geojson](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27ca-qc.geojson%27%5D%20%7D&referrer=nsi))|None|
