@@ -232,8 +232,7 @@ The two exceptions are Alaska and Hawaii, which is built-in to the [country-code
 
 **Features outside of the United States**
 
-
-Similar to US States, other areas of the world have their own internal (or administrative) borders, which can be referred to as either States, Provinces, Regions, Districts, etc. Some of these are already available within the NSI, and follow the local area's [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) naming conventions.
+Similar to US States, other areas of the world have their own internal (or administrative) borders, which can be referred to as either States, Provinces, Regions, Counties, Districts, etc. Some of these are already available within the NSI, and follow the local area's [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) naming conventions.
 
 **List of available ISO_3166-2 compatible Features**
 
@@ -246,6 +245,8 @@ Below is a simplified list of available [ISO_3166-2](https://en.wikipedia.org/wi
 |[Australia](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27au%27%5D%20%7D&referrer=nsi)|[States within Australia](https://github.com/osmlab/name-suggestion-index/tree/main/features/au)|[ISO_3166-2:AU](https://en.wikipedia.org/wiki/ISO_3166-2:AU)|Tazmania ([au-tas](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27au-tas%27%5D%20%7D&referrer=nsi))|
 |[Germany](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27de%27%5D%20%7D&referrer=nsi)|[States within Germany](https://github.com/osmlab/name-suggestion-index/tree/main/features/de)|[ISO_3166-2:DE](https://en.wikipedia.org/wiki/ISO_3166-2:DE)|None|
 |[New Zealand](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27nz%27%5D%20%7D&referrer=nsi)|[Regions within New Zealand](https://github.com/osmlab/name-suggestion-index/tree/main/features/nz)|[ISO_3166-2:ZN](https://en.wikipedia.org/wiki/ISO_3166-2:NZ)|None|
+
+There is partial support for Counties in [Great Britain (UK)](https://github.com/osmlab/name-suggestion-index/tree/main/features/gb) which follow the [ISO_3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) standard.
 
 ##### `tags` (required)
 
