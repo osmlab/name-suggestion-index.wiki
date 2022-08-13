@@ -230,26 +230,10 @@ The two exceptions are Alaska and Hawaii, which is built-in to the [country-code
 "locationSet": {"include": ["us-hi"]}
 ```
 
-**Provinces in Canada**
+**Features outside of the United States**
 
-Similar to US States, [Canadian Provinces](https://github.com/osmlab/name-suggestion-index/tree/main/features/ca) are also available within the NSI, which follow the [ISO_3166-2:CA](https://en.wikipedia.org/wiki/ISO_3166-2:CA) naming convention, followed by the `.geojson` file extension.
 
-**States in Australia**
-
-[Australian States](https://github.com/osmlab/name-suggestion-index/tree/main/features/au) are also available within the NSI, which follow the [ISO_3166-2:AU](https://en.wikipedia.org/wiki/ISO_3166-2:AU) naming convention, followed by the `.geojson` file extension.
-
-The one exception is Tasmania, which is built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
-
-```js
-"locationSet": {"include": ["au-tas"]}
-```
-**States in Germany**
-
-[German States](https://github.com/osmlab/name-suggestion-index/tree/main/features/de) are also available within the NSI, which follow the [ISO_3166-2:DE](https://en.wikipedia.org/wiki/ISO_3166-2:DE) naming convention, followed by the `.geojson` file extension.
-
-**Regions in New Zealand**
-
-[New Zealand Regions](https://github.com/osmlab/name-suggestion-index/tree/main/features/nz) are also available within the NSI, which follow the [ISO_3166-2:NZ](https://en.wikipedia.org/wiki/ISO_3166-2:NZ) naming convention, followed by the `.geojson` file extension.
+Similar to US States, other areas of the world have their own internal (or administrative) borders, which can be referred to as either States, Provinces, Regions, Districts, etc. Some of these are already available within the NSI, and follow the local area's [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) naming conventions.
 
 **List of available ISO_3166-2 compatible Features**
 
