@@ -187,7 +187,7 @@ The "locations" can be any of the following:
 
 - Filenames for custom `.geojson` features. If you want to use your own features, you need to add them under the `features/*` folder of this project (see [Feature Files](Feature-Files) for details)<br/>
   Each `Feature` must have an `id` that ends in `.geojson`.<br/>
-  _Examples: `"de-hamburg.geojson"`, `"new_jersey.geojson"`_
+  _Examples: `"de-hh.geojson"`, `"us-nj.geojson"`_
 
 - Circular areas defined as `[longitude, latitude, radius?]` Array.<br/>
   Radius is specified in kilometers and is optional. If not specified, it will default to a 25km radius.<br/>
@@ -250,6 +250,18 @@ The one exception is Tasmania, which is built-in to the [country-coder](https://
 **Regions in New Zealand**
 
 [New Zealand Regions](https://github.com/osmlab/name-suggestion-index/tree/main/features/nz) are also available within the NSI, which follow the [ISO_3166-2:NZ](https://en.wikipedia.org/wiki/ISO_3166-2:NZ) naming convention, followed by the `.geojson` file extension.
+
+**List of available Features**
+
+Below is a simplified list of available [ISO_3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) compatible features within the NSI, which all require a `.geojson` extension, with a couple of exceptions.
+
+|Location|Features|ISO Standard|Exceptions (.geojson not needed)|
+|-|-|-|:---:|
+|[United States](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us%27%5D%20%7D&referrer=nsi)|[States within the United States](https://github.com/osmlab/name-suggestion-index/tree/main/features/us)|[ISO_3166-2:US](https://en.wikipedia.org/wiki/ISO_3166-2:US)|Alaska ([us-ak](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us-ak%27%5D%20%7D&referrer=nsi))<br>Hawaii ([us-hi](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27us-hi%27%5D%20%7D&referrer=nsi))|
+|[Canada](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27ca%27%5D%20%7D&referrer=nsi)|[Canadian Provinces](https://github.com/osmlab/name-suggestion-index/tree/main/features/ca)|[ISO_3166-2:CA](https://en.wikipedia.org/wiki/ISO_3166-2:CA)|None|
+|[Australia](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27au%27%5D%20%7D&referrer=nsi)|[States within Australia](https://github.com/osmlab/name-suggestion-index/tree/main/features/au)|[ISO_3166-2:AU](https://en.wikipedia.org/wiki/ISO_3166-2:AU)|Tazmania ([au-tas](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27au-tas%27%5D%20%7D&referrer=nsi))|
+|[Germany](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27de%27%5D%20%7D&referrer=nsi)|[States within Germany](https://github.com/osmlab/name-suggestion-index/tree/main/features/de)|[ISO_3166-2:DE](https://en.wikipedia.org/wiki/ISO_3166-2:DE)|None|
+|[New Zealand](https://location-conflation.com/?locationSet=%7B%20include%3A%20%5B%27nz%27%5D%20%7D&referrer=nsi)|[Regions within New Zealand](https://github.com/osmlab/name-suggestion-index/tree/main/features/nz)|[ISO_3166-2:ZN](https://en.wikipedia.org/wiki/ISO_3166-2:NZ)|None|
 
 ##### `tags` (required)
 
