@@ -3,8 +3,8 @@
 Each feature file defines a custom region (aka [geofence](https://en.wikipedia.org/wiki/Geo-fence)) where a brand or organization is considered valid.
 
 - `features/*`
-  - `us/new_jersey.geojson`
-  - `ca/quebec.geojson`
+  - `us/us_nj.geojson`
+  - `ca/ca-gc.geojson`
   - and so on…
 
 When naming a `.geojson` file, consider if the area you've drawn matches an existing [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) area. For example, if you're adding a `.geojson` for Alberta in Canada, then the [ISO 3166-2:CA](https://en.wikipedia.org/wiki/ISO_3166-2:CA) value of [ca-ab.geojson](https://github.com/osmlab/name-suggestion-index/blob/main/features/ca/CA-AB.geojson) would be ideal.
