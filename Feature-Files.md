@@ -22,7 +22,7 @@ Feature files look like this:
 ```js
 {
   "type": "Feature",
-  "id": "new_jersey.geojson",
+  "id": "us_nj.geojson",
   "properties": {},
   "geometry": {
     "type": "Polygon",
