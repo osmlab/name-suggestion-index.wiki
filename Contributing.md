@@ -224,7 +224,7 @@ Or exclude states, such as everywhere in the [USA except for Florida & Georgia](
 }
 ```
 
-The two exceptions are Alaska and Hawaii, which is built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
+The two exceptions are Alaska and Hawaii, which are built-in to the [country-coder](https://github.com/ideditor/country-coder) project, and can be referenced directly without the `.geojson` file extension, for example:
 
 ```js
 "locationSet": {"include": ["us-ak"]}
