@@ -183,7 +183,8 @@ The "locations" can be any of the following:
 - Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme).<br/>
   These include [ISO 3166-1 2 or 3 letter country codes](https://en.wikipedia.org/wiki/List_of_countries_by_United_Nations_geoscheme), [UN M.49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.<br/>
   _Examples: `"de"`, `"001"`, `"conus"`, `"gb-sct"`, `"Q620634"`_<br/>
-  👉 A current list of supported codes can be found at <https://ideditor.codes>
+  👉 A current list of supported codes can be found at <https://ideditor.codes><br/>
+  👉 See below for US States and international regions.
 
 - Filenames for custom `.geojson` features. If you want to use your own features, you need to add them under the `features/*` folder of this project (see [Feature Files](Feature-Files) for details)<br/>
   Each `Feature` must have an `id` that ends in `.geojson`.<br/>
