@@ -156,7 +156,7 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
     It may seem redundant to add both `"name": "かっぱ寿司"` and also `"name:ja": "かっぱ寿司"` tags. We follow this convention because some validator software will complain if there is a `name` tag and no matching language tag, such as `name:ja`.  See also [issue #2245](https://github.com/osmlab/name-suggestion-index/issues/2245#issuecomment-471040751)
 
     > <br></br>
-    > 👉 Important: When an item has any `name:xx` language tags, make sure there exists a `name:xx` tag that matches the `name` tag.<br></br>
+    > 👉 Important: When an item has any `name:xx` language tags, make sure there exists a `name:xx` tag that matches the `name` tag. See https://wiki.openstreetmap.org/wiki/Multilingual_names#Repeating_name_with_language_specific_tag<br></br>
     > <br></br>
 
 
