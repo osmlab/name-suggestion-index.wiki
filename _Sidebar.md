@@ -7,6 +7,7 @@ Contributing to the index
 - [Category Files](Category-Files)
 - [Adding Wikidata Tags](Adding-Wikidata-Tags)
 - [Editing Wikidata](Editing-Wikidata)
+- [Judge Case](Judge-Case)
 
 ## Advanced Topics
 - [Feature Files (geofences)](Feature-Files)
