@@ -1,3 +1,32 @@
 Not all canonical chains in the world can be accurately divided into specific categories such as brand/operator. Ambiguity always exists. Therefore, we often need community discussion and the judgment of the maintainer to determine what it should belong to in NSI.
 
 The following is a list of some classic cases to help contributors and new maintainers judge.
+
+## Brand or Operator
+
+* https://github.com/osmlab/name-suggestion-index/issues/5625#issuecomment-958218478
+* https://github.com/osmlab/name-suggestion-index/pull/5924#issuecomment-999635804
+
+## Restaurant or Cafe
+
+Waiting......
+
+## Restautant or Fastfood
+
+* https://github.com/osmlab/name-suggestion-index/pull/4987#issuecomment-803636623
+
+## attitude about adding `vegetrian` and `vegan` key:
+
+* https://github.com/osmlab/name-suggestion-index/pull/4855 (A long time discuss about those 2 tag)
+* Rejected case: https://github.com/osmlab/name-suggestion-index/pull/5727
+* Merged case: https://github.com/osmlab/name-suggestion-index/pull/5801
+
+## Can we add `website`,`phone`,`wikipedia`?
+
+No, see https://github.com/osmlab/name-suggestion-index/wiki/Contributing#tags-required
+
+## Can we add `payment`?
+
+Yes, but must "stick to a minimalistic set of tags".
+
+See https://github.com/osmlab/name-suggestion-index/pull/6703
