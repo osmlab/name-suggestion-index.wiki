@@ -23,7 +23,10 @@ Waiting......
 
 ## Can we add `website`,`phone`,`wikipedia`?
 
-No, see https://github.com/osmlab/name-suggestion-index/wiki/Contributing#tags-required
+No, see 
+
+* Detailed information：https://github.com/osmlab/name-suggestion-index/wiki/Contributing#tags-required
+* Wikipedia：https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd
 
 ## Can we add `payment`?
 
