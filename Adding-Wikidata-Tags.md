@@ -1,4 +1,7 @@
-April 2022 Update: This project previously invited the inclusion of the `*:wikipedia` tag, but this is no longer required.
+***
+
+> :warning:&nbsp;&nbsp;**April 2022 Update**<br>
+> The use of `*:wikipedia` tag has been discontinued ([issue #6481](https://github.com/osmlab/name-suggestion-index/issues/6481))
 
 ***
 
