@@ -23,6 +23,9 @@ Waiting......
 
 ## Can we add `website`,`phone`,`wikipedia`?
 
+> :warning:&nbsp;&nbsp;**April 2022 Update**<br>
+> The use of `*:wikipedia` tag has been discontinued ([issue #6481](https://github.com/osmlab/name-suggestion-index/issues/6481))
+
 No, see 
 
 * Detailed information：https://github.com/osmlab/name-suggestion-index/wiki/Contributing#tags-required
