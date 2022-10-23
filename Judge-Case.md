@@ -36,3 +36,5 @@ No, see
 Yes, but must "stick to a minimalistic set of tags".
 
 See https://github.com/osmlab/name-suggestion-index/pull/6703
+
+Also there are some situation don't need payment:#4696 #4105 #4976 #6701
