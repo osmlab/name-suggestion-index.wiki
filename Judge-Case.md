@@ -46,3 +46,7 @@ Only those cuisine that representative to this restaurant, you don't need to cop
 ## What about amenity related tag such as `WLAN`/`wheelchair`?
 
 I don't know
+
+## What about tags that require a on ground survey?
+
+Like ` outdoor_seating` or `smoking`? See reply in #7269
