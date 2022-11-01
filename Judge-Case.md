@@ -38,3 +38,11 @@ Yes, but must "stick to a minimalistic set of tags".
 See https://github.com/osmlab/name-suggestion-index/pull/6703
 
 Also there are some situation don't need payment:#4696 #4105 #4976 #6701
+
+## How many `cuisine`/`clothes` should I add?
+
+Only those cuisine that representative to this restaurant, you don't need to copy the menu, NSI isn't a food delivery website.
+
+## What about amenity related tag such as `WLAN`/`wheelchair`?
+
+I don't know
