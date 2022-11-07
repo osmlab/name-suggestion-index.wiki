@@ -2,6 +2,18 @@ Not all canonical chains in the world can be accurately divided into specific ca
 
 The following is a list of some classic cases to help contributors and new maintainers judge.
 
+---
+
+# Notability 
+
+See https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39
+
+This threshold maybe looser in some situation such as in a OSM data shortage region, but at least 10 elements (Currently or will have in the future).
+
+---
+
+# Specific Key&Value
+
 ## Brand or Operator
 
 * https://github.com/osmlab/name-suggestion-index/issues/5625#issuecomment-958218478
