@@ -12,7 +12,7 @@ This threshold maybe looser in some situation such as in a OSM data shortage reg
 
 ---
 
-# Specific Key&Value
+# Specific Key & Value
 
 ## Brand or Operator
 
@@ -23,11 +23,11 @@ This threshold maybe looser in some situation such as in a OSM data shortage reg
 
 Waiting......
 
-## Restautant or Fastfood
+## Restaurant or Fastfood
 
 * https://github.com/osmlab/name-suggestion-index/pull/4987#issuecomment-803636623
 
-## attitude about adding `vegetrian` and `vegan` key:
+## attitude about adding `vegetarian` and `vegan` key:
 
 * https://github.com/osmlab/name-suggestion-index/pull/4855 (A long time discuss about those 2 tag)
 * Rejected case: https://github.com/osmlab/name-suggestion-index/pull/5727
