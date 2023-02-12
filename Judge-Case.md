@@ -62,3 +62,7 @@ I don't know
 ## What about tags that require a on ground survey?
 
 Like ` outdoor_seating` or `smoking`? See reply in #7269
+
+## Language
+
+Current which language should be used in entry can see https://wiki.openstreetmap.org/wiki/Multilingual_names, but this isn't mandatory, as it may vary from case to case
