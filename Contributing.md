@@ -258,6 +258,11 @@ Each item requires a `tags` value.  This is just an Object containing all the Op
 
 Note for brands, that common tags with additional details such as "website" or "facebook" is not accepted directly. Instead a tag referencing the brand's [wikidata](https://www.wikidata.org/) entry ("[brand:wikidata](https://wiki.openstreetmap.org/wiki/Key:brand:wikidata)") containing those details can be included. If no such exists, consider [adding it](https://www.wikidata.org/wiki/Special:NewItem).
 
+Offen related Wikidata property:
++ [P856-official website](https://www.wikidata.org/wiki/Property:P856)
++ [P2002-Twitter username](https://www.wikidata.org/wiki/Property:P2002) (don't include `@` symbol)
++ [P2013-Facebook ID](https://www.wikidata.org/wiki/Property:P2013) (everything that follows URL part 'https://www.facebook.com/')
+
 ##### `matchNames`/`matchTags` (optional)
 
 Brands are often tagged inconsistently in OpenStreetMap.  For example, some mappers write "International House of Pancakes" and others write "IHOP".
