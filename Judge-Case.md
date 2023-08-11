@@ -8,7 +8,7 @@ The following is a list of some classic cases to help contributors and new maint
 
 See https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39
 
-This threshold maybe looser in some situation such as in a OSM data shortage region, but at least 10 elements (Currently or will have in the future).
+This threshold may be looser in some situation such as in a OSM data shortage region, but at least 10 elements (Currently or will have in the future).
 
 ---
 
