@@ -7,12 +7,9 @@ You can read more about contributing to Wikidata [here](https://www.wikidata.org
 - Translate the labels and descriptions to more languages.
 - Add social media accounts under the "Identifiers" section.  If a brand or organization has a Facebook or Twitter account, name-suggestion-index can fetch its logo automatically.
 
-> <br></br>
-> 👉 &nbsp; The browsable index at [https://nsi.guide](https://nsi.guide) can show you where the Wikidata information is missing or incomplete.<br></br>
-> <br></br>
+> [!TIP]
+> 👉 &nbsp; The browsable index at [https://nsi.guide](https://nsi.guide) can show you where the Wikidata information is missing or incomplete.
 
-
-&nbsp;
 
 ### Adding properties to Wikidata
 
@@ -24,7 +21,6 @@ Social media links are often displayed on the official web site of a brand, maki
 <img width="730px" alt="Checking Twitter references in Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata-applebees-twitter.png"/>
 
 
-&nbsp;
 
 ### Adding references to Wikidata
 
@@ -35,8 +31,6 @@ Wikidata pages without a matching Wikipedia article should have some additional 
 
 If adding a general reference, you can use "described at URL" (P973) as a top-level claim.  The ideal would be links to articles in major newspapers that are primarily about the brand in question.  Press releases and articles guest-written by the CEO are not as good.
 
-
-&nbsp;
 
 ### Creating Wikidata pages
 
