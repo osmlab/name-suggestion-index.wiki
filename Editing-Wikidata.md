@@ -35,3 +35,15 @@ If adding a general reference, you can use "described at URL" (P973) as a top-le
 ### Creating Wikidata pages
 
 For minor brands there may be no Wikipedia article and it may be [impossible](https://en.wikipedia.org/wiki/Wikipedia:Notability) to create one. In such cases one may still go to [Wikidata](https://www.wikidata.org) and select "[Create a new item](https://www.wikidata.org/wiki/Special:NewItem)" in menu. For such entries it is mandatory to add external identifiers and references in order to comply with Wikidata's notability policies (see section above with animation showing how it can be done).
+
+
+### Undeletion of Wikidata pages
+
+Occasionally Wikidata pages may be deleted for various reasons, you can request them to be [undeleted](https://www.wikidata.org/wiki/Wikidata:Guide_to_requests_for_undeletion).
+Some possible starting points include:
+
+- Lack of detail. Apologise and add more.
+- Notability:
+- - If you know the number of POIs, say it. It's hard to argue that a chain with a bunch of physical locations isn't worth having data on.
+- - "structural need". This one is harder to argue, there definition of "structural need" is just for Wiki projects. NSI isn't one. But we are open data and share goals. NSI has a complete need for this entry to be restored, without wikidata a brand can't be in NSI.
+- Age, this entry was probably brand new by you. It can't reasonably have had multiple editors yet. Also after the next NSI release (weekly) it would have gotten P8253 which has "Wikidata property for an identifier that suggests notability".
