@@ -1,6 +1,7 @@
 Editing pages on Wikidata is something that anybody can do.
 It helps not just our project, but anybody who uses this data for other purposes too!
 You can read more about contributing to Wikidata [here](https://www.wikidata.org/wiki/Wikidata:Contribute).
+You can edit anonymously, but it is recommended to make an account.
 
 - Add Wikidata pages for items that don't yet have them.
 - Improve the labels and descriptions on the Wikidata pages.
