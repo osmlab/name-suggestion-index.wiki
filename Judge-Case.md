@@ -4,11 +4,15 @@ The following is a list of some classic cases to help contributors and new maint
 
 ---
 
-# Notability 
+# Notability
 
-See https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39
+At least 30 locations globally are recommended before including an entity in NSI.
 
-This threshold may be looser in some situation such as in a OSM data shortage region, but at least 10 elements (Currently or will have in the future).
+The nsi_collector project has a lower threshold of 50 entries in planet.som (global presence in OSM data) to include a name in its data. See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39) (how this data is used is unclear, it seems to have been an early method to populate NSI as it seems to not be updated regularly any more).
+
+This threshold may be lower in some situations such as in a OSM data shortage region, but at least 10 elements (Currently or will have in the future).
+
+See also discussion in [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
 
 ---
 
@@ -23,11 +27,14 @@ This threshold may be looser in some situation such as in a OSM data shortage re
 
 Waiting......
 
-## Restaurant or Fastfood
+## Is an amenity a restaurant or fast_food
 
-* https://github.com/osmlab/name-suggestion-index/pull/4987#issuecomment-803636623
+* amenity=restaurant for a place where a host seats you and a waiter takes your order (aka "table service")
+* amenity=fast_food for a place where you order food from a counter (includes ["fast casual"](https://en.wikipedia.org/wiki/Fast_casual_restaurant) style)
 
-## attitude about adding `vegetarian` and `vegan` key:
+See [comment to #4987](https://github.com/osmlab/name-suggestion-index/pull/4987#issuecomment-803636623) and OSM wiki for [sustenance amenities](https://wiki.openstreetmap.org/wiki/Key:amenity#Sustenance), [restaurant amenities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Drestaurant) & [fast_food amenities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfast_food). 
+
+## Attitude about adding `vegetarian` and `vegan` key:
 
 * https://github.com/osmlab/name-suggestion-index/pull/4855 (A long time discuss about those 2 tag)
 * Rejected case: https://github.com/osmlab/name-suggestion-index/pull/5727
@@ -54,7 +61,7 @@ Yes, but must "stick to a minimalistic set of tags".
 
 See https://github.com/osmlab/name-suggestion-index/pull/6703
 
-Also there are some situation don't need payment:#4696 #4105 #4976 #6701
+Also there are some situation which don't need payment: [#4696](https://github.com/osmlab/name-suggestion-index/issues/4696) [#4105](https://github.com/osmlab/name-suggestion-index/issues/4105) [#4976](https://github.com/osmlab/name-suggestion-index/issues/4976) [#6701](https://github.com/osmlab/name-suggestion-index/issues/6701)
 
 ## How many `cuisine`/`clothes` should I add?
 
@@ -64,14 +71,14 @@ Only those cuisine that representative to this restaurant, you don't need to cop
 
 I don't know
 
-## What about tags that require a on ground survey?
+## What about tags that require an on ground survey?
 
-Like ` outdoor_seating` or `smoking`? See reply in #7269
+Like `outdoor_seating` or `smoking`? See comments to [#7269](https://github.com/osmlab/name-suggestion-index/issues/7269#issuecomment-1298408128).
 
 ## Language
 
-Current which language should be used in entry can see https://wiki.openstreetmap.org/wiki/Multilingual_names, but this isn't mandatory, as it may vary from case to case
+Current which language should be used in entry can see https://wiki.openstreetmap.org/wiki/Multilingual_names, but this isn't mandatory, as it may vary from case to case.
 
-## local branch wikidata or global wikidata？
+## Should I use local branch's or global brand wikidata entry if both exists？
 
-https://github.com/osmlab/name-suggestion-index/pull/7812
+Local branch is OK if it has more correct data associated. See [PR #7812 for addition of local McDonalds wikidata](https://github.com/osmlab/name-suggestion-index/pull/7812).
