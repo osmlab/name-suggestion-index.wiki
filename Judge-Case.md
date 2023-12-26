@@ -33,14 +33,19 @@ Waiting......
 * Rejected case: https://github.com/osmlab/name-suggestion-index/pull/5727
 * Merged case: https://github.com/osmlab/name-suggestion-index/pull/5801
 
-## Can we add `website`,`phone`,`wikipedia`?
-
-> :warning:&nbsp;&nbsp;**April 2022 Update**<br>
-> The use of `*:wikipedia` tag has been discontinued ([issue #6481](https://github.com/osmlab/name-suggestion-index/issues/6481))
+## Can we add `website` or `phone`?
 
 No, see 
 
 * Detailed information：https://github.com/osmlab/name-suggestion-index/wiki/Contributing#tags-required
+
+## Can we add `wikipedia`?
+
+> :warning:&nbsp;&nbsp;**April 2022 Update**<br>
+> The use of `*:wikipedia` tag has been discontinued ([issue #6481](https://github.com/osmlab/name-suggestion-index/issues/6481))
+
+Currently No, see 
+
 * Wikipedia：https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd
 
 ## Can we add `payment`?
