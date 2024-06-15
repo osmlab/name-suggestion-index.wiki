@@ -14,13 +14,18 @@ You can edit anonymously, but it is recommended to make an account.
 
 ### Adding properties to Wikidata
 
-Social media accounts may be used to automatically fetch logos, which are used by the iD Editor.
+If a Wikidata item doesn't have sufficient information, it can be at risk for deletion.  Some useful properties that you can easily add to Wikidata include:
+
+* [Instance Of (P31)](https://www.wikidata.org/wiki/Property:P31) - For example 'organization', 'retail chain', 'business'
+* [Official Website (P856)](https://www.wikidata.org/wiki/Property:P856) -  URL to the organization's main web page
+* [Location Information URL (P12454)](https://www.wikidata.org/wiki/Property:P12454) -  URL to the organization's locations page
+* Social media accounts, such as Facebook, Twitter, Instagram, etc. - Name-suggestion-index uses these social media account properties to fetch the logos that are displayed on presets in the Rapid and iD editors.
+
 <img width="800px" alt="Adding information on Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata.gif"/>
 
-Social media links are often displayed on the official web site of a brand, making them easy to find. When adding an entry for a social media account, it might be worth checking if that account has a "verified badge" which indicates a verified social media account, and if it does, this can be added via the "add qualifier" option, using "has quality" along with either  "verified account" or "verified badge".
+When adding an entry for a social media account, it might be worth checking if that account has a "verified badge" which indicates a verified social media account, and if it does, this can be added via the "add qualifier" option, using "has quality" along with either  "verified account" or "verified badge".
 
 <img width="730px" alt="Checking Twitter references in Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata-applebees-twitter.png"/>
-
 
 
 ### Adding references to Wikidata
