@@ -8,7 +8,7 @@ The following is a list of some classic cases to help contributors and new maint
 
 At least 30 locations globally are recommended before including an entity in NSI.
 
-The nsi_collector project has a lower threshold of 50 entries in planet.som (global presence in OSM data) to include a name in its data. See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39) (how this data is used is unclear, it seems to have been an early method to populate NSI as it seems to not be updated regularly any more).
+The nsi_collector project has a lower threshold of 50 entries in `planet.osm` (global presence in OSM data) to include a name in its data. See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39) (how this data is used is unclear, it seems to have been an early method to populate NSI as it seems to not be updated regularly any more).
 
 This threshold may be lower in some situations such as in a OSM data shortage region, but at least 10 elements (Currently or will have in the future).
 
