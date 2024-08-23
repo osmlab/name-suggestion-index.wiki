@@ -115,7 +115,9 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 
 New: This lives over in https://github.com/ideditor/nsi-collector now.
 
-#### A new challenge
+Once nsi-collector publishes a new version:
+- Run `npm update --save @ideditor/nsi-collector` to grab the new version
+- Run `npm run build` to move the collector data into `dist/`
 - Attempt an `npm run build`.  Now that unique `id` properties are generated, it is possible that this command will fail.
 - This can happen if there are *multiple* new items that end up with the same `id` (e.g. "MetroBus" vs "Metrobus")
 - You'll need to just pick one to keep, then keep trying to run `npm run build` until the duplicate `id` issues are gone.
