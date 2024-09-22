@@ -16,7 +16,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) version 12 or newer
+- [Node.js](https://nodejs.org/) version 20 or newer (or LTS version 18.20)
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
 ### Optional programs
@@ -45,7 +45,7 @@ You don't need to know all of this if you just want to contribute to the index!
 ## Building the index
 
 - `npm run build`
-  - Takes a few seconds and should be run whenever the `data/*` or `config/*` files change
+  - Takes about 45 seconds and should be run whenever the `data/*` or `config/*` files change
   - Processes custom locations under `features/**/*.geojson` into `dist/featureCollection.json`
   - Sorts `dist/collected/*` name lists into `dist/filtered/*` "keep" and "discard" name lists
   - Merges new items found in the "keep" lists into the `data/*` files
@@ -60,7 +60,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 - `npm run wikidata`
   - Requires a [secrets file](https://github.com/osmlab/name-suggestion-index/wiki/Secrets-File)
-  - Takes about 15 minutes and should be run occasionally to keep NSI in sync with Wikidata
+  - Takes about 20 minutes and should be run occasionally to keep NSI in sync with Wikidata
   - Fetches related Wikidata names, descriptions, logos, then updates `dist/wikidata.json`
   - Updates the Wikidata pages to contain the current NSI identifiers
   - Outputs warnings to suggest fixes on Wikidata for missing social accounts, or other common errors
