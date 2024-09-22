@@ -5,17 +5,26 @@
 
 ***
 
-
 Contributing the `*:wikidata` tag is a very useful task that anybody can help with. It involves a little bit of Internet research.
 
-You can use the online file editor on GitHub to edit the category files under `/data/*` and send a Pull Request with your changes.
+Entities need a `*:wikidata` tag to be properly integrated into the Name Suggestion Index. This tag would be `brand:wikidata` for brands, `flag:wikidata` for flags, `operator:wikidata` for operators, and `network:wikidata` for transit networks.
 
+You can use the online file editor on GitHub to edit the category files under `/data/*` and send a pull request with your changes.
 
-### Example #1 - Worldwide / English brands…
+* [Adding tags to existing entities](#adding-tags-to-existing-entities)
+* [Adding missing entities](#adding-missing-entities)
 
-1. Find an entry in a file that is missing these tags:
+# Adding tags to existing entities
+_Note: the examples listed here are written from the perspective of a speaker of the English language. If you are proficient in another language, you can substitute all mentions of "English" for your language of choice - the steps to take will remain the same._
 
-    In `data/brands/amenity/fast_food.json`:
+* [Example #1 - Worldwide / English entities](#example-1---worldwide--english-entities)
+* [Example #2 - Regional / non-English entities](#example-2---regional--non-english-entities)
+
+## Example #1 - Worldwide / English entities
+
+1. Find an entry in a file that is missing the `*:wikidata` tag.
+
+    We'll use a simplified version of the entry for the American fast food chain Chipotle from `data/brands/amenity/fast_food.json` to illustrate the process of finding and adding `*:wikidata` tags. Let's assume that the entry for Chipotle in `data/brands/amenity/fast_food.json` looks like this:
 
     ```js
     {
@@ -32,15 +41,17 @@ You can use the online file editor on GitHub to edit the category files under `/
     },
     ```
 
+    The `brand:wikidata` tag is missing and needs to be added. Let's try to find the info we need to properly add the tag.
+
     &nbsp;
 
-2. Google for that brand - if you are lucky, you might find a Wikipedia page right away.
+2. Google for that entity - if you are lucky, you might find a Wikipedia page right away.
 
     <img width="600px" alt="Google for Chipotle" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/chipotle_1.png"/>
 
     &nbsp;
 
-3.  On the brand's Wikipedia page, you can also find its "Wikidata item" link.  This appears
+3. On the entity's Wikipedia page, you can also find its "Wikidata item" link.  This appears
     under the "tools" menu in the sidebar.
 
     > <br></br>
@@ -54,15 +65,15 @@ You can use the online file editor on GitHub to edit the category files under `/
 
     &nbsp;
 
-4. On the brand's Wikidata page, you can identify the `brand:wikidata` value.  It is a code starting with 'Q' and several numbers.
+4. On the entity's Wikidata page, you can identify the `*:wikidata` value.  It is a code with several numbers prefixed by the letter 'Q'.
 
     <img width="600px" alt="Chipotle Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/chipotle_3.png"/>
 
     &nbsp;
 
-5. Update the brand file, in this case `brands/amenity/fast_food.json`:
+5. Update the file where the entity is located.
 
-    We can add the `"brand:wikidata"` tags.
+    Continuing with our example, in this case the relevant file for Chipotle is `data/brands/amenity/fast_food.json`. Now that we know the Wikidata code for Chipotle, we can add the `"brand:wikidata"` tag and the corresponding value.
 
     ```js
     {
@@ -84,23 +95,23 @@ You can use the online file editor on GitHub to edit the category files under `/
 
     &nbsp;
 
-6. (optional) Rebuild and submit a pull request.
+6. Submit a pull request for the updated file.
+
+    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can rebuild the index before submitting a pull request. This step is completely optional, however.
     - Run `npm run build`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
-    If you don't have a [local copy of the project](Info-for-Maintainers) for development, just send the pull request anyway.
+    If you don't have a local copy of the project for development, just send the pull request anyway.
     GitHub will test your changes, and a maintainer will run `npm run build` later.
 
 
 &nbsp;
 
-### Example #2 - Regional / non-English brands...
+## Example #2 - Regional / non-English entities
 
-This example uses a brand "かっぱ寿司".  I don't know what that is, so I will do some research.
+1. Find an entry in a file that is missing the `*:wikidata` tag.
 
-1. Find an entry in a brand file that is missing these tags:
-
-    In `data/brands/amenity/fast_food.json`:
+    In this example, we'll use a brand named "かっぱ寿司". Since this brand is in a language other than English, the process of finding and adding `*:wikidata` tags will likely require some additional research for anyone who is not multilingual. If we search the data files of the NSI, though, we will find a brand matching this text in `data/brands/amenity/fast_food.json`. Let's assume that the entry for かっぱ寿司 in `data/brands/amenity/fast_food.json` looks like this:
 
     ```js
     {
@@ -115,46 +126,50 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
     },
     ```
 
+    The `brand:wikidata` tag is missing and needs to be added. Let's try to find the info we need to properly add the tag.
+
     &nbsp;
 
-2. Google for that brand - if you are lucky, you might find the Wikipedia page right away.
+2. Google for that entity - if you are lucky, you might find the Wikipedia page right away.
 
     > <br></br>
-    > 👉 Tip: You might want to narrow you search by Googling with a `site:` filter:  `"かっぱ寿司 site:ja.wikipedia.org"`<br></br>
+    > 👉 Tip: If you recognize the language that the entity is in, you might want to narrow your search by Googling with a `site:` filter:  `"かっぱ寿司 site:ja.wikipedia.org"`<br></br>
     > <br></br>
 
-    From these results, we can know that the brand is "Kappa Sushi", owned by a Japanese company
+    From these results, we can discover that the brand is "Kappa Sushi", owned by a Japanese company
     called "Kappa Create".  We can also find the Wikipedia page.
 
     <img width="600px" alt="Google for かっぱ寿司" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/kappa_1.png"/>
 
     &nbsp;
 
-3. As with English brands, you can identify the brand's wikipedia value from the URL. Because this is a Japanese brand, we will link to the Japanese Wikipedia page.
+3. On the entity's Wikipedia page, you can also find its "Wikidata item" link.
 
-    Although I can not read Japanese, I can identify the "Wikidata item" link because
-    it always appears in the sidebar and mouseover will show the Wikidata 'Q' code in the URL.
+    As with English brands, you can identify an entity's Wikipedia article title from the URL. Because our example uses a Japanese brand, we will link to its page on the Japanese Wikipedia.
+
+    Even if we cannot read Japanese, we can identify the "Wikidata item" link because it always appears in the sidebar on all Wikipedias and a mouseover will show "wikidata.org" and the Wikidata 'Q' code in the URL.
 
     <img width="600px" alt="Kappa Sushi Wikipedia" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/kappa_3.png"/>
 
     &nbsp;
 
-4. On the brand's Wikidata page, you can identify the `brand:wikidata` value.  It is a code starting with 'Q' and several numbers.
+4. On the entity's Wikidata page, you can identify the `*:wikidata` value.  It is a code with several numbers prefixed by the letter 'Q'.
 
-    Note: The Wikidata page looks a bit sparse - you can edit this too if you want to help!
+    Note: in this case, the Wikidata page looks a bit sparse - you can edit this too if you want to help!
 
     <img width="600px" alt="Kappa Sushi Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/kappa_4.png"/>
 
     &nbsp;
 
-5. Update the brand file, in this case `brands/amenity/fast_food.json`:
+5. Update the file where the entity is located.
 
-    We can add:
+    Continuing with our example, in this case the relevant file for Kappa Sushi is `data/brands/amenity/fast_food.json`. Now that we know the Wikidata code and a bit more info for Kappa Sushi, we can add:
     - `"brand:en"` and `"name:en"` tags to contain the English name "Kappa Sushi"
     - `"name:ja"` and `"brand:ja"` tags to contain the local name "かっぱ寿司"
-    - `"brand:wikidata"` tag
+    - `"brand:wikidata"` tag and the corresponding value
     - `"cuisine": "sushi"` OpenStreetMap tag
-    - Also check the `"locationSet"` property to make sure it is accurate.
+    
+    Also check the `"locationSet"` property to make sure it is accurate.
 
     It may seem redundant to add both `"name": "かっぱ寿司"` and also `"name:ja": "かっぱ寿司"` tags. We follow this convention because some validator software will complain if there is a `name` tag and no matching language tag, such as `name:ja`.  See also [issue #2245](https://github.com/osmlab/name-suggestion-index/issues/2245#issuecomment-471040751)
 
@@ -186,32 +201,41 @@ This example uses a brand "かっぱ寿司".  I don't know what that is, so I wi
 
     &nbsp;
 
-6. (optional) Rebuild and submit a pull request.
+6. Submit a pull request for the updated file.
 
+    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can rebuild the index before submitting a pull request. This step is completely optional, however.
     - Run `npm run build`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
-    If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
+    If you don't have a local copy of the project for development, just send the pull request anyway.
     GitHub will test your changes, and a maintainer will run `npm run build` later.
 
 &nbsp;
 
-## Add missing brands
+# Adding missing entities
 
-If it exists, we want to know about it!
+Some entities haven't been mapped enough on OpenStreetMap (generally 50+ times) to be automatically added to the index. If a notable entity is missing from the NSI, you can add it manually to establish a preferred tagging.
 
-Some brands haven't been mapped enough on OpenStreetMap (50+ times) to be automatically added to the index.
-If it is a notable brand, you can add it manually to establish a preferred tagging.
+1. Before adding a new entity, the minimum information you should know is the correct tagging required for instances of the entity:
 
-1. Before adding a new brand, the minimum information you should know is the correct tagging required for instances of the brand (`name`, `brand` and what it is - e.g. `amenity=fast_food`). Ideally you also have `brand:wikidata` and `brand:wikipedia` tags for the brand and any other appropriate tags - e.g. `cuisine`.
+    * brands: `name` and `brand`
+    * flags: `flag:name` and `subject`
+    * operators: `operator`
+    * transit networks: `network`
 
-2. Add your new entry anywhere into the appropriate file under `data/**/*` (the files will be sorted alphabetically later) and using the `"tags"` key add all appropriate OSM tags. Refer to [Category Files](Category-Files) if you're not familiar with the syntax.
+    You should also know which OSM category it falls into (e.g. `amenity=fast_food`). Ideally, you would also have a `*:wikidata` tag and any other appropriate tags - e.g. `cuisine`.
 
-3. If the brand only has locations in a known set of countries add them to the `"locationSet"` property. This takes an array of [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) in lowercase (e.g. `["de", "at", "nl"]`).
+2. Add your new entry anywhere into the appropriate file in the `data` folder. The entries in the files are sorted alphabetically automatically whenever the index build script is run, so it does not matter where you place your new entry. Remember to use the `"tags"` key and add all appropriate OSM tags for the entity. Refer to [[Category Files|Category-Files]] if you're not familiar with the syntax or how the `data` folder is organized.
 
-4. If instances of this brand are commonly mistagged add the `"matchNames": []` key to list these. Again, refer to [Category Files](Category-Files) for syntax.
+3. If the entity only exists in a known set of countries, add the countries to the `"locationSet"` property. This (at minimum) takes an array of [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) in lowercase (e.g. `["de", "at", "nl"]`). Some countries have files in the NSI called "features" that allow for more precise location narrowing, and there are additional ways to identify locations other than ISO 3166-1 codes; see [[Item Property Reference|Item-Property-Reference#locationset]] for more details.
 
-5. (optional) Run `npm run build`
+4. If instances of this entity are commonly mistagged with less preferred names, add the `"matchNames": []` key to list these. Again, refer to [[Category Files|Category-Files]] for syntax.
 
-    If you don't have a [local copy of the project](Info-for-Maintainers) for developement, just send the pull request anyway.
+5. Submit a pull request for the updated file.
+
+    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can rebuild the index before submitting a pull request. This step is completely optional, however.
+    - Run `npm run build`
+    - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
+
+    If you don't have a local copy of the project for development, just send the pull request anyway.
     GitHub will test your changes, and a maintainer will run `npm run build` later.
