@@ -1,8 +1,9 @@
-Editing pages on Wikidata is something that anybody can do.
+Editing pages on [Wikidata](https://www.wikidata.org/wiki/Wikidata:Main_Page) is something that anybody can do.
 It helps not just our project, but anybody who uses this data for other purposes too!
 You can read more about contributing to Wikidata [here](https://www.wikidata.org/wiki/Wikidata:Contribute).
 You can edit anonymously, but it is recommended to make an account.
 
+How you can help:
 - Add Wikidata pages for items that don't yet have them.
 - Improve the labels and descriptions on the Wikidata pages.
 - Translate the labels and descriptions to more languages.
@@ -11,8 +12,8 @@ You can edit anonymously, but it is recommended to make an account.
 > [!TIP]
 > 👉 &nbsp; The browsable index at [https://nsi.guide](https://nsi.guide) can show you where the Wikidata information is missing or incomplete.
 
-# Editing existing Wikidata pages (items)
-## Adding properties
+## Editing existing Wikidata pages (items)
+### Adding properties
 
 If a Wikidata item doesn't have sufficient information, it can be at risk for deletion.  Some useful properties that you can easily add to Wikidata include:
 
@@ -28,7 +29,7 @@ When adding an entry for a social media account, it might be worth checking if t
 <img width="730px" alt="Checking Twitter references in Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata-applebees-twitter.png"/>
 
 
-## Adding references
+### Adding references
 
 Wikidata pages without a matching Wikipedia article should have some additional references by independent sources. For our purposes, the easiest one to add is usually something in form of "this shop brand had N shops on some specific date".
 
@@ -38,12 +39,12 @@ Wikidata pages without a matching Wikipedia article should have some additional 
 If adding a general reference, you can use "described at URL" (P973) as a top-level claim.  The ideal reference would be links to articles by major news outlets (newspapers, credible national or local news television networks or stations, credible news websites, etc.) that are primarily about the brand in question.  Press releases and articles guest-written by the CEO are not as good.
 
 
-# Creating Wikidata pages
+## Creating Wikidata pages
 
 For minor brands there may be no Wikipedia article and it may be [impossible](https://en.wikipedia.org/wiki/Wikipedia:Notability) to create one. In such cases one may still go to [Wikidata](https://www.wikidata.org) and select "[Create a new item](https://www.wikidata.org/wiki/Special:NewItem)" in the side menu. For such entries it is mandatory to add external identifiers and references in order to comply with Wikidata's notability policies (see section above with animation showing how it can be done).
 
 
-# Undeletion of Wikidata pages
+## Undeletion of Wikidata pages
 
 Occasionally Wikidata pages may be deleted for various reasons. You can request them to be [undeleted](https://www.wikidata.org/wiki/Wikidata:Guide_to_requests_for_undeletion). Do **_not_** create new Wikidata pages to replace deleted pages; these will be deleted on sight.
 
