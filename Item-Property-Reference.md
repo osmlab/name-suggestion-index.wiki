@@ -1,4 +1,4 @@
-Each category file contains an `Array` of `items` that belong to that catetory.
+Each [[category file|Category Files]] contains an `Array` of `items` that belong to that category.
 
 The items can include:
 - ["Normal" items](#normal-items) - items representing brands, flags, routes, or other map features.
@@ -33,8 +33,8 @@ Normal item properties:
 - [locationSet](#locationSet)
 - [matchNames](#matchNames-matchTags)
 - [matchTags](#matchNames-matchTags)
-- [preserveTags](#preserveTags)
 - [note](#note)
+- [preserveTags](#preserveTags)
 - [tags](#tags)
 
 ---
@@ -50,9 +50,7 @@ Normal item properties:
 
 The `displayName` can contain anything, but it should be a short text appropriate for display in lists or as preset names in editor software.  This is different from the OpenStreetMap `name` tag.
 
-The `displayName` should be written in the local language of the item.
-
-`displayName` must be unique within a category.
+The `displayName` should be written in the local language of the item, and the `displayName` value must be unique within a category file.
 
 By convention, if you need to disambiguate between multiple brands with the same name, we add text in parenthesis.  Here there are 2 items named "Target", but they have been assigned different display names to tell them apart.
 
@@ -97,8 +95,7 @@ In `brands/shop/department_store.json`:
 </table>
 </sub>
 
-Each item has a unique `id` generated for it.  When adding a new item, you don't need to add an `id`.
-The next time `npm run build` is run, the `id` will be generated automatically.
+Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. [Running `npm run build`](../Info-for-Maintainers#building-the-index) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
 
 The identifiers are stable unless the name, key, value, or locationSet change.
 
@@ -124,24 +121,24 @@ Each item requires a `locationSet` to define where the item is available.  You c
 The "locations" can be any of the following:
 
 - Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme).<br/>
-  These include [ISO 3166-1 2 or 3 letter country codes](https://en.wikipedia.org/wiki/List_of_countries_by_United_Nations_geoscheme), [UN M.49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.<br/>
+  These include [ISO 3166-1 two- or three-letter country codes](https://en.wikipedia.org/wiki/ISO_3166-1), [UN M49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.<br/>
   _Examples: `"de"`, `"001"`, `"conus"`, `"gb-sct"`, `"Q620634"`_<br/>
-  👉 A current list of supported codes can be found at <https://ideditor.codes>
+  👉 A current list of supported codes can be found at <https://ideditor.codes><br/>
+  👉 See [[Regional Features]] for country subdivisions, such as US States and international regions.
 
-- Filenames for custom `.geojson` features. If you want to use your own features, you need to add them under the `features/*` folder of this project (see [Feature Files](Feature-Files) for details)<br/>
-  Each `Feature` must have an `id` that ends in `.geojson`.<br/>
-  _Examples: `"de-hamburg.geojson"`, `"new_jersey.geojson"`_
+- The `id` values of custom `.geojson` features (see [[Feature Files]] for details). Existing features can be found under the `features/*` folder of this project. If you want to use your own features, you need to add the new features to the `features/*` folder as part of your pull request.<br/>
+  Each feature must have an `id` that ends in `.geojson`. Running `npm run build` will automatically generate and add an `id` to the feature if an `id` is not already specified.<br/>
+  _Examples: `"de-hh.geojson"`, `"us-nj.geojson"`_
 
-- Circular areas defined as `[longitude, latitude, radius?]` Array.<br/>
-  Radius is specified in kilometers and is optional. If not specified, it will default to a 25km radius.<br/>
+- Circular areas defined as a `[longitude, latitude, radius?]` Array.<br/>
+  `longitude` and `latitude` are the coordinates of the area's center point. `radius` is specified in kilometers and is optional. If `radius` is not specified, the area will default to a 25km radius around the center point.<br/>
   _Examples: `[8.67039, 49.41882]`, `[-88.3726, 39.4818, 32]`_
-
 
 #### `locationSet` Tips:
 - The M49 code for the whole world is `"001"`
 - A current list of supported codes can be found at <https://ideditor.codes>
 - You can view examples and learn more about working with `locationSets` in the [@ideditor/location-conflation](https://github.com/ideditor/location-conflation/blob/main/README.md) project.
-- You can test locationSets on this interactive map:  https://ideditor.github.io/location-conflation/
+- You can test locationSets on this interactive map:  https://location-conflation.com/
 
 ---
 
@@ -155,7 +152,7 @@ The "locations" can be any of the following:
 
 Brands are often tagged inconsistently in OpenStreetMap.  For example, some mappers write "International House of Pancakes" and others write "IHOP".
 
-This project includes a "fuzzy" matcher that can match alternate names and tags to a single entry in the name-suggestion-index.  The matcher keeps duplicate items out of the index and is used in the iD editor to help suggest tag improvements.
+This project includes a "fuzzy" matcher that can match alternate names and tags to a single entry in the Name Suggestion Index.  The matcher keeps duplicate items out of the index and is used in the iD editor to help suggest tag improvements.
 
 `matchNames` and `matchTags` properties can be used to list the less-preferred alternatives.
 
@@ -185,7 +182,7 @@ This project includes a "fuzzy" matcher that can match alternate names and tags 
   …
 ```
 
-The matcher code also has some useful automatic behaviors…
+👉 The matcher code also has some useful automatic behaviors…
 
 You don't need to add `matchNames` for:
 - variations in capitalization, punctuation, spacing (the middots common in Japanese names count as punctuation, so "V・ドラッグ" already matches "vドラッグ")
@@ -200,10 +197,33 @@ You don't need to add `matchTags` for:
 For example, you don't need add `matchTags: ["shop/doityourself"]` to every "shop/hardware" and vice versa.
 _Tags in a match group will automatically match any other tags in the same match group._
 
-> <br></br>
-> 👉 Bonus: The build script will automatically remove extra `matchNames` and `matchTags` that are unnecessary.<br></br>
-> <br></br>
+👉 Bonus: The build script (`npm run build`) will automatically remove any extra `matchNames` and `matchTags` that are unnecessary due to the above automatic features.
 
+---
+
+### note
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>String</code></td></tr>
+</table>
+</sub>
+
+You can optionally add a `note` property to any item.  The note can contain any text useful for maintaining the index - for example, information about the item's real-world status, or a link to a GitHub issue.
+
+The notes just stay within the Name Suggestion Index; they aren't OpenStreetMap tags or used by other software.
+
+```js
+{
+  "displayName": "United Bank (Connecticut)",
+  "id": "unitedbank-28419b",
+  "locationSet": { "include": ["peoples_united_bank_ct.geojson"] },
+  "note": "Merged into People's United Bank (Q7165802) in 2019, see https://en.wikipedia.org/wiki/United_Financial_Bancorp",
+  "tags": {
+    …
+  }
+}
+```
 
 ---
 
@@ -234,30 +254,6 @@ See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/49
 
 ---
 
-### note
-<sub>
-<table>
-<tr><td>Required</td><td>no</td></tr>
-<tr><td>Type    </td><td><code>String</code></td></tr>
-</table>
-</sub>
-
-You can optionally add a `note` property to any item.  The note can contain any text useful for maintaining the index - for example, information about the brand's status, or a link to a GitHub issue.
-
-The notes just stay with the name-suggestion-index; they aren't OpenStreetMap tags or used by other software.
-
-```js
-{
-  "displayName": "United Bank (Connecticut)",
-  "id": "unitedbank-28419b",
-  "locationSet": { "include": ["peoples_united_bank_ct.geojson"] },
-  "note": "Merged into People's United Bank (Q7165802) in 2019, see https://en.wikipedia.org/wiki/United_Financial_Bancorp",
-  "tags": { … }
-}
-```
-
----
-
 ### tags
 <sub>
 <table>
@@ -266,7 +262,11 @@ The notes just stay with the name-suggestion-index; they aren't OpenStreetMap ta
 </table>
 </sub>
 
-Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature.
+Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature in OSM.
+
+Please note that common tags with additional details such as "`website`" or "`contact:facebook`" are not accepted by NSI and will be removed from the data by `npm run build` if submitted. Instead, add a tag referencing the [[Wikidata entry|Editing Wikidata]] for the item: "[`brand:wikidata`](https://wiki.openstreetmap.org/wiki/Key:brand:wikidata)" for brands; "[`flag:wikidata`](https://wiki.openstreetmap.org/wiki/Key:flag:wikidata)" for flags; "[`operator:wikidata`](https://wiki.openstreetmap.org/wiki/Key:operator:wikidata)" for operators; and "[`network:wikidata`](https://wiki.openstreetmap.org/wiki/Key:network:wikidata)" for transit networks. The additional details not accepted by NSI (like links to the official websites or Facebook pages of entities) can then be included on the Wikidata entry. If Wikidata does not have an entry for the item, consider [[adding an entry|Editing Wikidata#creating-wikidata-pages]].
+
+See [[Editing Wikidata|Editing Wikidata#adding-properties]] for a list of often-related Wikidata properties.
 
 ---
 
