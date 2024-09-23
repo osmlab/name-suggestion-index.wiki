@@ -5,7 +5,7 @@
 Contributing to the index
 - [Overview](Contributing)
 - [Category Files](Category-Files)
-- [Adding Wikidata Tags](Adding-Wikidata-Tags)
+- [Adding Items and Wikidata Tags](Adding-Wikidata-Tags)
 - [Editing Wikidata](Editing-Wikidata)
 - [Judge Case](Judge-Case)
 
