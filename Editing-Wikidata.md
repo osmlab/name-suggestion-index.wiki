@@ -19,8 +19,10 @@ If a Wikidata item doesn't have sufficient information, it can be at risk for de
 
 * [P31: "instance of"](https://www.wikidata.org/wiki/Property:P31) - For example: "organization", "retail chain", "business"
 * [P856: "official website"](https://www.wikidata.org/wiki/Property:P856) - URL to the organization's main web page
-* [P12454: "location information URL"](https://www.wikidata.org/wiki/Property:P12454) - URL to the organization's locations page
+* [P12454: "location information URL"](https://www.wikidata.org/wiki/Property:P12454) - URL to the organization's locations page. This could be a store location list on a brand's official website, of service locations on an operator's official website, etc.
 * Social media accounts, such as Facebook, X (Twitter), Instagram, etc. - Name Suggestion Index uses the Facebook username property to fetch the logos that are displayed on presets in the Rapid and iD editors.
+  * [P2002: "X (Twitter) username"](https://www.wikidata.org/wiki/Property:P2002) - don't include `@` symbol
+  * [P2013: "Facebook username"](https://www.wikidata.org/wiki/Property:P2013) - everything that follows URL part 'https://www.facebook.com/'
 
 <img width="800px" alt="Adding information on Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata.gif"/>
 
