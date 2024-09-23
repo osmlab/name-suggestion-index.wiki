@@ -1,4 +1,4 @@
-### Organization
+## Organization
 
 The `data/*` folder contains a lot of files - one file per category.
 
@@ -30,7 +30,7 @@ For example:
   - and so on…
 
 
-### Category file contents
+## File contents
 
 Each category file contains:
 - `properties` - Object containing category-wide properties
@@ -84,3 +84,6 @@ For example, this is how McDonald's should be mapped in Japan:
   …
 ```
 
+## Further reading
+* For detailed information about the category properties, see [[Category Property Reference]].
+* For detailed information about the item properties, see [[Item Property Reference]].
