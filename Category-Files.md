@@ -84,6 +84,37 @@ For example, this is how McDonald's should be mapped in Japan:
   …
 ```
 
+## Identical names, different entities
+
+Sometimes multiple brands, operators, or transit networks in the same category file use the same name - but this is okay!
+
+Make sure each entry has a distinct `locationSet` _and_ different values for `displayName`, typically via parenthetical disambiguation. The [[build script|Info for Maintainers#building-the-index]] will generate unique identifiers for each entry based on both properties. Values used for disambiguation should be concise, but also distinct enough so that everyone can tell the entities apart.
+
+```js
+  {
+    "displayName": "Price Chopper (Kansas City)",
+    "id": "pricechopper-9554e9",
+    "locationSet": { "include": ["price_chopper_ks_mo.geojson"] },
+    "tags": {
+      "brand": "Price Chopper",
+      "brand:wikidata": "Q7242572",
+      "name": "Price Chopper",
+      "shop": "supermarket"
+    }
+  },
+  {
+    "displayName": "Price Chopper (New York)",
+    "id": "pricechopper-f86a3e",
+    "locationSet": { "include": ["price_chopper_ny.geojson"] },
+    "tags": {
+      "brand": "Price Chopper",
+      "brand:wikidata": "Q7242574",
+      "name": "Price Chopper",
+      "shop": "supermarket"
+    }
+  },
+```
+
 ## Further reading
 * For detailed information about the category properties, see [[Category Property Reference]].
 * For detailed information about the item properties, see [[Item Property Reference]].
