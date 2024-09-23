@@ -1,26 +1,24 @@
-***
-
-> :warning:&nbsp;&nbsp;**April 2022 Update**<br>
+> [!warning]
+> **April 2022 Update**
+>
 > The use of `*:wikipedia` tag has been discontinued ([issue #6481](https://github.com/osmlab/name-suggestion-index/issues/6481))
-
-***
 
 Contributing the `*:wikidata` tag is a very useful task that anybody can help with. It involves a little bit of Internet research.
 
-Entities need a `*:wikidata` tag to be properly integrated into the Name Suggestion Index. This tag would be `brand:wikidata` for brands, `flag:wikidata` for flags, `operator:wikidata` for operators, and `network:wikidata` for transit networks.
+Entities need a `*:wikidata` tag to be properly integrated into the Name Suggestion Index. This tag would be `brand:wikidata` for brands, `flag:wikidata` for flags, `operator:wikidata` for operators, and `network:wikidata` for transit networks. In all cases, the tag is a reference to the entity's page on [Wikidata.org](https://www.wikidata.org/wiki/Wikidata:Main_Page), a free and open knowledge base operated by the Wikimedia Foundation. (For more information about Wikidata, see [[Editing Wikidata]].)
 
-You can use the online file editor on GitHub to edit the category files under `/data/*` and send a pull request with your changes.
+You can use the online file editor on GitHub to edit the category files under `/data/*`, add `*:wikidata` tags, and send a pull request with your changes.
 
 * [Adding tags to existing entities](#adding-tags-to-existing-entities)
 * [Adding missing entities](#adding-missing-entities)
 
-# Adding tags to existing entities
+## Adding tags to existing entities
 _Note: the examples listed here are written from the perspective of a speaker of the English language. If you are proficient in another language, you can substitute all mentions of "English" for your language of choice - the steps to take will remain the same._
 
 * [Example #1 - Worldwide / English entities](#example-1---worldwide--english-entities)
 * [Example #2 - Regional / non-English entities](#example-2---regional--non-english-entities)
 
-## Example #1 - Worldwide / English entities
+### Example #1 - Worldwide / English entities
 
 1. Find an entry in a file that is missing the `*:wikidata` tag.
 
@@ -55,11 +53,8 @@ _Note: the examples listed here are written from the perspective of a speaker of
     under the "tools" menu in the sidebar.
 
     > <br></br>
-    > 👉 Tip: [@maxerickson] has created a user script to make copying these values even easier - see [#1881]<br></br>
+    > 👉 Tip: [@maxerickson](https://github.com/maxerickson) has created a user script to make copying these values even easier - see [#1881](https://github.com/osmlab/name-suggestion-index/issues/1881)<br></br>
     > <br></br>
-
-    [#1881]: https://github.com/osmlab/name-suggestion-index/issues/1881
-    [@maxerickson]: https://github.com/maxerickson
 
     <img width="600px" alt="Chipotle Wikipedia" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/chipotle_2.png"/>
 
@@ -107,7 +102,7 @@ _Note: the examples listed here are written from the perspective of a speaker of
 
 &nbsp;
 
-## Example #2 - Regional / non-English entities
+### Example #2 - Regional / non-English entities
 
 1. Find an entry in a file that is missing the `*:wikidata` tag.
 
@@ -212,7 +207,7 @@ _Note: the examples listed here are written from the perspective of a speaker of
 
 &nbsp;
 
-# Adding missing entities
+## Adding missing entities
 
 Some entities haven't been mapped enough on OpenStreetMap (generally 50+ times) to be automatically added to the index. If a notable entity is missing from the NSI, you can add it manually to establish a preferred tagging.
 
