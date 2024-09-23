@@ -49,7 +49,7 @@ As previously mentioned, the subdivisions built-in to the [country-coder](https:
 ## How to Update State/Region GeoJSONs
 _Originally posted by [@jdcarls2](https://github.com/jdcarls2) in [#5449 (comment)](https://github.com/osmlab/name-suggestion-index/pull/5449#issuecomment-942625255)_
 
-Updating and refining boundaries between adjacent GeoJSONs is not too hard. It is recommended that users wishing to perform such edits use QGIS. While QGIS 3.20 is pictured below, the tools used have been in the application for many versions, and users who opt for the LTR will be as able to perform these edits as those on the latest release.
+Updating and refining boundaries between adjacent GeoJSONs is not too hard. It is recommended that users wishing to perform such edits use [QGIS](https://www.qgis.org/). While QGIS 3.20 is pictured below, the tools used have been in the application for many versions, and users who opt for the LTR will be as able to perform these edits as those on the latest release.
 
 ### Load the Data
 Open a new project in QGIS. Browse to the repository in the **Browser** pane and find the features you wish to edit.
