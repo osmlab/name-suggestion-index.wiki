@@ -1,4 +1,6 @@
-Not all canonical chains in the world can be accurately divided into specific categories such as brand/operator. Ambiguity always exists. Therefore, we often need community discussion and the judgment of the maintainer to determine what it should belong to in NSI.
+Not all canonical chains in the world can be accurately divided into specific categories such as brand/operator. It's not always clear if an entity is notable enough to be added to the index. Sometimes it's difficult to determine what language or set of data to use. Ambiguity always exists. 
+
+Therefore, we often need community discussion and the judgment of the maintainer to determine what the best course of action is for the NSI.
 
 The following is a list of some classic cases to help contributors and new maintainers judge.
 
@@ -73,6 +75,9 @@ I don't know
 
 Like `outdoor_seating` or `smoking`? See comments to [#7269](https://github.com/osmlab/name-suggestion-index/issues/7269#issuecomment-1298408128).
 
+---
+
+# Localized topics
 ## Language of an entry
 
 Currently, the decision of which language to use for an entry is mostly based on https://wiki.openstreetmap.org/wiki/Multilingual_names. This is not a hard and fast rule, though, and it may vary from case to case.
