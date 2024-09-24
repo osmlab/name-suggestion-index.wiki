@@ -52,7 +52,7 @@ The `displayName` can contain anything, but it should be a short text appropriat
 
 The `displayName` should be written in the local language of the item, and the `displayName` value must be unique within a category file.
 
-By convention, if you need to disambiguate between multiple brands with the same name, we add text in parenthesis.  Here there are 2 items named "Target", but they have been assigned different display names to tell them apart.
+By convention, if you need to disambiguate between multiple brands with the same name, we add text in parenthesis. (See [[Identical names, different entities|Category Files#identical-names-different-entities]] for additional information.) Here there are 2 items named "Target", but they have been assigned different display names to tell them apart.
 
 In `brands/shop/department_store.json`:
 
