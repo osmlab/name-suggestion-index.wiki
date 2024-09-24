@@ -16,9 +16,14 @@ The [[NSI Collector project|Info-for-Maintainers#collecting-names-from-the-osm-p
 In the former case, if the `name` of the imported entry is changed, a [`matchNames` Array](../Item-Property-Reference#matchnames-matchtags) with the original name of the entry needs to be added to the entry. 
  
 In the latter case, maintainers and contributors should take care to either:
-* modify the [[exclude Object|https://github.com/osmlab/name-suggestion-index/wiki/Category Property Reference#exclude]] in the relevant [[category file|Category Files]] to exclude the entry's name (for generic entities)
+* modify the [[exclude Object|Category Property Reference#exclude]] in the relevant [[category file|Category Files]] to exclude the entry's name (for generic entities)
 * add the entry's name to the `matchNames` Array of another, previously existing entry (for entities that are duplicates)
 
 In each of these three cases, the listed steps are necessary because the [[build script|Info for Maintainers#building-the-index]] will re-add the entry otherwise.
 
 _Additional details: [#9779](https://github.com/osmlab/name-suggestion-index/pull/9779)_
+
+## Transit stations and stop positions
+Presets for transit stations and stop positions are not available at this time because the NSI is not currently coded to handle the tagging schema used by these objects in OpenStreetMap.
+
+_Additional details: [#4765](https://github.com/osmlab/name-suggestion-index/pull/4765)_
