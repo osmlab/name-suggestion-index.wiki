@@ -1,0 +1,24 @@
+Some of the more obscure technical details of the Name Suggestion Index, all gathered in one place.
+
+## Releases and updates
+New versions of the index are generally [[released|Info for Maintainers#releasing]] every one to three weeks. There is no set schedule, however.
+
+Changes made to the index data will not go live elsewhere (e.g., [NSI.guide](https://nsi.guide/) or OSM's iD editor) until the next release is published.
+
+## Matching
+The NSI provides canonical presets for brands, operators, flags, and transit networks. However, it can only automatically provide one preset per OSM object. For flags and transit networks, this is generally a non-issue, but there can be and are cases where an OSM object has both a `brand` value and an `operator` value that matches presets. In these cases, the brand preset takes priority, and (at least in iD) the potential operator preset is not offered.
+
+_Additional details: [#9716](https://github.com/osmlab/name-suggestion-index/pull/9716), [#9785](https://github.com/osmlab/name-suggestion-index/issues/9785)_
+
+## NSI and the NSI Collector project
+The [[NSI Collector project|Info-for-Maintainers#collecting-names-from-the-osm-planet]] is a related but separate project that gathers the names of the most common brands, operators, flags, and transit networks globally. These are then merged into the NSI index, at which point maintainers and contributors can work together to take further action with the newly added entries. This may be improving the quality of the entries, or it may be determining that the entry shouldn't be in the NSI for one reason or another.
+
+In the former case, if the `name` of the imported entry is changed, a [`matchNames` Array](../Item-Property-Reference#matchnames-matchtags) with the original name of the entry needs to be added to the entry. 
+ 
+In the latter case, maintainers and contributors should take care to either:
+* modify the [[exclude Object|https://github.com/osmlab/name-suggestion-index/wiki/Category Property Reference#exclude]] in the relevant [[category file|Category Files]] to exclude the entry's name (for generic entities)
+* add the entry's name to the `matchNames` Array of another, previously existing entry (for entities that are duplicates)
+
+In each of these three cases, the listed steps are necessary because the [[build script|Info for Maintainers#building-the-index]] will re-add the entry otherwise.
+
+_Additional details: [#9779](https://github.com/osmlab/name-suggestion-index/pull/9779)_
