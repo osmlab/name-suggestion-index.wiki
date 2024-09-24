@@ -17,6 +17,7 @@ Contributing to the index
 - Property Reference
   - [Category Properties](Category-Property-Reference)
   - [Item Properties](Item-Property-Reference)
+- [[Technical Details]]
 
 ## For Developers
 Information for developers using the name-suggestion-index in another project.
