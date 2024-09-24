@@ -50,7 +50,7 @@ You don't need to know all of this if you just want to contribute to the index!
   - Sorts `dist/collected/*` name lists into `dist/filtered/*` "keep" and "discard" name lists
   - Merges new items found in the "keep" lists into the `data/*` files
   - Generates ids
-  - Outputs warnings to suggest updates to `data/**/*.json`
+  - [[Outputs warnings|Resolving Warnings]] to suggest updates to `data/**/*.json`
   - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run build'`
 
 
