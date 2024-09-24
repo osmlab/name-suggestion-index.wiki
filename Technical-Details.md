@@ -21,9 +21,9 @@ In the latter case, maintainers and contributors should take care to either:
 
 In each of these three cases, the listed steps are necessary because the [[build script|Info for Maintainers#building-the-index]] will re-add the entry otherwise.
 
-_Additional details: [#9779](https://github.com/osmlab/name-suggestion-index/pull/9779)_
+_Additional details: [#9779](https://github.com/osmlab/name-suggestion-index/issues/9779)_
 
 ## Transit stations and stop positions
 Presets for transit stations and stop positions are not available at this time because the NSI is not currently coded to handle the tagging schema used by these objects in OpenStreetMap.
 
-_Additional details: [#4765](https://github.com/osmlab/name-suggestion-index/pull/4765)_
+_Additional details: [#4765](https://github.com/osmlab/name-suggestion-index/issues/4765)_
