@@ -13,7 +13,7 @@ _Additional details: [#9716](https://github.com/osmlab/name-suggestion-index/pul
 ## NSI and the NSI Collector project
 The [[NSI Collector project|Info-for-Maintainers#collecting-names-from-the-osm-planet]] is a related but separate project that gathers the names of the most common brands, operators, flags, and transit networks globally. These are then merged into the NSI index, at which point maintainers and contributors can work together to take further action with the newly added entries. This may be improving the quality of the entries, or it may be determining that the entry shouldn't be in the NSI for one reason or another.
 
-In the former case, if the `name` of the imported entry is changed, a [`matchNames` Array](../Item-Property-Reference#matchnames-matchtags) with the original name of the entry needs to be added to the entry. 
+In the former case, if the `name` of the imported entry is changed, a `matchNames` Array with the original name of the entry needs to be added to the entry. (See [[Item Property Reference|Item Property Reference#matchnames-matchtags]] for instructions.)
  
 In the latter case, maintainers and contributors should take care to either:
 * modify the [[exclude Object|Category Property Reference#exclude]] in the relevant [[category file|Category Files]] to exclude the entry's name (for generic entities)
