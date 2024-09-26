@@ -92,7 +92,7 @@ _Note: the examples listed here are written from the perspective of a speaker of
 
 6. Submit a pull request for the updated file.
 
-    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can rebuild the index before submitting a pull request. This step is completely optional, however.
+    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can [[rebuild the index|Glossary#build-script]] before submitting a pull request. This step is completely optional, however.
     - Run `npm run build`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
@@ -150,7 +150,7 @@ _Note: the examples listed here are written from the perspective of a speaker of
 
 4. On the entity's Wikidata page, you can identify the `*:wikidata` value.  It is a code with several numbers prefixed by the letter 'Q'.
 
-    Note: in this case, the Wikidata page looks a bit sparse - you can edit this too if you want to help!
+    Note: in this case, the Wikidata page looks a bit sparse - you can [[edit this too|Editing Wikidata]] if you want to help!
 
     <img width="600px" alt="Kappa Sushi Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/kappa_4.png"/>
 
@@ -198,7 +198,7 @@ _Note: the examples listed here are written from the perspective of a speaker of
 
 6. Submit a pull request for the updated file.
 
-    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can rebuild the index before submitting a pull request. This step is completely optional, however.
+    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can [[rebuild the index|Glossary#build-script]] before submitting a pull request. This step is completely optional, however.
     - Run `npm run build`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
@@ -209,7 +209,7 @@ _Note: the examples listed here are written from the perspective of a speaker of
 
 ## Adding missing entities
 
-Some entities haven't been mapped enough on OpenStreetMap (generally 50+ times) to be automatically added to the index. If a notable entity is missing from the NSI, you can add it manually to establish a preferred tagging.
+Some entities haven't been mapped enough on OpenStreetMap (generally 50+ times) to be automatically added to the index. If a [[notable|Judge Case#notability]] entity is missing from the NSI, you can add it manually to establish a preferred tagging.
 
 1. Before adding a new entity, the minimum information you should know is the correct tagging required for instances of the entity:
 
@@ -220,15 +220,15 @@ Some entities haven't been mapped enough on OpenStreetMap (generally 50+ times) 
 
     You should also know which OSM category it falls into (e.g. `amenity=fast_food`). Ideally, you would also have a `*:wikidata` tag and any other appropriate tags - e.g. `cuisine`.
 
-2. Add your new entry anywhere into the appropriate file in the `data` folder. The entries in the files are sorted alphabetically automatically whenever the index build script is run, so it does not matter where you place your new entry. Remember to use the `"tags"` key and add all appropriate OSM tags for the entity. Refer to [[Category Files|Category-Files]] if you're not familiar with the syntax or how the `data` folder is organized.
+2. Add your new entry anywhere into the appropriate file in the `data` folder. The entries in the files are automatically sorted alphabetically whenever the [[index build script|Glossary#build-script]] is run, so it does not matter where you place your new entry. Remember to use the `"tags"` key and add all appropriate OSM tags for the entity. Refer to [[Category Files]] if you're not familiar with the syntax or how the `data` folder is organized.
 
 3. If the entity only exists in a known set of countries, add the countries to the `"locationSet"` property. This (at minimum) takes an array of [ISO 3166-1 alpha-2 country codes](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) in lowercase (e.g. `["de", "at", "nl"]`). Some countries have files in the NSI called "features" that allow for more precise location narrowing, and there are additional ways to identify locations other than ISO 3166-1 codes; see [[Item Property Reference|Item-Property-Reference#locationset]] for more details.
 
-4. If instances of this entity are commonly mistagged with less preferred names, add the `"matchNames": []` key to list these. Again, refer to [[Category Files|Category-Files]] for syntax.
+4. If instances of this entity are commonly mistagged with less preferred names, add the `"matchNames": []` key to list these. Again, refer to [[Category Files]] for syntax.
 
 5. Submit a pull request for the updated file.
 
-    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can rebuild the index before submitting a pull request. This step is completely optional, however.
+    If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can [[rebuild the index|Glossary#build-script]] before submitting a pull request. This step is completely optional, however.
     - Run `npm run build`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
