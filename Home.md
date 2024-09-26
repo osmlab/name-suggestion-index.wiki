@@ -1,10 +1,10 @@
-## About the name-suggestion-index
+## About the Name Suggestion Index
 
-The goal of **name-suggestion-index** is to maintain a [canonical](https://en.wikipedia.org/wiki/Canonicalization)
+The goal of **name-suggestion-index** (NSI) is to maintain a [canonical](https://en.wikipedia.org/wiki/Canonicalization)
 list of common map features to promote consistent spelling and tagging in [OpenStreetMap](https://www.openstreetmap.org).
 
 By _canonical_ we mean that this index contains the _most correct tags_ for each kind of feature.
-Each item in the index is also linked to a [Wikidata](https://www.wikidata.org/) QID identifier.
+Each item in the index is also linked to a [[Wikidata QID identifier|Glossary#wikidata-id]] when one exists. Items with a Wikidata QID identifier are then presented in OpenStreetMap editors like iD as tag presets or suggested tag changes.
 
 Why this is useful:
 - This helps people contribute to OpenStreetMap because they can pick common features from a list
