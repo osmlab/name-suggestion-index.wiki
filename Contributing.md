@@ -30,7 +30,7 @@ Many more details about the project layout and how entries are structured in eac
 
 ## Common ways to help
 * [[Add missing brands, flags, operators, or transit networks|Adding Wikidata Tags#adding-missing-entities]]
-* [Add missing `*:wikidata` tags to existing items](../Adding-Wikidata-Tags)
+* [[Add missing "*:wikidata" tags to existing items|Adding Wikidata Tags]]
 * [[Add or improve Wikidata pages for items in the NSI in compliance with Wikidata policies|Editing Wikidata]]
 
 ## Other ways to contribute
@@ -63,5 +63,5 @@ To remove generic names from the index:
 
 1. Delete the item's entry from the appropriate [[category file|Category Files]], in this case `data/brands/shop/department_store.json`
 2. Add the name to the file's [[exclude list in the category properties|Category Property Reference#exclude]]. If it is a purely generic name like the example above, it should be added to the "generic" array. If it is an actual but otherwise nondescript name, it should be added to the "named" array.
-3. If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can run the [[build script|Info for Maintainers#building-the-index]] before submitting a pull request to check if the generic name was successfully added to the exclude list. If the edit was properly performed, the name will not be put back into the category file (e.g., `data/brands/shop/department_store.json`) post-build. This step is recommended but optional, so don't worry if you don't have a local copy of the project.
+3. If you have a [[local copy of the project|Info for Maintainers]] for development, you can run the [[build script|Info for Maintainers#building-the-index]] before submitting a pull request to check if the generic name was successfully added to the exclude list. If the edit was properly performed, the name will not be put back into the category file (e.g., `data/brands/shop/department_store.json`) post-build. This step is recommended but optional, so don't worry if you don't have a local copy of the project.
 4. Once everything looks OK, submit a pull request with your changes.
