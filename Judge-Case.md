@@ -8,13 +8,14 @@ The following is a list of some classic cases to help contributors and new maint
 
 # Notability
 
-At least 30 locations globally are recommended before including an entity in NSI. This threshold may be lower in some situations such as in a OSM data shortage region, where at least 10 elements (currently or will have in the future) may be the recommended threshold.
+At least 30 locations (brands/operators) or instances (flags/transit networks) globally are recommended before including an entity in NSI. This threshold may be lower in some situations such as in a OSM data shortage region, where at least 10 elements (currently or will have in the future) is the recommended threshold.
 
+In any case, entities must have a page on [[Wikidata|Glossary#wikidata]] to be fully integrated into the NSI, and to show up in editors that use NSI as a reference for tag presets (e.g., OSM's iD editor). As a result, new entity suggestions that do not include a [[Wikidata tag|Adding Wikidata Tags]] (`*:wikidata`) will probably not be accepted.
 
 The [[nsi_collector project|Info for Maintainers#collecting-names-from-the-osm-planet]] has a threshold of 50 entries in `planet.osm` (global presence in OSM data) to include a name in its data. See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39) (how this data is used is unclear, it seems to have been an early method to populate NSI as it seems to not be updated regularly any more).
 
 
-See also discussion in [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
+See also discussions in [#9002](https://github.com/osmlab/name-suggestion-index/discussions/9002) and [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
 
 ---
 
@@ -82,6 +83,6 @@ Like `outdoor_seating` or `smoking`? See comments to [#7269](https://github.com/
 
 Currently, the decision of which language to use for an entry is mostly based on https://wiki.openstreetmap.org/wiki/Multilingual_names. This is not a hard and fast rule, though, and it may vary from case to case.
 
-## Should I use local branch's or global brand wikidata entry if both exists？
+## Should I use the Wikidata entry of a local branch of a brand or the global brand if both exist？
 
-Local branch is OK if it has more correct data associated. See [PR #7812 for addition of local McDonalds wikidata](https://github.com/osmlab/name-suggestion-index/pull/7812).
+The local branch's Wikidata entry is OK if it has more correct data associated. See [PR #7812 for addition of local McDonald's Wikidata](https://github.com/osmlab/name-suggestion-index/pull/7812).
