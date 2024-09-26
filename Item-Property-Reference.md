@@ -95,7 +95,7 @@ In `brands/shop/department_store.json`:
 </table>
 </sub>
 
-Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. [Running `npm run build`](../Info-for-Maintainers#building-the-index) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
+Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. [[Running the build script|Info for Maintainers#building-the-index]] (`npm run build`) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
 
 The identifiers are stable unless the name, key, value, or locationSet change.
 
