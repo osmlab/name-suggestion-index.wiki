@@ -30,7 +30,7 @@ Many more details about the project layout and how entries are structured in eac
 
 ## Common ways to help
 * [[Add missing brands, flags, operators, or transit networks|Adding Wikidata Tags#adding-missing-entities]]
-* [[Add missing "*:wikidata" tags to existing items|Adding Wikidata Tags]]
+* [Add missing `*:wikidata` tags to existing items](Adding-Wikidata-Tags)
 * [[Add or improve Wikidata pages for items in the NSI in compliance with Wikidata policies|Editing Wikidata]]
 
 ## Other ways to contribute
