@@ -1,4 +1,4 @@
-The NSI project has a collection of `.geojson` features corresponding to the internal or administrative borders of several countries for use with the [["locationSet" property|Item Property Reference#locationset]]. These features represent a country's subdivisions, which can be referred to as either "states", "provinces", "regions", "counties", "districts", etc. The features use the local area's [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) naming conventions for their file names and `id` values.
+The NSI project has a collection of `.geojson` features corresponding to the internal or administrative borders of several countries for use with the [`locationSet` property](Item-Property-Reference#locationset). These features represent a country's subdivisions, which can be referred to as either "states", "provinces", "regions", "counties", "districts", etc. The features use the local area's [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) naming conventions for their file names and `id` values.
 
 
 ## List of available ISO 3166-2 compatible features
