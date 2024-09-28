@@ -115,6 +115,45 @@ Make sure each entry has a distinct `locationSet` _and_ different values for `di
   },
 ```
 
+## Adding new categories
+_Copied from [#6053](https://github.com/osmlab/name-suggestion-index/issues/6053#issuecomment-1011178256); credit to [@bhousel](https://github.com/bhousel)_
+
+### "Top Level" tags
+NSI can support any category that is defined by a "_top level_" tag. What does this mean?
+
+There is a concept in OSM of "top level" / "defining" / "physical" tags which is not well documented, but basically - it's any tag pair that can stand alone by itself and define what a thing _is_.
+
+For example `amenity=post_office` is a "top level" tag. `surface=dirt` is not, it's just an "attribute" tag that must go alongside something else. Another example: you cannot just draw a rectangle and tag it with the "attribute" tag `sport=soccer` - you also need to add the "physical" tag `leisure=pitch`.
+
+The list of "top level" tags we support is pretty much anything under the id-tagging-schema presets folder:
+https://github.com/openstreetmap/id-tagging-schema/tree/main/data/presets
+
+### Adding a category to NSI
+For guidance, we can look at the OSM documentation for the category we want to add. As an example, we'll use `advertising`:
+https://wiki.openstreetmap.org/wiki/Key:advertising
+
+Next, we look in the id-tagging-schema project to see if it has an entry:
+https://github.com/openstreetmap/id-tagging-schema/tree/main/data/presets/advertising
+
+Since `advertising` is there, it looks OK for use as a "top level" tag, like `advertising=billboard` or `advertising=column`.
+
+We can make files in the NSI for these as categories, like:
+* `data/operators/advertising/billboard.json`
+* `data/operators/advertising/column.json`
+* etc.
+
+And our [[build script|Glossary#build-script]] will generate presets that will work in RapiD, JOSM, etc.
+
+### Collecting common "names"
+NSI can try to fill the files up these files with common operators collected from the OSM planet, unless the category has the [`skipCollection: true`](Category-Property-Reference#skipCollection) property set.
+
+The scripts that do this "name" collection are kind of hacky, and live here:
+https://github.com/ideditor/nsi-collector
+
+The NSI Collector project may not yet be collecting any items tagged with the desired key; in this case, no common items will get automatically added to category files under that key, such as `advertising/billboard.json`.
+But if we did want to start collecting items (such as operators tagged on advertising stuff), we could add the desired key (like `'advertising'`) to this line:
+https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L30
+
 ## Further reading
 * For detailed information about the category properties, see [[Category Property Reference]].
 * For detailed information about the item properties, see [[Item Property Reference]].
