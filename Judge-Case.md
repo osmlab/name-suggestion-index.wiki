@@ -19,6 +19,12 @@ See also discussions in [#9002](https://github.com/osmlab/name-suggestion-index/
 
 ---
 
+# Common situations and scenarios
+
+Many common issues were compiled into a list at [#2099](https://github.com/osmlab/name-suggestion-index/issues/2099).
+
+---
+
 # Determining keys and values
 
 ## Should an entry be under `brands` or `operators`?
