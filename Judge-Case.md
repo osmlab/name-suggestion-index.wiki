@@ -69,3 +69,8 @@ Currently, the decision of which language to use for an entry is mostly based on
 ## Should I use the Wikidata entry of a local branch of a brand or the global brand if both exist？
 
 The local branch's Wikidata entry is OK if it has more correct data associated. See [PR #7812 for addition of local McDonald's Wikidata](https://github.com/osmlab/name-suggestion-index/pull/7812).
+
+## Itemized `locationSets` vs. specifying a "global" presence
+This is up to the discretion of contributors and maintainers and should be evaluated on a per-item basis. As a general rule of thumb, if a `locationSet` for an entity can be narrowed to a few areas, this should be done to avoid potential overlapping with other entities that have the same name. Otherwise, if the name of the entity is unique enough, there is no harm in using the UN M49 code for "global" (`001`) as the `locationSet` if the alternative would be specifying a laundry list of various countries from around the world. From a technical standpoint, there is no difference in end-user performance when comparing a custom `locationSet` to using "`001`".
+
+See discussion at [#7101](https://github.com/osmlab/name-suggestion-index/issues/7101).
