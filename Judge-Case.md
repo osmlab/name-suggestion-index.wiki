@@ -47,7 +47,7 @@ Only those values that represent the restaurant or clothing store's defining spe
 | --- | --- | --- |
 | `vegetarian` and `vegan` | case-by-case basis | [#4855](https://github.com/osmlab/name-suggestion-index/pull/4855) (a long discussion about those two tags); [#5727](https://github.com/osmlab/name-suggestion-index/pull/5727) (rejected case); [#5801](https://github.com/osmlab/name-suggestion-index/pull/5801) (merged case) |
 | contact tags like `website` or `phone` | no | [[Item Property Reference#tags]]
-| `wikipedia` | no | [#6481](https://github.com/osmlab/name-suggestion-index/issues/6481); [commit e3d25ab](https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd) |
+| `wikipedia` / `*:wikipedia` | no | [#6481](https://github.com/osmlab/name-suggestion-index/issues/6481); [commit e3d25ab](https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd) |
 | `payment` | yes, within reason | Entries must "stick to a minimalistic set of tags" when using `payment` - see [#6703](https://github.com/osmlab/name-suggestion-index/pull/6703). Also, there are some situations which don't need payment: [#4696](https://github.com/osmlab/name-suggestion-index/issues/4696), [#4105](https://github.com/osmlab/name-suggestion-index/issues/4105), [#4976](https://github.com/osmlab/name-suggestion-index/issues/4976), [#6701](https://github.com/osmlab/name-suggestion-index/issues/6701) |
 | amenity related tags such as `WLAN`/`wheelchair` | TBD | _(discussion examples needed)_ |
 | tags that require an on ground survey, such as `outdoor_seating` or `smoking` | case-by-case basis | [#7269](https://github.com/osmlab/name-suggestion-index/issues/7269#issuecomment-1298408128) |
