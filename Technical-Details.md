@@ -34,3 +34,8 @@ _Additional details: [#4765](https://github.com/osmlab/name-suggestion-index/iss
 Presets/tag suggestions for entries in the NSI are only available in downstream projects (e.g., OpenStreetMap's iD editor) if the entry has a [[Wikidata tag|Adding Wikidata Tags]] (`*:wikidata`). Entries without Wikidata tags will still be available for viewing on [NSI.guide](https://nsi.guide/), but they are not exported in releases.
 
 _Additional details: [#9002](https://github.com/osmlab/name-suggestion-index/discussions/9002)_
+
+## Syncing tags for a specific operator across multiple category files
+There is currently no method for automatically syncing the tags for an operator across two or more category files. The operator has to be manually added to all relevant category files, and it is then the responsibility of individual contributors and maintainers to manually sync tags for an operator whenever they are changed in one file.
+
+_Additional details: [#6143](https://github.com/osmlab/name-suggestion-index/issues/6143)_
