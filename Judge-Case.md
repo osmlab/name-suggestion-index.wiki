@@ -19,62 +19,39 @@ See also discussions in [#9002](https://github.com/osmlab/name-suggestion-index/
 
 ---
 
-# Specific Key & Value
+# Determining keys and values
 
-## Brand or Operator?
+## Should an entry be under `brands` or `operators`?
+See discussions at [#5625](https://github.com/osmlab/name-suggestion-index/issues/5625#issuecomment-958218478) and [#5924](https://github.com/osmlab/name-suggestion-index/pull/5924#issuecomment-999635804).
 
-* https://github.com/osmlab/name-suggestion-index/issues/5625#issuecomment-958218478
-* https://github.com/osmlab/name-suggestion-index/pull/5924#issuecomment-999635804
+## Is an amenity a `restaurant` or `cafe`?
 
-## Restaurant or Cafe?
+_(discussion examples needed)_
 
-Waiting......
-
-## Is an amenity a restaurant or fast_food?
+## Is an amenity a `restaurant` or `fast_food`?
 
 * amenity=restaurant for a place where a host seats you and a waiter takes your order (aka "table service")
 * amenity=fast_food for a place where you order food from a counter (includes ["fast casual"](https://en.wikipedia.org/wiki/Fast_casual_restaurant) style)
 
-See [comment to #4987](https://github.com/osmlab/name-suggestion-index/pull/4987#issuecomment-803636623) and OSM wiki for [sustenance amenities](https://wiki.openstreetmap.org/wiki/Key:amenity#Sustenance), [restaurant amenities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Drestaurant) & [fast_food amenities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfast_food). 
+See [comment to #4987](https://github.com/osmlab/name-suggestion-index/pull/4987#issuecomment-803636623) and OSM wiki for [sustenance amenities](https://wiki.openstreetmap.org/wiki/Key:amenity#Sustenance), [restaurant amenities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Drestaurant) and [fast_food amenities](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dfast_food).
 
-## Attitude about adding `vegetarian` and `vegan` key:
-
-* https://github.com/osmlab/name-suggestion-index/pull/4855 (A long time discuss about those 2 tag)
-* Rejected case: https://github.com/osmlab/name-suggestion-index/pull/5727
-* Merged case: https://github.com/osmlab/name-suggestion-index/pull/5801
-
-## Can we add `website` or `phone`?
-
-No. See [[Item Property Reference|Item Property Reference#tags]] for detailed information.
-
-## Can we add `wikipedia`?
-
-> [!warning]
-> **April 2022 Update**
-> 
-> The use of `*:wikipedia` tag has been discontinued ([issue #6481](https://github.com/osmlab/name-suggestion-index/issues/6481))
-
-No. See <https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd> for more information.
-
-## Can we add `payment`?
-
-Yes, but entries must "stick to a minimalistic set of tags".
-
-See [#6703](https://github.com/osmlab/name-suggestion-index/pull/6703)
-
-Also there are some situations which don't need payment: [#4696](https://github.com/osmlab/name-suggestion-index/issues/4696) [#4105](https://github.com/osmlab/name-suggestion-index/issues/4105) [#4976](https://github.com/osmlab/name-suggestion-index/issues/4976) [#6701](https://github.com/osmlab/name-suggestion-index/issues/6701)
-
-## How many `cuisine`/`clothes` should I add?
+## How many `cuisine`/`clothes` values should I add?
 
 Only those values that represent the restaurant or clothing store's defining specialty or theme. You don't need to copy the menu or wardrobe list; after all, NSI isn't a food delivery or fashion website.
 
-## What about amenity related tag such as `WLAN`/`wheelchair`?
+---
 
-I don't know
+# Adding specific keys
 
-## What about tags that require an on ground survey?
-
-Like `outdoor_seating` or `smoking`? See comments to [#7269](https://github.com/osmlab/name-suggestion-index/issues/7269#issuecomment-1298408128).
+| `key` | Allowed? | Reference/links to further information |
+| --- | --- | --- |
+| `vegetarian` and `vegan` | case-by-case basis | [#4855](https://github.com/osmlab/name-suggestion-index/pull/4855) (a long discussion about those two tags); [#5727](https://github.com/osmlab/name-suggestion-index/pull/5727) (rejected case); [#5801](https://github.com/osmlab/name-suggestion-index/pull/5801) (merged case) |
+| contact tags like `website` or `phone` | no | [[Item Property Reference#tags]]
+| `wikipedia` | no | [#6481](https://github.com/osmlab/name-suggestion-index/issues/6481); [commit e3d25ab](https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd) |
+| `payment` | yes, within reason | Entries must "stick to a minimalistic set of tags" when using `payment` - see [#6703](https://github.com/osmlab/name-suggestion-index/pull/6703). Also, there are some situations which don't need payment: [#4696](https://github.com/osmlab/name-suggestion-index/issues/4696), [#4105](https://github.com/osmlab/name-suggestion-index/issues/4105), [#4976](https://github.com/osmlab/name-suggestion-index/issues/4976), [#6701](https://github.com/osmlab/name-suggestion-index/issues/6701) |
+| amenity related tags such as `WLAN`/`wheelchair` | TBD | _(discussion examples needed)_ |
+| tags that require an on ground survey, such as `outdoor_seating` or `smoking` | case-by-case basis | [#7269](https://github.com/osmlab/name-suggestion-index/issues/7269#issuecomment-1298408128) |
+| `old_name` | generally no | [#9738](https://github.com/osmlab/name-suggestion-index/pull/9738) (discussion that led to an accepted case); [#9939](https://github.com/osmlab/name-suggestion-index/pull/9939) (discussion that led to `matchNames` being used instead) |
 
 ---
 
