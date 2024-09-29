@@ -15,7 +15,7 @@ In any case, entities must have a page on [[Wikidata|Glossary#wikidata]] to be f
 The [[nsi_collector project|Info for Maintainers#collecting-names-from-the-osm-planet]] has a threshold of 50 entries in `planet.osm` (global presence in OSM data) to include a name in its data. See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39) (how this data is used is unclear, it seems to have been an early method to populate NSI as it seems to not be updated regularly any more).
 
 
-See also discussions in [#9002](https://github.com/osmlab/name-suggestion-index/discussions/9002) and [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
+See also discussions in [#8399](https://github.com/osmlab/name-suggestion-index/discussions/8399), [#9002](https://github.com/osmlab/name-suggestion-index/discussions/9002) and [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
 
 ---
 
