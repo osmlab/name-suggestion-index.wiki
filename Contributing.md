@@ -37,6 +37,8 @@ Many more details about the project layout and how entries are structured in eac
 ### Editing existing entries
 If there is an issue with an existing entry, or if something is missing from an existing entry, you are encouraged to submit an issue or pull request to bring attention to the problem. Pull requests are the recommended method; they are generally processed much faster by project maintainers than issues. For assistance with editing existing entries, please see [[Item Property Reference]].
 
+Be sure to follow the [[guidelines|Technical-Details#nsi-and-the-nsi-collector-project]] regarding the NSI Collector project when renaming or merging existing entries.
+
 ### Generic name filtering
 Some of the common names in the index with few tags beyond their name might not actually be names of brands, flags, operators, or transit networks; instead, they might just be generic words or phrases. Project maintainers generally filter these generic names out as time goes on, but there may still be some stragglers present. New ones may also be added to the index after an [[import from the NSI Collector project|Info for Maintainers#collecting-names-from-the-osm-planet]]. These generic words or phrases should be removed from the index, so they are not suggested to mappers.
 
