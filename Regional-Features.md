@@ -2,7 +2,7 @@ The NSI project has a collection of `.geojson` features corresponding to the int
 
 
 ## List of available ISO 3166-2 compatible features
-Below is a simplified, non-exhaustive list of available [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) compatible features within the NSI, which all require the `.geojson` extension when referenced. The table also lists a couple of exceptions where the `.geojson` extension is not needed; these subdivisions are built-in to the [country-coder](https://github.com/ideditor/country-coder) project and thus can be referenced directly without the `.geojson` file extension. For a full list of available features, please [browse the NSI's features folder](https://github.com/osmlab/name-suggestion-index/tree/main/features).
+Below is a simplified, non-exhaustive list of available [ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) compatible features within the NSI, which all require the `.geojson` extension when referenced. The table also lists a couple of exceptions where the `.geojson` extension is not needed; these subdivisions are built-in to the [country-coder](https://github.com/rapideditor/country-coder) project and thus can be referenced directly without the `.geojson` file extension. For a full list of available features, please [browse the NSI's features folder](https://github.com/osmlab/name-suggestion-index/tree/main/features).
 
 |Location|Features|ISO Standard|Examples|Exceptions|
 |-|-|-|:---:|:---:|
@@ -39,7 +39,7 @@ Or exclude regions, such as everywhere in the [USA except for Florida & Georgia]
 }
 ```
 
-As previously mentioned, the subdivisions built-in to the [country-coder](https://github.com/ideditor/country-coder) project can be referenced directly without the `.geojson` file extension:
+As previously mentioned, the subdivisions built-in to the [country-coder](https://github.com/rapideditor/country-coder) project can be referenced directly without the `.geojson` file extension:
 
 ```js
 "locationSet": {"include": ["us-ak"]}
