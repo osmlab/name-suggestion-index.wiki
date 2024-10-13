@@ -19,6 +19,11 @@ labels for features in different parts of the world.
 from our talk at State of the Map US 2019 to learn more about this project!<br></br>
 > <br></br>
 
+Please note that these amenities are outside the scope of the NSI:
+* Religious organizations and denominations ([#5232](https://github.com/osmlab/name-suggestion-index/issues/5232), [#5960](https://github.com/osmlab/name-suggestion-index/pull/5960), [#6874](https://github.com/osmlab/name-suggestion-index/issues/6874))
+* Most colleges/universities ([#4779](https://github.com/osmlab/name-suggestion-index/issues/4779), [#9181](https://github.com/osmlab/name-suggestion-index/issues/9181), [#9917](https://github.com/osmlab/name-suggestion-index/issues/9917))
+
+Requests to add entities in these categories to the index will not be accepted.
 
 &nbsp;
 
@@ -42,7 +47,7 @@ The `amenity=fast_food` tag identifies it as a fast food restaurant.
 
 ## Browse the index
 
-You can browse the name-suggestion-index and check Wikidata links for accuracy at <https://nsi.guide>.
+You can browse the Name Suggestion Index and check Wikidata links for accuracy at <https://nsi.guide>.
 
 <img width="600px" alt="nsi.guide" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/nsi_guide.png"/>
 
