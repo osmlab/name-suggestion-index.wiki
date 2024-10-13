@@ -120,7 +120,7 @@ Each item requires a `locationSet` to define where the item is available.  You c
 
 The "locations" can be any of the following:
 
-- Strings recognized by the [country-coder library](https://github.com/ideditor/country-coder#readme).<br/>
+- Strings recognized by the [country-coder library](https://github.com/rapideditor/country-coder#readme).<br/>
   These include [ISO 3166-1 two- or three-letter country codes](https://en.wikipedia.org/wiki/ISO_3166-1), [UN M49 numeric codes](https://en.wikipedia.org/wiki/UN_M49), and supported Wikidata QIDs.<br/>
   _Examples: `"de"`, `"001"`, `"conus"`, `"gb-sct"`, `"Q620634"`_<br/>
   👉 A current list of supported codes can be found at <https://ideditor.codes><br/>
@@ -137,8 +137,8 @@ The "locations" can be any of the following:
 #### `locationSet` Tips:
 - The M49 code for the whole world is `"001"`
 - A current list of supported codes can be found at <https://ideditor.codes>
-- You can view examples and learn more about working with `locationSets` in the [@ideditor/location-conflation](https://github.com/ideditor/location-conflation/blob/main/README.md) project.
-- You can test locationSets on this interactive map:  https://location-conflation.com/
+- You can view examples and learn more about working with `locationSets` in the [@rapideditor/location-conflation](https://github.com/rapideditor/location-conflation/blob/main/README.md) project.
+- You can test locationSets on this interactive map: <https://location-conflation.com/>
 
 ---
 
