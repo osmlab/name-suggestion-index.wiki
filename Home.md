@@ -23,7 +23,7 @@ Please note that these amenities are outside the scope of the NSI:
 * Religious organizations and denominations ([#5232](https://github.com/osmlab/name-suggestion-index/issues/5232), [#5960](https://github.com/osmlab/name-suggestion-index/pull/5960), [#6874](https://github.com/osmlab/name-suggestion-index/issues/6874))
 * Most colleges/universities ([#4779](https://github.com/osmlab/name-suggestion-index/issues/4779), [#9181](https://github.com/osmlab/name-suggestion-index/issues/9181), [#9917](https://github.com/osmlab/name-suggestion-index/issues/9917))
 
-Requests to add entities in these categories to the index will not be accepted.
+Requests to add entities in these categories to the index are unlikely to be accepted.
 
 &nbsp;
 
