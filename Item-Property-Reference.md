@@ -152,9 +152,9 @@ The "locations" can be any of the following:
 
 Brands are often tagged inconsistently in OpenStreetMap.  For example, some mappers write "International House of Pancakes" and others write "IHOP".
 
-This project includes a "fuzzy" matcher that can match alternate names and tags to a single entry in the Name Suggestion Index.  The matcher keeps duplicate items out of the index and is used in the iD editor to help suggest tag improvements.
+This project includes a "fuzzy" matcher that can match alternate names and tags to a single entry in the Name Suggestion Index.  The matcher keeps duplicate items out of the index, and the names collected by the matcher are used in the iD editor to help suggest tag improvements.
 
-`matchNames` and `matchTags` properties can be used to list the less-preferred alternatives.
+`matchNames` and `matchTags` properties can be used to supply the matcher with a list of the less-preferred alternatives.
 
 ```js
 "properties": {
@@ -198,6 +198,8 @@ For example, you don't need add `matchTags: ["shop/doityourself"]` to every "sho
 _Tags in a match group will automatically match any other tags in the same match group._
 
 👉 Bonus: The build script (`npm run build`) will automatically remove any extra `matchNames` and `matchTags` that are unnecessary due to the above automatic features.
+
+_Note:_ the automatic behaviors described above apply only to the NSI category files, and not to products that use NSI data (such as OSM's iD editor). Releases of the NSI contain only a static list of names and tags for each entry, and any efforts to match this data to suggestions and presets are the responsibility of the downstream product. See [#10040](https://github.com/osmlab/name-suggestion-index/issues/10040) for details.
 
 ---
 
