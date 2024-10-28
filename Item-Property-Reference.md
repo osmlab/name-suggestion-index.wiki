@@ -52,9 +52,10 @@ The `displayName` can contain anything, but it should be a short text appropriat
 
 The `displayName` should be written in the local language of the item, and the `displayName` value must be unique within a category file.
 
-By convention, if you need to disambiguate between multiple brands with the same name, we add text in parenthesis. (See [[Identical names, different entities|Category Files#identical-names-different-entities]] for additional information.) Here there are 2 items named "Target", but they have been assigned different display names to tell them apart.
+#### Disambiguating between entries
+By convention, if you need to disambiguate between multiple brands, operators, or transit networks with the same name, we add text in parenthesis. Values used for disambiguation should be concise, but also distinct enough so that everyone can tell the entities apart. For a general overview of how the [[build script|Glossary#build-script]] handles similarly-named entries, see [[Category Files|Category Files#identical-names-different-entities]].
 
-In `brands/shop/department_store.json`:
+As an example, here is a snippet from `brands/shop/department_store.json` with two items named "Target". Each entry has been assigned a different display name to tell them apart.
 
 ```js
 "items": [
@@ -83,6 +84,14 @@ In `brands/shop/department_store.json`:
   },
   …
 ```
+
+Disambiguation in the NSI for entries with identical names has generally followed the following guidelines:
+* Entries for completely different entities (brands, operators, etc.) are each given a disambiguator, such as in the Target example above.
+* Entries pertaining to local branches or subsidiaries of a larger entity are given disambiguators while the entry for the larger entity is not typically given a disambiguator.
+  * Example: in `brands/amenity/fast_food.json`, an entry for McDonald's locations in France has a `displayName` of "McDonald's (France)" while the global entry for McDonald's has a `displayName` of just "McDonald's".
+  * One exception to this practice is when a local branch or subsidiary shares an operating area with its parent. For example, in `brands/amenity/bank.json`, State Bank of India and State Bank of India (California) both operate in California, United States. In order to clearly distinguish the entries for end users in California, the global State Bank of India entry is given a `displayName` of "State Bank of India (Global)".
+
+Disambiguation values are usually geographic in nature, such as the administrative area (e.g., country) in which the entry operates or the name of the city or area in which the entry is based.
 
 ---
 
