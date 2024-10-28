@@ -88,13 +88,19 @@ For example, this is how McDonald's should be mapped in Japan:
 
 Sometimes multiple brands, operators, or transit networks in the same category file use the same name - but this is okay!
 
-Make sure each entry has a distinct `locationSet` _and_ different values for `displayName`, typically via parenthetical disambiguation. The [[build script|Info for Maintainers#building-the-index]] will generate unique identifiers for each entry based on both properties. Values used for disambiguation should be concise, but also distinct enough so that everyone can tell the entities apart.
+Make sure each entry has a distinct `locationSet` _and_ different values for `displayName`, typically via parenthetical disambiguation. The [[build script|Glossary#build-script]] will generate unique identifiers for each entry based on the `locationSet` and the `brand`/`operator`/`network` value. Values used for disambiguation should be concise, but also distinct enough so that everyone can tell the entities apart. For example:
 
 ```js
+  …
   {
     "displayName": "Price Chopper (Kansas City)",
-    "id": "pricechopper-9554e9",
-    "locationSet": { "include": ["price_chopper_ks_mo.geojson"] },
+    "id": "pricechopper-8741a7",
+    "locationSet": {
+      "include": [
+        "us-ks.geojson",
+        "us-mo.geojson"
+      ]
+    },
     "tags": {
       "brand": "Price Chopper",
       "brand:wikidata": "Q7242572",
@@ -103,9 +109,18 @@ Make sure each entry has a distinct `locationSet` _and_ different values for `di
     }
   },
   {
-    "displayName": "Price Chopper (New York)",
-    "id": "pricechopper-f86a3e",
-    "locationSet": { "include": ["price_chopper_ny.geojson"] },
+    "displayName": "Price Chopper (New England)",
+    "id": "pricechopper-7d1b36",
+    "locationSet": {
+      "include": [
+        "us-ct.geojson",
+        "us-ma.geojson",
+        "us-nh.geojson",
+        "us-ny.geojson",
+        "us-pa.geojson",
+        "us-vt.geojson"
+      ]
+    },
     "tags": {
       "brand": "Price Chopper",
       "brand:wikidata": "Q7242574",
@@ -113,7 +128,10 @@ Make sure each entry has a distinct `locationSet` _and_ different values for `di
       "shop": "supermarket"
     }
   },
+  …
 ```
+
+See [[Item Property Reference|Item Property Reference#displayname]] for additional guidance.
 
 ## Adding new categories
 _Copied from [#6053](https://github.com/osmlab/name-suggestion-index/issues/6053#issuecomment-1011178256); credit to [@bhousel](https://github.com/bhousel)_
