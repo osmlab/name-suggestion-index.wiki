@@ -11,6 +11,7 @@ Contributing to the index
 
 ## Advanced Topics
 - [Feature Files (geofences)](Feature-Files)
+  - [[Creating/Editing Guide|Creating and Editing Feature Files]]
   - [Regional Features](Regional-Features)
 - [Using Overpass Turbo](Using-Overpass-Turbo)
 - [Config Files](Config-Files)
