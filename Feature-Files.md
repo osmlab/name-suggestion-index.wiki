@@ -41,6 +41,6 @@ Feature files look like this:
 - You can draw and edit GeoJSON polygons with [geojson.io](http://geojson.io) - (Editing MultiPolygons does not work in drawing mode, but you can edit the code directly).
 - You can get the geometry of a given OSM relation with [polygons.openstreetmap.fr](https://polygons.openstreetmap.fr/)
 - You can simplify GeoJSON files with [mapshaper.org](https://mapshaper.org/)
-- [[A step-by-step tutorial on how to edit GeoJSON files using QGIS|Regional-Features#how-to-update-stateregion-geojsons]]
+- [[A step-by-step tutorial on how to create and edit GeoJSON files using QGIS|Creating and Editing Feature Files]]
 - [More than you ever wanted to know about GeoJSON](https://macwright.org/2015/03/23/geojson-second-bite.html)
 
