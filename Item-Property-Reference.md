@@ -106,7 +106,7 @@ Disambiguation values are usually geographic in nature, such as the administrati
 
 Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. [[Running the build script|Info for Maintainers#building-the-index]] (`npm run build`) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
 
-The identifiers are stable unless the name, key, value, or locationSet change.
+The identifiers are stable unless the `displayName`, key, value, or `locationSet` is modified.
 
 ---
 
