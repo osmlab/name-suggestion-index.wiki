@@ -104,9 +104,14 @@ Disambiguation values are usually geographic in nature, such as the administrati
 </table>
 </sub>
 
-Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. [[Running the build script|Info for Maintainers#building-the-index]] (`npm run build`) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
+Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. Running the [[build script|Glossary#build-script]] (`npm run build`) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
 
-The identifiers are stable unless the `displayName`, key, value, or `locationSet` is modified.
+The identifiers are generated based on these values:
+* The name specified in the tag most applicable to the entry's parent tree (`brand` for brands, `operator` for operators, `flag:name` for flags, and `network` for transit operators). If this value is in a language other than English, the build script will attempt to find an English value for the identifier. This process begins by searching for a companion `*:en` tag (e.g., `brand:en`); if the entry does not have this tag, the script continues by looking for English values in a handful of other tags before defaulting to a six-character hash based on the original, non-English name value.
+* The `key` and `value` pairing associated with the entry's parent category file (e.g., `shop=supermarket` for `brands/shop/supermarket.json`).
+* The contents of the entry's `locationSet` Array.
+
+The `id` value is stable unless any of the above values are modified.
 
 ---
 
@@ -275,9 +280,11 @@ See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/49
 
 Each item requires a `tags` value.  This is just an Object containing all the OpenStreetMap tags that should be set on the feature in OSM.
 
-Please note that common tags with additional details such as _`website`_, _`contact:facebook`_, _`payment:*=*`_, _`operator:*=*`_, or _`ref:*:*=*`_ are not accepted by NSI and will be removed from the data by `npm run build` if submitted. Instead, add a tag referencing the [[Wikidata entry|Editing Wikidata]] for the item: "[`brand:wikidata`](https://wiki.openstreetmap.org/wiki/Key:brand:wikidata)" for brands; "[`flag:wikidata`](https://wiki.openstreetmap.org/wiki/Key:flag:wikidata)" for flags; "[`operator:wikidata`](https://wiki.openstreetmap.org/wiki/Key:operator:wikidata)" for operators; and "[`network:wikidata`](https://wiki.openstreetmap.org/wiki/Key:network:wikidata)" for transit networks. The additional details not accepted by NSI (like links to the official websites or Facebook pages of entities) can then be included on the Wikidata entry. If Wikidata does not have an entry for the item, consider [[adding an entry|Editing Wikidata#creating-wikidata-pages]].
+Please note that a handful of common tags are not accepted by NSI and will be removed from the data by the [[build script|Glossary#build-script]] if submitted. These are generally deprecated tags (such as `wikipedia`/`wikipedia:*`) or tags relating to contact details (such as `website`/`website:*` or `contact:*`). Consider adding the additional details that would go into these tags (like links to the official websites or Facebook pages of entities) to the entry's [[Wikidata item|Editing Wikidata]] instead. (See [[Editing Wikidata|Editing Wikidata#adding-properties]] for a list of often-related Wikidata properties.) If Wikidata does not have an item for the entry, in most cases an item will have to [[be created|Editing Wikidata#creating-wikidata-pages]] in order for an entry to be considered for inclusion in the NSI.
 
-See [[Editing Wikidata|Editing Wikidata#adding-properties]] for a list of often-related Wikidata properties.
+The Wikidata item is then referenced by the entry via the appropriate `*:wikidata` tag: [`brand:wikidata`](https://wiki.openstreetmap.org/wiki/Key:brand:wikidata) for brands; [`flag:wikidata`](https://wiki.openstreetmap.org/wiki/Key:flag:wikidata) for flags; [`operator:wikidata`](https://wiki.openstreetmap.org/wiki/Key:operator:wikidata) for operators; and [`network:wikidata`](https://wiki.openstreetmap.org/wiki/Key:network:wikidata) for transit networks.
+
+Some additional tags may not be automatically removed by the build script, but have nonetheless been determined to fall outside of the scope of the NSI. Other tags may be accepted only in a limited amount or on a case-by-case basis. Examples of these tags include `payment:*`, `operator:addr`, or `ref:*`. Please see [[Judge Case|Judge-Case#adding-specific-keys]] for additional guidance on this topic.
 
 ---
 
