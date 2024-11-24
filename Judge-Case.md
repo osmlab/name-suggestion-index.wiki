@@ -55,9 +55,10 @@ Only those values that represent the restaurant or clothing store's defining spe
 | contact tags like `website` or `phone` | no | [[Item Property Reference#tags]]
 | `wikipedia` / `*:wikipedia` | no | [#6481](https://github.com/osmlab/name-suggestion-index/issues/6481); [commit e3d25ab](https://github.com/osmlab/name-suggestion-index/commit/e3d25ab090e60f2a0eb4324230f79c2a30535bbd) |
 | `payment` | yes, within reason | Entries must "stick to a minimalistic set of tags" when using `payment` - see [#6703](https://github.com/osmlab/name-suggestion-index/pull/6703). Also, there are some situations which don't need payment: [#4696](https://github.com/osmlab/name-suggestion-index/issues/4696), [#4105](https://github.com/osmlab/name-suggestion-index/issues/4105), [#4976](https://github.com/osmlab/name-suggestion-index/issues/4976), [#6701](https://github.com/osmlab/name-suggestion-index/issues/6701) |
-| amenity related tags such as `WLAN`/`wheelchair` | TBD | _(discussion examples needed)_ |
+| amenity related tags such as `WLAN` / `wheelchair` | TBD | _(discussion examples needed)_ |
 | tags that require an on ground survey, such as `outdoor_seating` or `smoking` | case-by-case basis | [#7269](https://github.com/osmlab/name-suggestion-index/issues/7269#issuecomment-1298408128) |
 | `old_name` | generally no | [#9738](https://github.com/osmlab/name-suggestion-index/pull/9738) (discussion that led to an accepted case); [#9939](https://github.com/osmlab/name-suggestion-index/pull/9939) (discussion that led to `matchNames` being used instead) |
+| `operator` / `operator:*` for brands | generally no | [#9716](https://github.com/osmlab/name-suggestion-index/pull/9716), [#9989](https://github.com/osmlab/name-suggestion-index/pull/9989), [#10131](https://github.com/osmlab/name-suggestion-index/pull/10131) - use [Wikidata](https://github.com/osmlab/name-suggestion-index/wiki/Editing-Wikidata) to specify owners/operators of non-franchised brands (and to store information relating to said owners/operators), and edit OSM directly to specify owners/operators of individual locations of franchised brands |
 
 ---
 
