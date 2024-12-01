@@ -30,6 +30,7 @@ You can include both normal and template items in the same `items` Array.
 Normal item properties:
 - [displayName](#displayName)
 - [id](#id)
+- [issues](#issues)
 - [locationSet](#locationSet)
 - [matchNames](#matchNames-matchTags)
 - [matchTags](#matchNames-matchTags)
@@ -112,6 +113,41 @@ The identifiers are generated based on these values:
 * The contents of the entry's `locationSet` Array.
 
 The `id` value is stable unless any of the above values are modified.
+
+---
+
+### issues
+
+<sub>
+<table>
+<tr><td>Required</td><td>no</td></tr>
+<tr><td>Type    </td><td><code>Array[Integer]</code></td></tr>
+</table>
+</sub>
+
+Sometimes users will want to discuss certain entries within the NSI, and this can be done by posting an issue. A reference to each issue (or PR) can be included using the ```issues``` tag which will allow the issue to be displayed on https://nsi.guide, allowing others to view the issue.
+
+```js
+"issues": [5500],
+```
+
+![A screenshot of issues being displayed on the web site](https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/issues-screenshot.png)
+
+The ```issues``` tag is an integer based array, and can contain more than one issue.
+
+```js
+    {
+      "displayName": "Hageland",
+      "id": "hageland-664184",
+      "issues": [5500],
+      "locationSet": {"include": ["no"]},
+      "preserveTags": ["^name"],
+      "tags": {
+        "brand": "Hageland",
+        "shop": "garden_centre"
+      }
+    },
+```
 
 ---
 
