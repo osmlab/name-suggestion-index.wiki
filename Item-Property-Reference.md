@@ -133,7 +133,7 @@ Sometimes users will want to discuss certain entries within the NSI, and this ca
 
 ![A screenshot of issues being displayed on the web site](https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/issues-screenshot.png)
 
-The ```issues``` tag is an integer based array, and can contain more than one issue.
+The ```issues``` tag is an integer based array, and can contain more than one issue, PR or discussion.
 
 ```js
     {
