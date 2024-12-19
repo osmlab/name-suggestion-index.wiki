@@ -33,7 +33,7 @@ When adding an entry for a social media account, it might be worth checking if t
 
 ### Adding references
 
-Wikidata pages without a matching Wikipedia article should have some additional references by independent sources. For our purposes, the easiest one to add is usually something in form of "this shop brand had N shops on some specific date".
+Wikidata pages without a matching Wikipedia article should have some additional references by independent sources. For our purposes, the easiest one to add is usually something in form of "this shop brand had N shops on some specific date". (The example below uses [P2670 (has part(s) of the class)](https://www.wikidata.org/wiki/Property:P2670) to store this information; however, after this example was made, a new property - [P8368 (number of branches)](https://www.wikidata.org/wiki/Property:P8368) - was created for this specific purpose.)
 
 <img width="800px" alt="Adding references on Wikidata" src="https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/wikidata_references.gif"/>
 <!--See https://www.wikidata.org/w/index.php?title=Wikidata:Administrators%27_noticeboard&oldid=941582891#Entries_that_should_be_now_fixed for discussion on Wikidata-->
