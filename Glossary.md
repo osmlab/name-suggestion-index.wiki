@@ -1,4 +1,4 @@
-A glossary of common words and phrases used in this wiki and in issues, pull requests, and discussions relating to the Name Suggestion Index.
+A glossary of common words and phrases used in this wiki and in issues, pull requests, and discussions relating to the Name Suggestion Index (NSI).
 
 ## Terms for internal topics
 ### Build script
@@ -12,6 +12,13 @@ _Main wiki page:_ [[Info for Maintainers#building-the-index]]
 A [geofence](https://en.wikipedia.org/wiki/Geo-fence) outlining the area or areas in which an entity operates.
 
 _Main wiki page:_ [[Item Property Reference#locationset]]
+
+### Wikidata sync script
+_Also known as:_ `npm run wikidata`
+
+The script used to keep the NSI in sync with [[Wikidata|Glossary#wikidata]].
+
+_Main wiki page:_ [[Info for Maintainers#syncing-with-wikidata]]
 
 ## Terms for external topics
 ### Wikidata
