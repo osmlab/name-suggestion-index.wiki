@@ -1,11 +1,11 @@
 Some of the more obscure technical details of the Name Suggestion Index, all gathered in one place.
 
 ## Releases and updates
-New versions of the index are generally [[released|Info for Maintainers#releasing]] every one to three weeks. There is no set schedule, however.
+New versions of the index are generally [[released|Info for Maintainers#releasing]] weekly; however, there is no set schedule, and the time between releases can vary due to the real-life time constraints of project maintainers and publishers.
 
 Changes made to the index data will not go live elsewhere (e.g., [NSI.guide](https://nsi.guide/) or OpenStreetMap's iD editor) until the next release is published.
 
-_Additional details: [#6592](https://github.com/osmlab/name-suggestion-index/discussions/6592), [#9963](https://github.com/osmlab/name-suggestion-index/issues/9963)_
+_Additional details: [#6592](https://github.com/osmlab/name-suggestion-index/discussions/6592), [#9963](https://github.com/osmlab/name-suggestion-index/issues/9963), [#10205](https://github.com/osmlab/name-suggestion-index/discussions/10205)_
 
 ## Matching
 The NSI provides canonical presets for brands, operators, flags, and transit networks. However, it can only automatically provide one preset per OpenStreetMap object. For flags and transit networks, this is generally a non-issue, but there can be and are cases where an OSM object has both a `brand` value and an `operator` value that matches presets. In these cases, the brand preset takes priority, and (at least in iD) the potential operator preset is not offered.
