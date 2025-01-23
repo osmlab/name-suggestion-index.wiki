@@ -15,3 +15,7 @@ Here is the format of the secrets file:
 ```
 
 An OAuth 1.0a application is needed to obtain the required credentials `consumer-token`, `consumer-secret`, `access-token`, and `access-secret`. You can register for these credentials at https://meta.wikimedia.org/wiki/Special:OAuthConsumerRegistration/propose/oauth1a.
+
+> [!warning]
+> Make sure to select "Edit existing pages" and "Edit protected pages" under "Applicable grants" when registering; the default "Basic rights"
+> selection does not permit the editing actions coded into `npm run wikidata`.
