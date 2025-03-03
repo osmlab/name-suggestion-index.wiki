@@ -302,6 +302,9 @@ In some situations, we want to leave an existing OSM tag value alone.  `preserve
 - Amazon Locker ("Amazon Locker - Robot")
 - Apple Store ("Apple Bridgewater")
 
+> [!NOTE]  
+> If `preserveTags` is used as a [category property](https://github.com/osmlab/name-suggestion-index/wiki/Category-Property-Reference#preservetags) and as an item property for an item within that category, the value of the item's `preserveTags` Array will override the category-wide `preserveTags` value - the values of the two Arrays are not combined. Thus, if there are values in the category's `preserveTags` Array that should also be applied to the item, it is necessary to copy them to the item's `preserveTags` Array.
+
 See also [issue #4906](https://github.com/osmlab/name-suggestion-index/issues/4906#issuecomment-785135653)
 
 ---
