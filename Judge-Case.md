@@ -12,8 +12,7 @@ At least 30 locations (brands/operators) or instances (flags/transit networks) g
 
 In any case, entities must have a page on [[Wikidata|Glossary#wikidata]] to be fully integrated into the NSI, and to show up in editors that use NSI as a reference for tag presets (e.g., OSM's iD editor). As a result, new entity suggestions that do not include a [[Wikidata tag|Adding Wikidata Tags]] (`*:wikidata`) will probably not be accepted.
 
-The [[nsi_collector project|Info for Maintainers#collecting-names-from-the-osm-planet]] has a threshold of 50 entries in `planet.osm` (global presence in OSM data) to include a name in its data. See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39) (how this data is used is unclear, it seems to have been an early method to populate NSI as it seems to not be updated regularly any more).
-
+The [[nsi-collector project|Info for Maintainers#collecting-names-from-the-osm-planet]] uses `planet.osm` (a global summary of OSM data) to automatically add names/brands, operators, and transit networks to the NSI if they are not already present in the index and they meet specific usage thresholds in OSM. The inclusion threshold is set to 50 entries for names and brands, and to 10 entries for operators and transit networks. (See [collect_osm.js#L33-L39](https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L33-L39).)
 
 See also discussions in [#8399](https://github.com/osmlab/name-suggestion-index/discussions/8399), [#9002](https://github.com/osmlab/name-suggestion-index/discussions/9002) and [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
 
