@@ -172,6 +172,27 @@ The NSI Collector project may not yet be collecting any items tagged with the de
 But if we did want to start collecting items (such as operators tagged on advertising stuff), we could add the desired key (like `'advertising'`) to this line:
 https://github.com/ideditor/nsi-collector/blob/0594a6049c45e3bb91a96d6d29b443b164aff360/collect_osm.js#L30
 
+These keys have folders of category files in the NSI, but are intentionally omitted from the collection script:
+
+| Tree | Key | Explanation |
+| --- | --- | --- |
+| brands | `advertising` | `advertising=*` is collected under the `operators` tree |
+| brands | `emergency` | `emergency=*` is collected under the `operators` tree |
+| brands | `highway` | omitted since a collection would be a list of the most common highway names worldwide, and thus of no use to the NSI |
+| brands | `landuse` | omitted since a collection would be a list of the most common residential/commercial/etc. area names worldwide, and thus of little use to the NSI |
+| brands | `man_made` | `man_made=*` is collected under the `operators` tree |
+| brands | `waterway` | omitted since a collection would be a list of the most common waterway names worldwide, and thus of no use to the NSI |
+| operators | `barrier` | only `barrier=toll_booth` is of interest to the NSI; all other values for the key are of little use |
+| operators | `highway` | only a handful of `highway` values are of interest to the NSI when considering operators; all other values for the key are of little use |
+| operators | `internet_access` | only `internet_access=wlan` is of interest to the NSI; all other values for the key are of little use |
+| operators | `landuse` | most `landuse` operators operate a small number of areas, meaning a collection of `landuse` operators is unlikely to return operators of interest to the NSI |
+| operators | `natural` | only `natural=water` is of interest to the NSI; all other values for the key are of no use |
+| operators | `pipeline` | category files in this folder are propagated by templates |
+| operators | `shop` | `shop=*` is collected under the `brands` tree |
+| operators | `tourism` | `tourism=*` is collected under the `brands` tree |
+| transit | `highway` | category files in this folder are propagated by templates |
+| transit | `public_transport` | category files in this folder are propagated by templates |
+
 ## Further reading
 * For detailed information about the category properties, see [[Category Property Reference]].
 * For detailed information about the item properties, see [[Item Property Reference]].
