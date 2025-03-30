@@ -8,7 +8,7 @@ Changes made to the index data will not go live elsewhere (e.g., [NSI.guide](htt
 _Additional details: [#6592](https://github.com/osmlab/name-suggestion-index/discussions/6592), [#9963](https://github.com/osmlab/name-suggestion-index/issues/9963), [#10205](https://github.com/osmlab/name-suggestion-index/discussions/10205)_
 
 ## Matching
-The NSI provides canonical presets for brands, operators, flags, and transit networks. However, it can only automatically provide one preset per OpenStreetMap object. For flags and transit networks, this is generally a non-issue, but there can be and are cases where an OSM object has both a `brand` value and an `operator` value that matches presets. In these cases, the brand preset takes priority, and (at least in iD) the potential operator preset is not offered.
+The NSI provides canonical presets for brands, operators, flags, and transit networks. However, consumers of the NSI (e.g., OSM editors) generally can only automatically provide one preset per OpenStreetMap object. For flags and transit networks, this is generally a non-issue, but there can be and are cases where an OSM object has both a `brand` value and an `operator` value that matches presets. In these cases, the brand preset takes priority, and (at least in iD) the potential operator preset is not offered.
 
 _Additional details: [#9716](https://github.com/osmlab/name-suggestion-index/pull/9716), [#9785](https://github.com/osmlab/name-suggestion-index/issues/9785)_
 
