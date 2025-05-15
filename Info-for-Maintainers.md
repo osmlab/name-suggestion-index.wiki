@@ -16,7 +16,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) version 20 or newer (or LTS version 18.20)
+- [Node.js](https://nodejs.org/) version 20 or newer
 - [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
 
 ### Optional programs
@@ -45,7 +45,7 @@ You don't need to know all of this if you just want to contribute to the index!
 ## Building the index
 
 - `npm run build`
-  - Takes about 45 seconds and should be run whenever the `data/*` or `config/*` files change
+  - Takes about 60 seconds and should be run whenever the `data/*` or `config/*` files change
   - Processes custom locations under `features/**/*.geojson` into `dist/featureCollection.json`
   - Sorts `dist/collected/*` name lists into `dist/filtered/*` "keep" and "discard" name lists
   - Merges new items found in the "keep" lists into the `data/*` files
