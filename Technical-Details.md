@@ -3,7 +3,7 @@ Some of the more obscure technical details of the Name Suggestion Index, all gat
 ## Releases and updates
 New versions of the index are generally [[released|Info for Maintainers#releasing]] weekly; however, there is no set schedule, and the time between releases can vary due to the real-life time constraints of project maintainers and publishers.
 
-Changes made to the index data will not go live elsewhere (e.g., [NSI.guide](https://nsi.guide/) or OpenStreetMap's iD editor) until the next release is published.
+Changes made to the index data do not immediately go live elsewhere. Some data consumers (such as [NSI.guide](https://nsi.guide/)) receive the latest changes when the project's distributable files are rebuilt with `npm run dist`, while other consumers (such as OpenStreetMap's iD editor) do not receive the latest changes until the next release is published.
 
 _Additional details: [#6592](https://github.com/osmlab/name-suggestion-index/discussions/6592), [#9963](https://github.com/osmlab/name-suggestion-index/issues/9963), [#10205](https://github.com/osmlab/name-suggestion-index/discussions/10205)_
 
