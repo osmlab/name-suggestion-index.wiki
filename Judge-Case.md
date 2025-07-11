@@ -16,6 +16,8 @@ The [[nsi-collector project|Info for Maintainers#collecting-names-from-the-osm-p
 
 See also discussions in [#8399](https://github.com/osmlab/name-suggestion-index/discussions/8399), [#9002](https://github.com/osmlab/name-suggestion-index/discussions/9002) and [#9052](https://github.com/osmlab/name-suggestion-index/pull/9052).
 
+For batch new creation of administration flag, keep only first level administration region (such as state in America, prefecture in Japan, province in China), such as #11139
+
 ---
 
 # Common situations and scenarios
