@@ -43,17 +43,18 @@ If adding a general reference, you can use "described at URL" (P973) as a top-le
 
 ## Creating Wikidata pages
 
-For minor brands there may be no Wikipedia article and it may be [impossible](https://en.wikipedia.org/wiki/Wikipedia:Notability) to create one. In such cases one may still go to [Wikidata](https://www.wikidata.org) and select "[Create a new item](https://www.wikidata.org/wiki/Special:NewItem)" in the side menu. For such entries it is mandatory to add external identifiers and references in order to comply with Wikidata's notability policies (see section above with animation showing how it can be done).
+For minor brands, there may be no Wikipedia article, and it may be [impossible](https://en.wikipedia.org/wiki/Wikipedia:Notability) to create one. In such cases, one may still go to [Wikidata](https://www.wikidata.org) and select "[Create a new item](https://www.wikidata.org/wiki/Special:NewItem)" in the side menu. For such entries, it is mandatory to add external identifiers and references to comply with Wikidata's notability policies (see section above with animation showing how it can be done).
 
 
 ## Undeletion of Wikidata pages
 
-Occasionally Wikidata pages may be deleted for various reasons. You can request them to be [undeleted](https://www.wikidata.org/wiki/Wikidata:Guide_to_requests_for_undeletion). Do **_not_** create new Wikidata pages to replace deleted pages; these will be deleted on sight.
+Occasionally, Wikidata pages may be deleted for various reasons. You can request them to be [undeleted](https://www.wikidata.org/wiki/Wikidata:Guide_to_requests_for_undeletion). Do **_not_** create new Wikidata pages to replace deleted pages; these will be deleted on sight.
 
 Some possible reasons for deletion include:
 
-- Lack of detail. Apologise and be respectful when requesting undeletion, and add more details and reliable references to the Wikidata page once it has been restored.
+- Lack of detail: Apologise, and be respectful when requesting undeletion, and add more details and reliable references to the Wikidata page once it has been restored.
 - Unclear notability:
+  - Since the [OSM Name Suggestion Index ID](https://www.wikidata.org/wiki/Property:P8253) property is an instance of [Wikidata property for an identifier that suggests notability](https://www.wikidata.org/wiki/Q62589316), entries accepted by the Name Suggestion Index have enough notability in Wikidata. Usually, citing that the entry is listed in the Name Suggestion Index is enough in most undeletion requests.
   - If you know the number of POIs, say it. It's hard to argue that a chain with a bunch of physical locations isn't worth having data on.
-  - "structural need". This one is harder to argue; their definition of "structural need" is just for Wikimedia Foundation projects (e.g., the various language Wikipedias). NSI isn't one. But we are open data and share goals. NSI has a complete need for this entry to be restored, as without a Wikidata page a brand/flag/operator/transit network can't be fully integrated into NSI.
-- Age, this entry was probably brand new by you. It can't reasonably have had multiple editors yet. As with "lack of detail", kindly request for the page to be undeleted and add enough details and reliable references to the Wikidata page once it has been restored to prove that the item is notable enough for Wikidata.
+  - "structural need". This one is harder to argue; their definition of "structural need" is just for Wikimedia Foundation projects (e.g., the various language Wikipedias). NSI isn't one. But we are open data and share goals. NSI has a complete need for this entry to be restored, as without a Wikidata page, a brand/flag/operator/transit network can't be fully integrated into NSI.
+- Age: This entry was probably brand new to you. It can't reasonably have had multiple editors yet. As with "lack of detail", kindly request that the page be undeleted and add enough details and reliable references to the Wikidata page once it has been restored to prove that the item is notable enough for Wikidata.
