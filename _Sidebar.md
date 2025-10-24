@@ -29,6 +29,5 @@ Information for developers using the name-suggestion-index in another project.
 ## For Maintainers
 Information for maintainers, including how to clone and build the project.
 - [Info for Maintainers](Info-for-Maintainers)
-- [Release Checklist](Release-Checklist)
 
 &nbsp;
