@@ -16,8 +16,14 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Prerequisites
 
-- [Node.js](https://nodejs.org/) version 20 or newer
-- [`git`](https://www.atlassian.com/git/tutorials/install-git/) for your platform
+This project uses **GitHub** to track issues and manage our source code.
+- Check out the [Git Guides](https://github.com/git-guides) to learn more.
+
+This project uses **Bun** as our development environment.
+- Check out the [Bun Docs](https://bun.com/docs) to learn more.
+- (It's similar to other JavaScript tools like Node/Jest/Esbuild/Vite, so knowing any of those already will help you a lot).
+- Bun supports both JavaScript and TypeScript.
+
 
 ### Optional programs
 - [GitHub Desktop](https://www.desktop.github.com/): a visual interface that can be used instead of using git commands
@@ -27,25 +33,24 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Project Setup
 
-#### Installing
-
-- Clone this project, for example:
-  `git clone git@github.com:osmlab/name-suggestion-index.git`
-- `cd` into the project folder,
-- Run `npm install` to install libraries
+If you want to contribute to name-suggestion-index, you'll probably need to:
+- [Install Bun](https://bun.com/docs/installation)
+- `git clone` name-suggestion-index
+- `cd` into the project folder
+- `bun install` the dependencies
 
 #### Updates
 
 - `git pull origin --rebase` is a good way to keep your local copy of the code updated
-- rerun `npm install` whenever dependencies are updated in `package.json`
+- rerun `bun install` whenever dependencies are updated in `package.json`
 
 
 &nbsp;
 
 ## Building the index
 
-- `npm run build`
-  - Takes about 60 seconds and should be run whenever the `data/*` or `config/*` files change
+- `bun run build`
+  - Takes a few seconds and should be run whenever the `data/*` or `config/*` files change
   - Processes custom locations under `features/**/*.geojson` into `dist/featureCollection.json`
   - Sorts `dist/collected/*` name lists into `dist/filtered/*` "keep" and "discard" name lists
   - Merges new items found in the "keep" lists into the `data/*` files
@@ -58,7 +63,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Syncing with Wikidata
 
-- `npm run wikidata`
+- `bun run wikidata`
   - Requires a [secrets file](https://github.com/osmlab/name-suggestion-index/wiki/Secrets-File)
   - Takes about 20 minutes and should be run occasionally to keep NSI in sync with Wikidata
   - Fetches related Wikidata names, descriptions, logos, then updates `dist/wikidata.json`
@@ -72,7 +77,7 @@ You don't need to know all of this if you just want to contribute to the index!
 
 ## Releasing
 
-- `npm run dist`
+- `bun run dist`
   - Takes about one minute and generates all the files in `dist/*`
   - The semantic version number of the project is updated automatically:
   `major.minor.patch` where patch is the date in `yyyymmdd` format
@@ -85,7 +90,7 @@ You don't need to know all of this if you just want to contribute to the index!
 To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
   - Projects which pull name-suggestion-index from NPM or a CDN (such as RapiD) will appear updated soon after publishing
-  - Publishing the code to NPM requires rights to run `npm publish`
+  - Publishing the code to NPM requires rights to run `bun publish`
 
 
 &nbsp;
@@ -94,7 +99,7 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 
 <https://nsi.guide> is a web application written in ReactJS that lets anyone browse the index.
 
-- `npm run appbuild`
+- `bun run appbuild`
   - Rebuilds the ReactJS code for <https://nsi.guide>
   - The source code for this app can be found under `app/*`
   - Only need to rebuild this when the app code changes, not when the index changes
@@ -104,9 +109,9 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 
 ## Other commands
 
-- `npm run lint` - Checks the Javascript code for correctness
-- `npm run test` - Runs tests agains the Javascript code
-- `npm run` - Lists other available commands
+- `bun run lint` - Checks the Javascript code for correctness
+- `bun run test` - Runs tests agains the Javascript code
+- `bun run` - Lists other available commands
 
 
 &nbsp;
@@ -116,8 +121,8 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 New: This lives over in https://github.com/ideditor/nsi-collector now.
 
 Once nsi-collector publishes a new version:
-- Run `npm update --save @ideditor/nsi-collector` to grab the new version
-- Run `npm run build` to move the collector data into `dist/`
-- Attempt an `npm run build`.  Now that unique `id` properties are generated, it is possible that this command will fail.
+- Run `bun update --save @ideditor/nsi-collector` to grab the new version
+- Run `bun run build` to move the collector data into `dist/`
+- Attempt a `bun run build`.  Now that unique `id` properties are generated, it is possible that this command will fail.
 - This can happen if there are *multiple* new items that end up with the same `id` (e.g. "MetroBus" vs "Metrobus")
-- You'll need to just pick one to keep, then keep trying to run `npm run build` until the duplicate `id` issues are gone.
+- You'll need to just pick one to keep, then keep trying to run `bun run build` until the duplicate `id` issues are gone.
