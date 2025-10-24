@@ -27,7 +27,7 @@ This project uses **Bun** as our development environment.
 
 ### Optional programs
 - [GitHub Desktop](https://www.desktop.github.com/): a visual interface that can be used instead of using git commands
-- [Visual Studio Code](https://code.visualstudio.com/): a powerful IDE that has a built-in terminal to run npm commands
+- [Visual Studio Code](https://code.visualstudio.com/): a powerful IDE that has a built-in terminal to run bun commands
 
 &nbsp;
 
@@ -56,7 +56,7 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   - Merges new items found in the "keep" lists into the `data/*` files
   - Generates ids
   - [[Outputs warnings|Resolving Warnings]] to suggest updates to `data/**/*.json`
-  - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run build'`
+  - Make sure to check in code when done, with something like `git add . && git commit -m 'bun run build'`
 
 
 &nbsp;
@@ -69,7 +69,7 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   - Fetches related Wikidata names, descriptions, logos, then updates `dist/wikidata.json`
   - Updates the Wikidata pages to contain the current NSI identifiers
   - Outputs warnings to suggest fixes on Wikidata for missing social accounts, or other common errors
-  - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run wikidata'`
+  - Make sure to check in code when done, with something like `git add . && git commit -m 'bun run wikidata'`
   - (We may try to automate more of this eventually)
 
 
@@ -83,8 +83,8 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   `major.minor.patch` where patch is the date in `yyyymmdd` format
   - Rebuilds iD and JOSM presets, taginfo file, other output files
   - Should be run whenever the index is in a good state (build and wikidata sync has happened successfully)
-  - Make sure to check in code when done, with something like `git add . && git commit -m 'npm run dist'`
-  - Projects which pull NSI data from GitHub (such as <https://nsi.guide>) will appear updated soon after `npm run dist`
+  - Make sure to check in code when done, with something like `git add . && git commit -m 'bun run dist'`
+  - Projects which pull NSI data from GitHub (such as <https://nsi.guide>) will appear updated soon after `bun run dist`
   - Other downstream projects may pull from `dist/*` too
 
 To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
