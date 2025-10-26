@@ -95,14 +95,15 @@ To publish an official release, follow the steps in the [Release Checklist](Rele
 
 &nbsp;
 
-## Building nsi.guide
+## Testing nsi.guide
 
 <https://nsi.guide> is a web application written in ReactJS that lets anyone browse the index.
 
-- `bun run appbuild`
+- `bun run build:js`  (or just `build`)
   - Rebuilds the ReactJS code for <https://nsi.guide>
-  - The source code for this app can be found under `app/*`
-  - Only need to rebuild this when the app code changes, not when the index changes
+  - The source code for this application can be found under `nsiguide/*`
+- `bun run start`
+  - Start the local server, listens on `http://127.0.0.1:8080/`
 
 
 &nbsp;
