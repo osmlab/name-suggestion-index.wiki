@@ -69,8 +69,6 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   - Fetches related Wikidata names, descriptions, logos, then updates `dist/wikidata.json`
   - Updates the Wikidata pages to contain the current NSI identifiers
   - Outputs warnings to suggest fixes on Wikidata for missing social accounts, or other common errors
-  - Make sure to check in code when done, with something like `git add . && git commit -m 'bun run wikidata'`
-  - (We may try to automate more of this eventually)
 
 
 &nbsp;
@@ -83,13 +81,10 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   `major.minor.patch` where patch is the date in `yyyymmdd` format
   - Rebuilds iD and JOSM presets, taginfo file, other output files
   - Should be run whenever the index is in a good state (build and wikidata sync has happened successfully)
-  - Make sure to check in code when done, with something like `git add . && git commit -m 'bun run dist'`
-  - Projects which pull NSI data from GitHub (such as <https://nsi.guide>) will appear updated soon after `bun run dist`
-  - Other downstream projects may pull from `dist/*` too
 
 To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
-  - Projects which pull name-suggestion-index from NPM or a CDN (such as RapiD) will appear updated soon after publishing
+  - Projects which pull name-suggestion-index from NPM or a CDN (such as Rapid) will appear updated soon after publishing
   - Publishing the code to NPM requires rights to run `bun publish`
 
 
