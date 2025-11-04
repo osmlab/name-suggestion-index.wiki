@@ -1,31 +1,51 @@
-You can download the files from the index directly from GitHub or use a CDN.
+The built data files are no longer checked into Git.
 
+#### Via JSDelivr CDN:
+You can download published data files from the JSDelivr CDN.<br>
+This is the recommended option for projects that aren't using JavaScript, or that need to use the files in a browser application.
 
-## Latest published release (stable forever):
+Browse the files here:<br>
+https://cdn.jsdelivr.net/npm/name-suggestion-index/
 
-Direct from GitHub <sub><sup>([docs](https://stackoverflow.com/questions/39065921/what-do-raw-githubusercontent-com-urls-represent))</sup></sub>:
-```js
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/{branch or tag}/{path to file}
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/6.0.20210624/dist/presets/nsi-josm-presets.min.xml
-```
+You can download a file by using a semantic version number, or `@latest` to just get the latest version.<br>
+See the [JSDelivr docs](https://www.jsdelivr.com/) for more details.
 
-Via JSDelivr CDN <sub><sup>([docs](https://www.jsdelivr.com/))</sup></sub>:
+For example:
 ```js
 https://cdn.jsdelivr.net/npm/name-suggestion-index@{semver}/{path to file}
-https://cdn.jsdelivr.net/npm/name-suggestion-index@6.0/dist/presets/nsi-josm-presets.min.xml
+https://cdn.jsdelivr.net/npm/name-suggestion-index@latest/dist/json/nsi.min.json
+https://cdn.jsdelivr.net/npm/name-suggestion-index@7.0/dist/presets/nsi-josm-presets.min.xml
 ```
 
 
-## Current development version (breaks sometimes!):
+#### Via npm <sub> <sup>(pnpm, yarn, bun, etc...)</sup></sub>
+If you have a JavaScript project and install this package as a dependency, it comes with all the data files.<br/>
 
-Direct from GitHub <sub><sup>([docs](https://stackoverflow.com/questions/39065921/what-do-raw-githubusercontent-com-urls-represent))</sup></sub>:
-```js
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/{branch or tag}/{path to file}
-https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/dist/presets/nsi-josm-presets.min.xml
+Browse the files here:<br>
+https://www.npmjs.com/package/name-suggestion-index?activeTab=code
+
+For example:
+```bash
+% npm install name-suggestion-index --save-dev
+% ls ./node_modules/name-suggestion-index/dist 
+    (files are here)
 ```
 
-Via JSDelivr CDN <sub><sup>([docs](https://www.jsdelivr.com/?docs=gh))</sup></sub>:
+Your code can then import the data, or load and use it, depending on the kind of JavaScript you are working with.
+
 ```js
-https://cdn.jsdelivr.net/gh/name-suggestion-index@{branch or tag}/{path to file}
-https://cdn.jsdelivr.net/gh/osmlab/name-suggestion-index@main/dist/presets/nsi-josm-presets.min.xml
+// Importing JSON directly might work
+// For code that will be bundled and run in a browser later, you'll need to do this.
+import nsi from 'name-suggestion-index/dist/json/nsi.json' with {type: 'json'};
+
+// Or in Node
+import fs from 'node:fs';
+const filename = './node_modules/name-suggestion-index/dist/json/nsi.json';
+const contents = fs.readFileSync(filename, 'utf8');
+const data = JSON.parse(contents);
+
+// Or in Bun
+const filename = './node_modules/name-suggestion-index/dist/json/nsi.json';
+const file = Bun.file(filename);
+const data = await file.json();
 ```
