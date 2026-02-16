@@ -82,7 +82,7 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   - Rebuilds iD and JOSM presets, taginfo file, other output files
   - Should be run whenever the index is in a good state (build and wikidata sync has happened successfully)
 
-To publish an official release, follow the steps in the [Release Checklist](Release-Checklist).
+To publish an official release, follow the steps in the [Release Checklist](/osmlab/name-suggestion-index/blob/main/RELEASE.md).
   - Official releases are stable forever and available via NPM or on CDNs like JSDelivr
   - Projects which pull name-suggestion-index from NPM or a CDN (such as Rapid) will appear updated soon after publishing
   - Publishing the code to NPM requires rights to run `bun publish`
