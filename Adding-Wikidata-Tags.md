@@ -93,11 +93,11 @@ _Note: the examples listed here are written from the perspective of a speaker of
 6. Submit a pull request for the updated file.
 
     If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can [[rebuild the index|Glossary#build-script]] before submitting a pull request. This step is completely optional, however.
-    - Run `npm run build`
+    - Run `bun run all`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
     If you don't have a local copy of the project for development, just send the pull request anyway.
-    GitHub will test your changes, and a maintainer will run `npm run build` later.
+    GitHub will test your changes, and a maintainer will run `bun run all` later.
 
 
 &nbsp;
@@ -199,11 +199,11 @@ _Note: the examples listed here are written from the perspective of a speaker of
 6. Submit a pull request for the updated file.
 
     If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can [[rebuild the index|Glossary#build-script]] before submitting a pull request. This step is completely optional, however.
-    - Run `npm run build`
+    - Run `bun run all`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
     If you don't have a local copy of the project for development, just send the pull request anyway.
-    GitHub will test your changes, and a maintainer will run `npm run build` later.
+    GitHub will test your changes, and a maintainer will run `bun run all` later.
 
 &nbsp;
 
@@ -229,8 +229,8 @@ Some entities haven't been mapped enough on OpenStreetMap (generally 50+ times) 
 5. Submit a pull request for the updated file.
 
     If you have a [[local copy of the project|Info-for-Maintainers]] for development, you can [[rebuild the index|Glossary#build-script]] before submitting a pull request. This step is completely optional, however.
-    - Run `npm run build`
+    - Run `bun run all`
     - If it does not fail with an error, you can submit a pull request with your changes (warnings are OK).
 
     If you don't have a local copy of the project for development, just send the pull request anyway.
-    GitHub will test your changes, and a maintainer will run `npm run build` later.
+    GitHub will test your changes, and a maintainer will run `bun run all` later.
