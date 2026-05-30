@@ -121,4 +121,6 @@ Once nsi-collector publishes a new version:
 - Run `bun run build` to move the collector data into `dist/`
 - Attempt a `bun run build`.  Now that unique `id` properties are generated, it is possible that this command will fail.
 - This can happen if there are *multiple* new items that end up with the same `id` (e.g. "MetroBus" vs "Metrobus")
+    - Tip: Try limiting the `locationSet` for each entry that has the same name.
+    - Tip: Try adding parentheses at the end of each entry that has the same name, such as "MetroBus (New York)" vs "MetroBus (Las Vegas)".
 - You'll need to just pick one to keep, then keep trying to run `bun run build` until the duplicate `id` issues are gone.
