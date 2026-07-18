@@ -127,13 +127,13 @@ The `id` value is stable unless any of the above values are modified.
 
 Sometimes users will want to discuss certain entries within the NSI, and this can be done by posting an issue. A reference to each issue (or PR) can be included using the ```issues``` tag which will allow the issue to be displayed on https://nsi.guide, allowing others to view the issue.
 
+The ```issues``` tag is an integer based array, and can contain more than one issue, PR or discussion.
+
 ```js
-"issues": [5500],
+"issues": [2548,5500,6842,7542],
 ```
 
-![A screenshot of issues being displayed on the web site](https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/issues-screenshot.png)
-
-The ```issues``` tag is an integer based array, and can contain more than one issue, PR or discussion.
+A single issue added for the entry _Hageland_ would look like this:
 
 ```js
     {
@@ -148,6 +148,8 @@ The ```issues``` tag is an integer based array, and can contain more than one is
       }
     },
 ```
+
+![A screenshot of issues being displayed on the web site](https://raw.githubusercontent.com/osmlab/name-suggestion-index/main/docs/img/issues-screenshot.png)
 
 ---
 
