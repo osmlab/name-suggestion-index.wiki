@@ -24,12 +24,13 @@ Each file is available in both regular `.json` or minified `.min.json` format.
 ## Metadata
 
 Each JSON file begins with a block of metadata:
-```js
+```json
+{
   "_meta": {
-    "version": "7.0.20251101",
-    "generated": "2025-11-01T13:10:56.515Z",
-    "url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@7.0.20251101/dist/json/featureCollection.json",
-    "hash": "cc60ec553b25c97f8eb7c80b8fa7a88e"
+    "version": "9.0.20261121",
+    "generated": "2026-11-21T06:01:33.494Z",
+    "url": "https://cdn.jsdelivr.net/npm/name-suggestion-index@9.0.20261121/dist/json/featureCollection.json",
+    "hash": "fffd374e3376786320edea20f642d616"
   },
   …
 ```
