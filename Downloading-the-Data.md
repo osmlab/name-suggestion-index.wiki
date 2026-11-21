@@ -14,7 +14,7 @@ For example:
 ```js
 https://cdn.jsdelivr.net/npm/name-suggestion-index@{semver}/{path to file}
 https://cdn.jsdelivr.net/npm/name-suggestion-index@latest/dist/json/nsi.min.json
-https://cdn.jsdelivr.net/npm/name-suggestion-index@7.0/dist/presets/nsi-josm-presets.min.xml
+https://cdn.jsdelivr.net/npm/name-suggestion-index@9.0/dist/presets/nsi-josm-presets.min.xml
 ```
 
 
