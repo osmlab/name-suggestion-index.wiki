@@ -50,7 +50,7 @@ When true, do not merge in new items collected from the OSM planet.
 
 By default, commonly used names are collected from the OpenStreeMap planet and merged into the name-suggestion-index as new items.
 
-> (These common names are collected in `dist/collected/*` and filtered into `dist/filtered/*` keep and discard lists.)
+> (These common names are collected by the [nsi-collector](https://github.com/ideditor/nsi-collector) project and filtered into `dist/json/filtered/*` keep and discard lists.)
 
 If `skipCollection` is `true`, common names from OSM are **not** merged into the name-suggestion-index as new items for this category.
 `"skipCollection": true` is useful for:

@@ -66,7 +66,7 @@ When there are pending edits, the *Save* icon will be enabled on the toolbar. Si
 Click this icon to open a small dropdown menu, where you can find the *Save for All Layers* command.
 
 ### After Saving
-Once you've saved your edits, you may commit the changes. If possible, run `npm build` first, though someone else can do this after the fact as well.
+Once you've saved your edits, you may commit the changes. If possible, run `bun run build` first, though someone else can do this after the fact as well.
 
 ### QGIS Suggestions
 Here are a few things that might make your life easier using QGIS.

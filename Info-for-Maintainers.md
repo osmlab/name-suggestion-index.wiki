@@ -7,7 +7,7 @@ You don't need to know all of this if you just want to contribute to the index!
 - [Building the index](#building-the-index)
 - [Syncing with Wikidata](#syncing-with-wikidata)
 - [Releasing](#releasing)
-- [Building nsi.guide](#building-nsiguide)
+- [Testing nsi.guide](#testing-nsiguide)
 - [Other commands](#other-commands)
 - [Collecting names from the OSM planet](#collecting-names-from-the-osm-planet)
 
@@ -51,8 +51,8 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
 
 - `bun run build`
   - Takes a few seconds and should be run whenever the `data/*` or `config/*` files change
-  - Processes custom locations under `features/**/*.geojson` into `dist/featureCollection.json`
-  - Sorts `dist/collected/*` name lists into `dist/filtered/*` "keep" and "discard" name lists
+  - Processes custom locations under `features/**/*.geojson` into `dist/json/featureCollection.json`
+  - Sorts the name lists from the [nsi-collector](#collecting-names-from-the-osm-planet) package into `dist/json/filtered/*` "keep" and "discard" name lists
   - Merges new items found in the "keep" lists into the `data/*` files
   - Generates ids
   - [[Outputs warnings|Resolving Warnings]] to suggest updates to `data/**/*.json`
@@ -65,9 +65,10 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
 
 - `bun run wikidata`
   - Requires a [secrets file](https://github.com/osmlab/name-suggestion-index/wiki/Secrets-File)
-  - Takes about 20 minutes and should be run occasionally to keep NSI in sync with Wikidata
-  - Fetches related Wikidata names, descriptions, logos, then updates `dist/wikidata.json`
-  - Updates the Wikidata pages to contain the current NSI identifiers
+  - Takes about 10 minutes and should be run occasionally to keep NSI in sync with Wikidata
+  - Fetches related Wikidata names, descriptions, logos, then updates the files in `dist/wikidata/*`
+  - Updates the Wikidata pages to contain the current [NSI identifiers](https://www.wikidata.org/wiki/Property:P8253) (see [[Editing Wikidata|Editing Wikidata#the-nsi-identifier-p8253]])
+    - A normal run makes a handful of edits. If it says it's about to make thousands, stop it and investigate (see [#13076](https://github.com/osmlab/name-suggestion-index/issues/13076) for an example)
   - Outputs warnings to suggest fixes on Wikidata for missing social accounts, or other common errors
 
 
@@ -79,7 +80,7 @@ If you want to contribute to name-suggestion-index, you'll probably need to:
   - Takes about one minute and generates all the files in `dist/*`
   - The semantic version number of the project is updated automatically:
   `major.minor.patch` where patch is the date in `yyyymmdd` format
-  - Rebuilds iD and JOSM presets, taginfo file, other output files
+  - Rebuilds the JOSM presets, taginfo file, other output files
   - Should be run whenever the index is in a good state (build and wikidata sync has happened successfully)
 
 To publish an official release, follow the steps in the [Release Checklist](/osmlab/name-suggestion-index/blob/main/RELEASE.md).
@@ -105,8 +106,9 @@ To publish an official release, follow the steps in the [Release Checklist](/osm
 
 ## Other commands
 
-- `bun run lint` - Checks the Javascript code for correctness
-- `bun run test` - Runs tests agains the Javascript code
+- `bun run check` - Lints and type-checks the TypeScript code
+- `bun run test` - Runs tests against the TypeScript code
+- `bun run all` - Runs everything (`clean`, `check`, `build`, `test`, `package`), as done before a release
 - `bun run` - Lists other available commands
 
 
@@ -117,9 +119,8 @@ To publish an official release, follow the steps in the [Release Checklist](/osm
 New: This lives over in https://github.com/ideditor/nsi-collector now.
 
 Once nsi-collector publishes a new version:
-- Run `bun update --save @ideditor/nsi-collector` to grab the new version
-- Run `bun run build` to move the collector data into `dist/`
-- Attempt a `bun run build`.  Now that unique `id` properties are generated, it is possible that this command will fail.
+- Run `bun add --dev --exact @ideditor/nsi-collector@latest` to grab the new version
+- Run `bun run build` to sort the collected names and merge new items into `data/*`. Now that unique `id` properties are generated, it is possible that this command will fail.
 - This can happen if there are *multiple* new items that end up with the same `id` (e.g. "MetroBus" vs "Metrobus")
     - Tip: Try limiting the `locationSet` for each entry that has the same name.
     - Tip: Try adding parentheses at the end of each entry that has the same name, such as "MetroBus (New York)" vs "MetroBus (Las Vegas)".

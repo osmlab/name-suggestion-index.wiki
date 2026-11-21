@@ -105,10 +105,10 @@ Disambiguation values are usually geographic in nature, such as the administrati
 </table>
 </sub>
 
-Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. Running the [[build script|Glossary#build-script]] (`npm run build`) after modifying a data file will generate the `id` for the new data automatically. You can run `npm run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `npm run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
+Each item has a unique `id` generated for it. When adding a new item, you don't need to add an `id`. Running the [[build script|Glossary#build-script]] (`bun run build`) after modifying a data file will generate the `id` for the new data automatically. You can run `bun run build` before submitting your pull request if you'd like, but this is completely optional. If you don't know how to run `bun run build`, don't worry: maintainers routinely perform this operation on the index and can generate the `id` for you.
 
 The identifiers are generated based on these values:
-* The name specified in the tag most applicable to the entry's parent tree (`brand` for brands, `operator` for operators, `flag:name` for flags, and `network` for transit operators). If this value is in a script other than Latin, the build script will attempt to find a Latin script value for the identifier. This process begins by searching for a companion `*:en` tag (e.g., `brand:en`); if the entry does not have this tag, the script continues by looking for Latin script values in a handful of other tags before defaulting to a six-character hash based on the original, non-Latin script name value.
+* A name taken from the entry's tags. The build script checks the tags in an order that depends on the entry's parent tree: `name` first for brands and transit networks, `operator` first for operators, and `flag:name` then `subject` for flags. For each name tag it also checks companion tags like `name:en`, Latin script variants like `name:ja-Latn`, and other `name:xx` languages. It uses the first value that is written in plain Latin letters and numbers once punctuation and spaces are removed. If no tag has a value like that (for example, the names are all in a non-Latin script), it uses a six-character hash of the first name instead.
 * The `key` and `value` pairing associated with the entry's parent category file (e.g., `shop=supermarket` for `brands/shop/supermarket.json`).
 * The contents of the entry's `locationSet` Array.
 
@@ -179,7 +179,7 @@ The "locations" can be any of the following:
   👉 See [[Regional Features]] for country subdivisions, such as US States and international regions.
 
 - The `id` values of custom `.geojson` features (see [[Feature Files]] for details). Existing features can be found under the `features/*` folder of this project. If you want to use your own features, you need to add the new features to the `features/*` folder as part of your pull request.<br/>
-  Each feature must have an `id` that ends in `.geojson`. Running `npm run build` will automatically generate and add an `id` to the feature if an `id` is not already specified.<br/>
+  A feature's `id` is its filename in lowercase, ending in `.geojson`. Running `bun run build` sets the `id` automatically, replacing any `id` already in the file.<br/>
   _Examples: `"de-hh.geojson"`, `"us-nj.geojson"`_
 
 - Circular areas defined as a `[longitude, latitude, radius?]` Array.<br/>
@@ -249,7 +249,7 @@ You don't need to add `matchTags` for:
 For example, you don't need add `matchTags: ["shop/doityourself"]` to every "shop/hardware" and vice versa.
 _Tags in a match group will automatically match any other tags in the same match group._
 
-👉 Bonus: The build script (`npm run build`) will automatically remove any extra `matchNames` and `matchTags` that are unnecessary due to the above automatic features.
+👉 Bonus: The build script (`bun run build`) will automatically remove any extra `matchNames` and `matchTags` that are unnecessary due to the above automatic features.
 
 _Note:_ the automatic behaviors described above apply only to the NSI category files, and not to products that use NSI data (such as OSM's iD editor). Releases of the NSI contain only a static list of names and tags for each entry, and any efforts to match this data to suggestions and presets are the responsibility of the downstream product. See [#10040](https://github.com/osmlab/name-suggestion-index/issues/10040) for details.
 

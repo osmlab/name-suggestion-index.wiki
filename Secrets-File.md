@@ -1,4 +1,4 @@
-In order to successfully run `npm run wikidata`, you first have to add a `secrets.json` file in the project root (same folder as `package.json` and `README.md` etc.) of your local copy of the NSI repository. This file will not be added to the public repo on your next commit as the file is listed in `.gitignore` (and is thus ignored when a list of changed files is generated).
+To let `bun run wikidata` make edits on Wikidata, you first have to add a `secrets.json` file in the project root (same folder as `package.json` and `README.md` etc.) of your local copy of the NSI repository. Without it, the script still fetches the Wikidata data and writes the `dist/wikidata/*` files, but doesn't edit anything. This file will not be added to the public repo on your next commit as the file is listed in `.gitignore` (and is thus ignored when a list of changed files is generated).
 
 Here is the format of the secrets file:
 ```json
@@ -18,4 +18,4 @@ An OAuth 1.0a application is needed to obtain the required credentials `consumer
 
 > [!warning]
 > Make sure to select "Edit existing pages" and "Edit protected pages" under "Applicable grants" when registering; the default "Basic rights"
-> selection does not permit the editing actions coded into `npm run wikidata`.
+> selection does not permit the editing actions coded into `bun run wikidata`.

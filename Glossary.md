@@ -2,9 +2,9 @@ A glossary of common words and phrases used in this wiki and in issues, pull req
 
 ## Terms for internal topics
 ### Build script
-_Also known as:_ `npm run build`
+_Also known as:_ `bun run build`
 
-The NSI is built by the script file [build_index.js](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/build_index.js). This script is run by executing `npm run build` in a terminal window (command prompt) with a copy of the NSI repository as the current directory.
+The NSI is built by the script file [build_json.ts](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/build_json.ts). This script is run by executing `bun run build` in a terminal window (command prompt) with a copy of the NSI repository as the current directory.
 
 _Main wiki page:_ [[Info for Maintainers#building-the-index]]
 
@@ -14,9 +14,9 @@ A [geofence](https://en.wikipedia.org/wiki/Geo-fence) outlining the area or area
 _Main wiki page:_ [[Item Property Reference#locationset]]
 
 ### Wikidata sync script
-_Also known as:_ `npm run wikidata`
+_Also known as:_ `bun run wikidata`
 
-The script used to keep the NSI in sync with [[Wikidata|Glossary#wikidata]].
+The script used to keep the NSI in sync with [[Wikidata|Glossary#wikidata]]. It lives in [wikidata.ts](https://github.com/osmlab/name-suggestion-index/blob/main/scripts/wikidata.ts).
 
 _Main wiki page:_ [[Info for Maintainers#syncing-with-wikidata]]
 

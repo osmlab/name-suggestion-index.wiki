@@ -41,6 +41,13 @@ Wikidata pages without a matching Wikipedia article should have some additional 
 If adding a general reference, you can use "described at URL" (P973) as a top-level claim.  The ideal reference would be links to articles by major news outlets (newspapers, credible national or local news television networks or stations, credible news websites, etc.) that are primarily about the brand in question.  Press releases and articles guest-written by the CEO are not as good.
 
 
+### The NSI identifier (P8253)
+
+The [OSM Name Suggestion Index ID](https://www.wikidata.org/wiki/Property:P8253) property links a Wikidata item to its entries in the index. You don't need to add or edit it by hand. A maintainer runs the [[Wikidata sync script|Glossary#wikidata-sync-script]] regularly, which sets these claims to match the index (using each entry's main Wikidata tag, such as `brand:wikidata` for brands): it adds missing identifiers, updates changed ones, and removes ones that are no longer in the index. Manual changes will be overwritten, so to change an identifier, change the index instead.
+
+The script doesn't add a reference to these claims. It used to add "stated in: Name Suggestion Index", but Wikidata editors removed those as redundant on an identifier, so we stopped ([#13076](https://github.com/osmlab/name-suggestion-index/issues/13076)).
+
+
 ## Creating Wikidata pages
 
 For minor brands, there may be no Wikipedia article, and it may be [impossible](https://en.wikipedia.org/wiki/Wikipedia:Notability) to create one. In such cases, one may still go to [Wikidata](https://www.wikidata.org) and select "[Create a new item](https://www.wikidata.org/wiki/Special:NewItem)" in the side menu. For such entries, it is mandatory to add external identifiers and references to comply with Wikidata's notability policies (see section above with animation showing how it can be done).

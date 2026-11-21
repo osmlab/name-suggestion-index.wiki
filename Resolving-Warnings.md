@@ -97,7 +97,7 @@ For "VinMart" we really prefer for it to be tagged as a supermarket.  It's a sin
 For "Carrefour" we know that can be both a supermarket and a fuel station.  It's two different things.
 * Make sure both items have a `brand:wikidata` tag and appropriate `locationSet`.
 
-Existing tagging (you can compare counts in `dist/filtered/names_keep.json`), information at the relevant Wikipedia page or the company's website, and [OpenStreetMap Wiki tag documentation](https://wiki.openstreetmap.org/wiki/Map_Features) all help in deciding how to address duplicate warnings.
+Existing tagging (you can compare counts in `dist/json/filtered/brands_keep.json`), information at the relevant Wikipedia page or the company's website, and [OpenStreetMap Wiki tag documentation](https://wiki.openstreetmap.org/wiki/Map_Features) all help in deciding how to address duplicate warnings.
 
 If the situation is unclear, one may contact the [local community](https://community.osm.be/) and ask for help.
 
