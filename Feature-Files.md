@@ -37,7 +37,7 @@ Feature files look like this:
 
 ## Data sources
 - Prefer OpenStreetMap boundaries, simplified for NSI.
-- Other sources are fine if anyone in any country can use, modify and redistribute them. Avoid data limited to one country, to non-commercial use, or to approved users. (See [#13236](https://github.com/osmlab/name-suggestion-index/pull/13236) for an example.)
+- Other sources are fine if anyone in any country can use, modify and redistribute them. Avoid data limited to one country, to non-commercial use, or to approved users.
 - Name the source and its license in your pull request.
 
 ## GeoJSON Protips
